@@ -1,0 +1,2942 @@
+- id: auto_子平真诠_001
+  name: 官星被合则非其官
+  description: 甲用辛官，透丙作合，而官非其官
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [官星被合则失去官星的作用]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 10, school: 沈孝瞻}
+- id: auto_子平真诠_002
+  name: 七杀被合则不攻身
+  description: 甲逢庚为煞，与乙作合，而煞不攻身
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1}
+  result:
+    texts: [七杀被合则不攻身]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 10, school: 沈孝瞻}
+- id: auto_子平真诠_003
+  name: 伤官被合则不为伤官
+  description: 甲逢丁为伤，与壬作合，而丁不为伤官
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [伤官被合则不为伤官]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 10, school: 沈孝瞻}
+- id: auto_子平真诠_004
+  name: 偏印被合则不夺食
+  description: 甲逢壬为枭，与丁作合，而壬不夺食
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [偏印被合则不夺食]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 10, school: 沈孝瞻}
+- id: auto_子平真诠_005
+  name: 春木虽强金太重则木危
+  description: 犹如春木虽强，金太重而木亦危。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 2, type: 金}
+  result:
+    texts: [木亦危]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 13, school: 沈孝瞻}
+- id: auto_子平真诠_006
+  name: 秋木虽弱木根深则木强
+  description: 秋木虽弱，木根深而木亦强。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, type: 木}
+  result:
+    texts: [木亦强]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 13, school: 沈孝瞻}
+- id: auto_子平真诠_007
+  name: 得一比肩不如得一墓库
+  description: 得一比肩，不如得支中一墓库，如甲逢未、丙逢戌之类。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {eq: 1}
+  result:
+    texts: [不如得支中一墓库]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 13, school: 沈孝瞻}
+- id: auto_子平真诠_008
+  name: 得二比肩不如得一余气
+  description: 得二比肩，不如得一余气，如乙逢辰、丁逢未之类。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {eq: 2}
+  result:
+    texts: [不如得一余气]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 13, school: 沈孝瞻}
+- id: auto_子平真诠_009
+  name: 得三比肩不如得一长生禄刃
+  description: 得三比肩，不如得一长生禄刃，如甲逢亥子寅卯之类。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {eq: 3}
+  result:
+    texts: [不如得一长生禄刃]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 13, school: 沈孝瞻}
+- id: auto_子平真诠_010
+  name: 七杀喜食神制伏
+  description: 七煞喜食神以制伏，忌财印以资扶
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [七杀喜食神以制伏，忌财印以资扶]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 15, school: 沈孝瞻}
+- id: auto_子平真诠_011
+  name: 伤官喜佩印制伏
+  description: 伤官喜佩印以制伏，生财以化伤
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    ten_shen:
+      name: 伤官
+      count: {gte: 1}
+  result:
+    texts: [伤官喜佩印以制伏，生财以化伤]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 15, school: 沈孝瞻}
+- id: auto_子平真诠_012
+  name: 官印双全
+  description: 见正官佩印，则以为官印双全，与印绶用官者同论
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [官印双全]
+    aspects: [事业, 学业]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_013
+  name: 食神生财
+  description: 见财透食神，不以为财逢食生，而以为食神生财，与食神生财同论
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [食神生财]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_014
+  name: 枭神夺食
+  description: 见偏印透食，不以为泄身之秀，而以为枭神夺食，宜用财制
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [枭神夺食, 宜用财制]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_015
+  name: 煞印相生
+  description: 见煞逢食制而露印者，不为去食护煞，而以为煞印相生
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [煞印相生]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_016
+  name: 七煞制刃
+  description: 煞格逢刃，不以为刃可帮身制煞，而以为七煞制刃
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+  result:
+    texts: [七煞制刃]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_017
+  name: 官格成
+  description: 官逢财印，又无刑冲破害，官格成也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [官格成]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_018
+  name: 财格成
+  description: 财生官旺，或财逢食生而身强带比，或财格透印而位置妥贴，两不相克，财格成也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [财格成]
+    aspects: [事业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_019
+  name: 印格成
+  description: 印轻逢煞，或官印双全，或身印两旺而用食伤泄气，或印多逢财而财透根轻，印格成也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [印格成]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_020
+  name: 食格成
+  description: 食神生财，或食带煞而无财，弃食就煞而透印，食格成也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [食格成]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_021
+  name: 煞格成
+  description: 身强七煞逢制，煞格成也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [煞格成]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_022
+  name: 阳刃格成
+  description: 阳刃透官煞而露财印，不见伤官，阳刃格成也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [阳刃格成]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 16, school: 沈孝瞻}
+- id: auto_子平真诠_023
+  name: 建禄月劫格成
+  description: 建禄月劫，透官而逢财印，透财而逢食伤，透煞而遇制伏，建禄月劫之格成也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    any:
+    - {text: 透官而逢财印}
+    - {text: 透财而逢食伤}
+    - {text: 透煞而遇制伏}
+  result:
+    texts: [建禄月劫之格成]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 17, school: 沈孝瞻}
+- id: auto_子平真诠_024
+  name: 官格败
+  description: 官逢伤克刑冲，官格败也；
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    ten_shen: {name: 官, text: 逢伤克刑冲}
+  result:
+    texts: [官格败]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 17, school: 沈孝瞻}
+- id: auto_子平真诠_025
+  name: 财格败
+  description: 财轻比重，财透七煞，财格败也；
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    any:
+    - {text: 财轻比重}
+    - {text: 财透七煞}
+  result:
+    texts: [财格败]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 17, school: 沈孝瞻}
+- id: auto_子平真诠_026
+  name: 印格败
+  description: 印轻逢财，或身强印重而透煞，印格败也；
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    any:
+    - {text: 印轻逢财}
+    - {text: 身强印重而透煞}
+  result:
+    texts: [印格败]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 17, school: 沈孝瞻}
+- id: auto_子平真诠_027
+  name: 食神格败
+  description: 食神逢枭，或生财露煞，食神格败也；
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    any:
+    - {text: 食神逢枭}
+    - {text: 生财露煞}
+  result:
+    texts: [食神格败]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 17, school: 沈孝瞻}
+- id: auto_子平真诠_028
+  name: 七煞格败
+  description: 七煞逢财无制，七煞格败也；
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    ten_shen: {name: 七杀, text: 逢财无制}
+  result:
+    texts: [七煞格败]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 17, school: 沈孝瞻}
+- id: auto_子平真诠_029
+  name: 阳刃格败
+  description: 阳刃无官煞，刃格败也；
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions: {text: 无官煞}
+  result:
+    texts: [刃格败]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 17, school: 沈孝瞻}
+- id: auto_子平真诠_030
+  name: 合财存印
+  description: 合财而存印
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [合财而存印]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 18, school: 沈孝瞻}
+- id: auto_子平真诠_031
+  name: 食神逢枭就煞
+  description: 食逢枭而就煞以成格
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [食逢枭而就煞以成格]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 18, school: 沈孝瞻}
+- id: auto_子平真诠_032
+  name: 煞逢食制印护
+  description: 煞逢食制，印来护煞
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [煞逢食制，印来护煞]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 18, school: 沈孝瞻}
+- id: auto_子平真诠_033
+  name: 阳刃用官煞带伤食
+  description: 阳刃用官煞带伤食，而重印以护之
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [阳刃用官煞带伤食，而重印以护之]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 18, school: 沈孝瞻}
+- id: auto_子平真诠_034
+  name: 丁生亥月化印
+  description: 丁生亥月，本为正官，支全卯未，则化为印
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [丁生亥月，本为正官，支全卯未，则化为印]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 18, school: 沈孝瞻}
+- id: auto_子平真诠_035
+  name: 己生申月化财
+  description: 己生申月，本属伤官。藏庚透壬，则化为财
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+  result:
+    texts: [己生申月，本属伤官。藏庚透壬，则化为财]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 18, school: 沈孝瞻}
+- id: auto_子平真诠_036
+  name: 辛生寅月化财为官
+  description: 辛生寅月，逢丙而化财为官
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [辛生寅月，逢丙而化财为官]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 18, school: 沈孝瞻}
+- id: auto_子平真诠_037
+  name: 癸生寅月伤化为财
+  description: 癸生寅月，月令伤官秉令，藏甲透丙，会午会戌，则寅午戌三合，伤化为财
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [癸生寅月，月令伤官秉令，藏甲透丙，会午会戌，则寅午戌三合，伤化为财]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 18, school: 沈孝瞻}
+- id: auto_子平真诠_038
+  name: 辛生寅月透丙化官
+  description: 辛生寅月，透丙化官，而又透甲，格成正财，正官乃其兼格也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [格成正财，正官乃其兼格也]
+    aspects: [事业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 19, school: 沈孝瞻}
+- id: auto_子平真诠_039
+  name: 乙生申月透壬化印
+  description: 乙生申月，透壬化印，而又透戊，则财能生官，印逢财而退位，虽通月令，格成伤官，百戊官忌见。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [印逢财而退位，虽通月令，格成伤官，百戊官忌见]
+    aspects: [学业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 19, school: 沈孝瞻}
+- id: auto_子平真诠_040
+  name: 丙生寅月午戌会劫
+  description: 丙生寅月，午戌会劫，而又或透甲，或透壬，则仍为印而格不破。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [仍为印而格不破]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 19, school: 沈孝瞻}
+- id: auto_子平真诠_041
+  name: 丙生申月逢壬化煞
+  description: 丙生申月，逢壬化煞，而又透戊，则食神能制煞生财，仍为财格，不失富贵。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [仍为财格，不失富贵]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 19, school: 沈孝瞻}
+- id: auto_子平真诠_042
+  name: 官与伤相克则用神杂
+  description: 如壬生未月，乙己并透，官与伤相克，两不相谋也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [用神杂]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 20, school: 沈孝瞻}
+- id: auto_子平真诠_043
+  name: 正官佩印带伤则用佩印
+  description: 如正官佩印，不如透财，而四柱带伤，反推佩印。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [用佩印]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 20, school: 沈孝瞻}
+- id: auto_子平真诠_044
+  name: 身强煞露食神旺则成贵格
+  description: 身强煞露而食神又旺，如乙生酉月，辛金透，丁火刚，秋木盛，三者皆备，极等之贵，以其有力也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - derived_fact: {name: 身强, expected: true}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [遂成贵格]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 20, school: 沈孝瞻}
+- id: auto_子平真诠_045
+  name: 丁制辛逢
+  description: 辛逢丁制，而辛之禄即丁之长生，同根月令，是有力而兼有情者也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [是有力而兼有情者也。]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 21, school: 沈孝瞻}
+- id: auto_子平真诠_046
+  name: 甲用酉官透丁逢癸
+  description: 如甲用酉官，透丁逢癸，癸克不如壬合，是有情而非情之至。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [是有情而非情之至。]
+    aspects: [事业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 21, school: 沈孝瞻}
+- id: auto_子平真诠_047
+  name: 乙逢酉煞透丁
+  description: 乙逢酉逢煞，透丁以制，而或煞强而丁稍弱，丁旺而煞不昂，又或辛丁并旺而乙根不甚深，是有力而非力之全，格之高而次者也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [有力而非力之全，格之高而次者也。]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 21, school: 沈孝瞻}
+- id: auto_子平真诠_048
+  name: 印用七煞身强
+  description: 印用七煞，本为贵格，而身强印旺，透煞孤贫。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [透煞孤贫。]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 21, school: 沈孝瞻}
+- id: auto_子平真诠_049
+  name: 伤官佩印身旺
+  description: 伤官佩印，本秀而贵，而身主甚旺，伤官甚浅，印又太重，不贵不秀。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [不贵不秀。]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 21, school: 沈孝瞻}
+- id: auto_子平真诠_050
+  name: 煞强食旺身无根
+  description: 煞强食旺而身无根，身强比重而财无气，或夭或贫。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [或夭或贫。]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 21, school: 沈孝瞻}
+- id: auto_子平真诠_051
+  name: 煞印忌财
+  description: 略带财以损太过，逢煞则煞印忌财，因成得败也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [逢煞则煞印忌财，因成得败也]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_052
+  name: 官印逢伤格之败
+  description: 官印逢伤，格之败也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [官印逢伤，格之败也]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_053
+  name: 煞刃逢食格之败
+  description: 煞刃逢食，格之败也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [煞刃逢食，格之败也]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_054
+  name: 印绶遇官双全
+  description: 是以印绶遇官，此谓官印双全，无人不贵
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [此谓官印双全，无人不贵]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_055
+  name: 冬木逢水难贵
+  description: 冬木逢水，虽透官星，亦难必贵
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [冬木逢水，虽透官星，亦难必贵]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_056
+  name: 身印两旺透食则贵
+  description: 身印两旺，透食则贵
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [身印两旺，透食则贵]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_057
+  name: 伤官见官为祸
+  description: 伤官见官，为祸百端
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [伤官见官，为祸百端]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_058
+  name: 金水见伤官为秀
+  description: 金水见之，反为秀气
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [金水见之，反为秀气]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_059
+  name: 伤官带煞随时可用
+  description: 伤官带煞，随时可用
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    ten_shen:
+      name: 伤官
+      count: {gte: 1}
+  result:
+    texts: [伤官带煞，随时可用]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_060
+  name: 伤官佩印随时可用
+  description: 伤官佩印，随时可用
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    ten_shen:
+      name: 伤官
+      count: {gte: 1}
+  result:
+    texts: [伤官佩印，随时可用]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 22, school: 沈孝瞻}
+- id: auto_子平真诠_061
+  name: 伤官佩印夏木秀气
+  description: 伤官佩印，随时可用，而用之夏木，其秀百倍，火济水，水济火也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [其秀百倍]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 23, school: 沈孝瞻}
+- id: auto_子平真诠_062
+  name: 伤官用财冬水不利
+  description: 伤官用财，本为贵格，而用之冬水，即使小富，亦多不贵，冻水不能生木也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [即使小富，亦多不贵]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 23, school: 沈孝瞻}
+- id: auto_子平真诠_063
+  name: 伤官用财夏木贵而不甚秀
+  description: 伤官用财，即为秀气，而用之夏木，贵而不甚秀，燥土不甚灵秀也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [贵而不甚秀]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 23, school: 沈孝瞻}
+- id: auto_子平真诠_064
+  name: 春木逢火不利见官
+  description: 春木逢火，木火通明，不利见官
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [不利见官]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 23, school: 沈孝瞻}
+- id: auto_子平真诠_065
+  name: 秋金遇水见官无碍
+  description: 秋金遇水，金水相涵，见官无碍
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [见官无碍]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 23, school: 沈孝瞻}
+- id: auto_子平真诠_066
+  name: 食神逢正印夏木轻用亦秀贵
+  description: 食神虽逢正印，亦谓夺食，而夏木火盛，轻用之亦秀而贵
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [轻用之亦秀而贵]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 23, school: 沈孝瞻}
+- id: auto_子平真诠_067
+  name: 透干用偏财
+  description: 如甲生辰月，透戊则用偏财
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    ten_shen:
+      name: 偏财
+      count: {gte: 1}
+  result:
+    texts: [用偏财]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 25, school: 沈孝瞻}
+- id: auto_子平真诠_068
+  name: 透干用正印
+  description: 如甲生辰月，透癸则用正印
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [用正印]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 25, school: 沈孝瞻}
+- id: auto_子平真诠_069
+  name: 透干用月劫
+  description: 如甲生辰月，透乙则用月劫是也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    ten_shen:
+      name: 比劫
+      count: {gte: 1}
+  result:
+    texts: [用月劫]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 25, school: 沈孝瞻}
+- id: auto_子平真诠_070
+  name: 会支用水印
+  description: 如甲生辰月，逢申与子会局，则用水印是也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [用水印]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 25, school: 沈孝瞻}
+- id: auto_子平真诠_071
+  name: 透干与会支合而有情
+  description: 如甲生辰月，透癸为印，而又会子会申以成局，印绶之格，清而不杂，是透干与会支，合而有情也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [透干与会支合而有情]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 25, school: 沈孝瞻}
+- id: auto_子平真诠_072
+  name: 壬透丙亦无所碍
+  description: 如甲生辰月，逢壬为印，而又逢丙，印绶本喜泄身为秀，似成格矣，而火能生土，似又助辰中之戊，印格不清，是必壬干透而支又会申会子，则透丙亦无所碍。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 1000, name: 壬}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 1000, name: 丙}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 1000, name: 壬}
+    - ten_shen:
+        name: 正官
+        count: {gte: 0, lte: 0, name: 戊}
+  result:
+    texts: [印格不清，透丙亦无所碍]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 26, school: 沈孝瞻}
+- id: auto_子平真诠_073
+  name: 戌辰冲印格不成
+  description: 又有甲生辰月，透壬为印，虽不露丙而支逢戌位，戌与辰冲，二者为月冲而土动，干头之壬难通月令，印格不成，是皆有情而卒无情，富而不贵者也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 1000, name: 壬}
+    - ten_shen:
+        name: 正官
+        count: {gte: 0, lte: 0, name: 戊}
+    - ten_shen:
+        name: 正印
+        count: {gte: 0, lte: 0, name: 丙}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 1000, name: 戌}
+  result:
+    texts: [印格不成，戌辰冲印格不成]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 26, school: 沈孝瞻}
+- id: auto_子平真诠_074
+  name: 月劫用官无伤
+  description: 癸生辰月，透戊为官，又有会申会子以成水局，透干与会支相克矣。然所克者乃是劫财，譬如月劫用官，何伤之有？
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 1000, name: 戊}
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1, lte: 1000, name: 癸}
+    - ten_shen:
+        name: 正印
+        count: {gte: 0, lte: 0, name: 壬}
+    - ten_shen:
+        name: 正财
+        count: {gte: 0, lte: 0, name: 戌}
+  result:
+    texts: [月劫用官，何伤之有]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 26, school: 沈孝瞻}
+- id: auto_子平真诠_075
+  name: 食神带煞美格
+  description: 又如丙生辰月，透戊为食，而又透壬为煞，是两干并透，而相克也。然所克者乃是偏官，譬如食神带煞，煞逢食制，二者皆是美格，其局愈贵。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1, lte: 1000, name: 戊}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, lte: 1000, name: 壬}
+    - ten_shen:
+        name: 正官
+        count: {gte: 0, lte: 0, name: 戊}
+    - ten_shen:
+        name: 正印
+        count: {gte: 0, lte: 0, name: 壬}
+  result:
+    texts: [食神带煞，煞逢食制，二者皆是美格]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 26, school: 沈孝瞻}
+- id: auto_子平真诠_076
+  name: 财能破格
+  description: 如食神带煞，透财为害，财能破格也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [财能破格]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 28, school: 沈孝瞻}
+- id: auto_子平真诠_077
+  name: 官能破格
+  description: 春木火旺，见官则忌，官能破格也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [官能破格]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 28, school: 沈孝瞻}
+- id: auto_子平真诠_078
+  name: 印能破格
+  description: 煞逢食制，透印无功，印能破格也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [印能破格]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 28, school: 沈孝瞻}
+- id: auto_子平真诠_079
+  name: 食能破格
+  description: 财旺生官，露食则杂，食能破格也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [食能破格]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 28, school: 沈孝瞻}
+- id: auto_子平真诠_080
+  name: 煞能成格
+  description: 印绶根轻，透煞为助，煞能成格也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [煞能成格]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 28, school: 沈孝瞻}
+- id: auto_子平真诠_081
+  name: 伤能成格
+  description: 财逢比劫，伤官可解，伤能成格也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [伤能成格]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 28, school: 沈孝瞻}
+- id: auto_子平真诠_082
+  name: 枭能成格
+  description: 食神带煞，灵枭得用，枭能成格也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [枭能成格]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 28, school: 沈孝瞻}
+- id: auto_子平真诠_083
+  name: 刃能成格
+  description: 财逢七煞，刃可解厄，刃能成格也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+  result:
+    texts: [刃能成格]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 28, school: 沈孝瞻}
+- id: auto_子平真诠_084
+  name: 先后分吉凶
+  description: 正官同是财伤并透，而先后有殊。假如甲用酉官，丁先戊后，后则以财为解伤，即不能贵，后运必有结局
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [后则以财为解伤，即不能贵，后运必有结局]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 28, school: 沈孝瞻}
+- id: auto_子平真诠_085
+  name: 正官同是财伤并透，先后有殊
+  description: 如正官同是财伤并透，而先后有殊。假如甲用酉官，丁先戊后，后则以财为解伤，即不能贵，后运必有结局。若戊先而丁后时，则为官遇财生，而后因伤破，即使上运稍顺，终无结局
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [后运必有结局, 晚运必淡，富贵两空矣]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 29, school: 沈孝瞻}
+- id: auto_子平真诠_086
+  name: 印格同是贪格坏印，先后有殊
+  description: 印格同是贪格坏印，而先后有殊。如甲用子印，己先癸后，即使不富，稍顺晚境；若癸先而己在时，晚景亦悴矣。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [晚景亦悴矣, 即使不富，稍顺晚境]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 29, school: 沈孝瞻}
+- id: auto_子平真诠_087
+  name: 食神同是财枭并透，先后有殊
+  description: 食神同是财枭并透，而先后有殊。如壬用甲食，庚先丙后，晚运必亨，格亦富而望贵。若丙先而庚在时，晚运必淡，富贵两空矣。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [晚运必淡，富贵两空矣, 晚运必亨，格亦富而望贵]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 29, school: 沈孝瞻}
+- id: auto_子平真诠_088
+  name: 七煞同是财食并透，先后大殊
+  description: 七煞同是财食并透，而先后大殊。如己生卯月，癸先辛后，则为财以助用，而后煞用食制，不失大贵。若辛先而癸在时，则煞逢食制，而财转食党煞，非特不贵，后运萧索，兼难永寿
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [非特不贵，后运萧索，兼难永寿矣, 不失大贵]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 29, school: 沈孝瞻}
+- id: auto_子平真诠_089
+  name: 丙生甲寅月，年癸时戊，官能生印，而不怕戊合
+  description: 丙生甲寅月，年癸时戊，官能生印，而不怕戊合；戊能泄身为秀，而不得越甲以合癸，大贵之格也。假使年月戊癸而时甲，或年甲而月癸时戊，则戊无所隔而合全癸，格大破矣。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [大贵之格也, 格大破矣]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 29, school: 沈孝瞻}
+- id: auto_子平真诠_090
+  name: 丙生辛酉，年癸时己，伤因财间，伤之无力
+  description: 丙生辛酉，年癸时己，伤因财间，伤之无力，间有小贵。假如癸己产并而中无辛隔，格尽破矣。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [间有小贵, 格尽破矣]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 29, school: 沈孝瞻}
+- id: auto_子平真诠_091
+  name: 辛生申月，年壬月戊，时上丙官，不愁隔戊之壬
+  description: 辛生申月，年壬月戊，时上丙官，不愁隔戊之壬，格亦许贵。假使年丙月壬而时戊，或年戊月丙而时壬，则壬能克丙，无望其贵矣。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [格亦许贵, 无望其贵矣]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 29, school: 沈孝瞻}
+- id: auto_子平真诠_092
+  name: 妻宫坐财官
+  description: 妻宫坐财官，妻当贤贵
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {type: ten_shen, name: 正财, text: 坐下财官}
+  result:
+    texts: [妻当贤贵]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 33, school: 沈孝瞻}
+- id: auto_子平真诠_093
+  name: 妻宫坐财官逢印格
+  description: 妻宫坐财官而印格逢之，反为不美
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {type: ten_shen, name: 正财, text: 妻宫坐财官}
+    - {type: derived_fact, name: 印格, text: 印格逢之}
+  result:
+    texts: [反为不美]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 33, school: 沈孝瞻}
+- id: auto_子平真诠_094
+  name: 妻宫坐官逢伤官
+  description: 妻坐官，吉也，而伤官逢之，岂能顺意
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {type: ten_shen, name: 正官, text: 妻坐官}
+    - {type: ten_shen, name: 伤官, text: 伤官逢之}
+  result:
+    texts: [岂能顺意]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 33, school: 沈孝瞻}
+- id: auto_子平真诠_095
+  name: 妻宫坐伤官逢财格
+  description: 妻坐伤官，凶也，而财格逢之，可以生堸
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {type: ten_shen, name: 伤官, text: 妻坐伤官}
+    - {type: derived_fact, name: 财格, text: 财格逢之}
+  result:
+    texts: [可以生堸]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 33, school: 沈孝瞻}
+- id: auto_子平真诠_096
+  name: 妻宫坐伤官逢煞格
+  description: 煞格逢之，可以制煞，反主妻能内助
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {type: ten_shen, name: 伤官, text: 妻坐伤官}
+    - {type: derived_fact, name: 煞格, text: 煞格逢之}
+  result:
+    texts: [可以制煞]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 33, school: 沈孝瞻}
+- id: auto_子平真诠_097
+  name: 妻宫坐阳刃
+  description: 妻坐阳刃，凶也，而或财官煞伤等格，四柱已成格局，而日主无气，全凭日刃帮身，则妻必能相关
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {type: ten_shen, name: 阳刃, text: 妻坐阳刃}
+    - {type: derived_fact, name: 日主无气, text: 日主无气}
+  result:
+    texts: [妻必能相关]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 33, school: 沈孝瞻}
+- id: auto_子平真诠_098
+  name: 妻星透而成局
+  description: 妻透而成局，若官格透财、印多逢财、食伤透财为用之类，即坐下无用，亦主内助
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {type: ten_shen, name: 正财, text: 妻透而成局}
+  result:
+    texts: [主内助]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 33, school: 沈孝瞻}
+- id: auto_子平真诠_099
+  name: 妻星透而破格
+  description: 妻透而破格，若印轻财露、食神伤官、透煞逢财之类，即坐下有用，亦防刑克
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {type: ten_shen, name: 正财, text: 妻透而破格}
+  result:
+    texts: [防刑克]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 33, school: 沈孝瞻}
+- id: auto_子平真诠_100
+  name: 时干有用则子贵
+  description: 如财格而时干透食，官格而时干透财之类，皆谓时干有用，即使时逢死绝，亦主子贵
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    any:
+    - {description: 财格而时干透食, name: 财格透食}
+  result:
+    texts: [即使时逢死绝，亦主子贵]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 34, school: 沈孝瞻}
+- id: auto_子平真诠_101
+  name: 时干生旺则子多
+  description: 若又逢生旺，则麟儿绕膝
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {description: 时干有用, name: 时干有用}
+    - {description: 时干生旺, name: 时干生旺}
+  result:
+    texts: [麟儿绕膝]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 34, school: 沈孝瞻}
+- id: auto_子平真诠_102
+  name: 时干不好则子少
+  description: 若时干不好，子透破局，即逢生旺，难为子息
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {description: 时干不好, name: 时干不好}
+    - {description: 子透破局, name: 子透破局}
+  result:
+    texts: [难为子息]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 34, school: 沈孝瞻}
+- id: auto_子平真诠_103
+  name: 时干死绝则无子
+  description: 若又死绝，无所望矣
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - {description: 时干不好, name: 时干不好}
+    - {description: 时干死绝, name: 时干死绝}
+  result:
+    texts: [无所望矣]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 34, school: 沈孝瞻}
+- id: auto_子平真诠_104
+  name: 财带煞成格规则
+  description: 财；食带煞以成格，身轻而运逢印，煞重而运助食；伤官佩印，而运行官煞；阳刃用官，而运助财乡；月劫用财，而运行伤食。如此之类，皆美运也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [如此之类，皆美运也]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 35, school: 沈孝瞻}
+- id: auto_子平真诠_105
+  name: 忌煞重运助食规则
+  description: 何谓忌？命中所忌，我逆而施之者是也。如正官无印，而运行伤；财不透食，而运行煞；印绶用官，而运合官；食神带煞，而运行财；七煞食制，而运逢枭；伤官佩印，而运行财；阳
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [如此之类，皆败运也]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 35, school: 沈孝瞻}
+- id: auto_子平真诠_106
+  name: 似喜实忌规则
+  description: 其有似喜而实忌者，何也？如官逢印运，而本命有合，印逢官运，而本命用煞之类是也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [如此之类，皆败运也]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 35, school: 沈孝瞻}
+- id: auto_子平真诠_107
+  name: 成格规则1
+  description: 丁生辰月，透壬为宫，而运逢申子以会之
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 1}
+  result:
+    texts: [运逢申子以会之]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 36, school: 沈孝瞻}
+- id: auto_子平真诠_108
+  name: 成格规则2
+  description: 乙生辰月，或申或子会印成局，而运逢壬癸以透之
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 1}
+  result:
+    texts: [而运逢壬癸以透之]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 36, school: 沈孝瞻}
+- id: auto_子平真诠_109
+  name: 变格规则1
+  description: 丁生辰月，透壬为官，而运逢戌，透出辰中伤官
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 1}
+  result:
+    texts: [而运逢戌，透出辰中伤官]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 36, school: 沈孝瞻}
+- id: auto_子平真诠_110
+  name: 变格规则2
+  description: 壬生戌月，丁己并透，而支又会寅会午，作财旺生官矣，而运逢戊土，透出戌中七煞
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 1}
+  result:
+    texts: [而运逢戊土，透出戌中七煞]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 36, school: 沈孝瞻}
+- id: auto_子平真诠_111
+  name: 变格规则3
+  description: 壬生亥月，透己为用，作建禄用官矣，而运逢卯未，会亥成本，又化建禄为伤
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 1}
+  result:
+    texts: [又化建禄为伤]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 36, school: 沈孝瞻}
+- id: auto_子平真诠_112
+  name: 逢变格而不忌
+  description: 如丁生辰月，透壬用官，逢戊而命有甲；壬生亥月，透己用官，运逢卯未，而命有庚辛之类是也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 1, name: 透正官}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, lte: 1, name: 透七杀}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 1, name: 透正印}
+  result:
+    texts: [逢变格而不忌]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 37, school: 沈孝瞻}
+- id: auto_子平真诠_113
+  name: 官煞杂逢庚辛
+  description: 甲用酉官，逢庚辛则官煞杂，而申酉不作此例。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 1, name: 透正官}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, lte: 1, name: 透七杀}
+  result:
+    texts: [逢庚辛则官煞杂]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 37, school: 沈孝瞻}
+- id: auto_子平真诠_114
+  name: 二辛犯重
+  description: 逢二辛则官犯重，而二酉不作此例。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 2, lte: 2, name: 二辛}
+  result:
+    texts: [二辛犯重]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠.md, chunk_id: 37, school: 沈孝瞻}
+- id: auto_子平真诠_115
+  name: 支中喜忌逢运透清
+  description: 支中喜忌，固与干有别矣，而运逢透清，则静而待用者，正得其用，而喜忌之验，于此乃见。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 1, name: 逢辰未即为财}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1, lte: 1, name: 逢午未即为伤}
+  result:
+    texts: [逢辰未即为财，而运透戊，逢午未即为伤，而运透丁]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 37, school: 沈孝瞻}
+- id: auto_子平真诠_116
+  name: 正官用财运喜印受身旺
+  description: 正官用财，运喜印受身旺之地，切忌食伤。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+  result:
+    texts: [运喜印受身旺之地，切忌食伤]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 42, school: 沈孝瞻}
+- id: auto_子平真诠_117
+  name: 正官佩印运喜财乡
+  description: 正官佩印，运喜财乡，伤食反吉。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [运喜财乡，伤食反吉]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 42, school: 沈孝瞻}
+- id: auto_子平真诠_118
+  name: 正官带伤食用印制运喜官旺印旺
+  description: 正官带伤食而用印制，运喜官旺印旺之乡，财运切忌。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [运喜官旺印旺之乡，财运切忌]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 42, school: 沈孝瞻}
+- id: auto_子平真诠_119
+  name: 正官带煞用劫合煞财运可行
+  description: 其命中用劫合煞，则财运可行，伤食可行，身旺，印绶亦可行
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [财运可行，伤食可行，身旺，印绶亦可行]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 42, school: 沈孝瞻}
+- id: auto_子平真诠_120
+  name: 正官带煞用伤官合煞财运可行
+  description: 若命用伤官合煞，则伤食与财俱可行，而不宜逢印矣。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [伤食与财俱可行，而不宜逢印]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 42, school: 沈孝瞻}
+- id: auto_子平真诠_121
+  name: 财不甚旺而比强时伤官化劫生财
+  description: 有财用伤官者，财不甚旺而比强，辂露一位伤官以化之，如甲子、辛未、辛酉、壬辰，甲透未库，逢辛为劫，壬以化劫生财，汪学士命是也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {lte: 1, gte: 1, note: 财不甚旺}
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1, note: 比强}
+  result:
+    texts: [辂露一位伤官以化之]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 44, school: 沈孝瞻}
+- id: auto_子平真诠_122
+  name: 财旺无劫透伤不利
+  description: 财旺无劫而透伤，反为不利，盖伤官本非美物，财轻透劫，不得已而用之。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1, note: 财旺}
+    - ten_shen:
+        name: 比劫
+        count: {lte: 0, note: 无劫}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1, note: 透伤}
+  result:
+    texts: [反为不利]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 44, school: 沈孝瞻}
+- id: auto_子平真诠_123
+  name: 财带七煞时合煞存财或制煞生财皆贵
+  description: 有财带七煞者，或合煞存财，或制煞生财，皆贵格也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    any:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, note: 合煞存财}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, note: 制煞生财}
+  result:
+    texts: [皆贵格]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 44, school: 沈孝瞻}
+- id: auto_子平真诠_124
+  name: 财用煞印时印独财煞并透不贵不富
+  description: 若财用煞印而印独，财煞并透，非特不贵，亦不富也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, note: 印独}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1, note: 财透}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, note: 煞透}
+  result:
+    texts: [非特不贵，亦不富也]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 44, school: 沈孝瞻}
+- id: auto_子平真诠_125
+  name: 壬生午月单透财而亦贵
+  description: 至于壬生午月，癸生巳月，单透财而亦贵，又月令有暗官也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1, note: 单透财}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, note: 月令有暗官}
+  result:
+    texts: [亦贵]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 44, school: 沈孝瞻}
+- id: auto_子平真诠_126
+  name: 劫刃太重弃财就煞
+  description: 至于劫刃太重，弃财就煞
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    ten_shen:
+      name: 比劫
+      count: {gte: 3, note: 太重}
+  result:
+    texts: [弃财就煞]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 44, school: 沈孝瞻}
+- id: auto_子平真诠_127
+  name: 财旺生官格局
+  description: 其财旺生官者，运喜身旺印缓，不利七煞伤官
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [运喜身旺印缓，不利七煞伤官]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 45, school: 沈孝瞻}
+- id: auto_子平真诠_128
+  name: 财生官带印格局
+  description: 若生官而后透印，伤官之地，不甚有害
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [伤官之地，不甚有害]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 45, school: 沈孝瞻}
+- id: auto_子平真诠_129
+  name: 财生官带食格局
+  description: 至于生官而带食破局，则运喜印绶，而逢煞反吉矣
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [运喜印绶，而逢煞反吉矣]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 45, school: 沈孝瞻}
+- id: auto_子平真诠_130
+  name: 财用食生格局
+  description: 财用食生，财食重而身轻，则喜助身；财食轻而身重，则仍行财食
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [财食重而身轻，则喜助身；财食轻而身重，则仍行财食]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 45, school: 沈孝瞻}
+- id: auto_子平真诠_131
+  name: 财格佩印格局
+  description: 财格佩印，运喜官乡，身弱逢之，最喜印旺
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [运喜官乡，身弱逢之，最喜印旺]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 45, school: 沈孝瞻}
+- id: auto_子平真诠_132
+  name: 财用食印格局
+  description: 财用食印，财轻则喜财食，身轻则喜比印，官运有碍，煞反不忌也
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [财轻则喜财食，身轻则喜比印，官运有碍，煞反不忌也]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 45, school: 沈孝瞻}
+- id: auto_子平真诠_133
+  name: 财带伤官格局
+  description: 财带伤官，财运则亨，煞运不利，运行官印，未见其美矣
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [财运则亨，煞运不利，运行官印，未见其美矣]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 45, school: 沈孝瞻}
+- id: auto_子平真诠_134
+  name: 财带七煞格局
+  description: 财带七煞。不论合煞制煞，运喜食伤身旺之方
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [运喜食伤身旺之方]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 45, school: 沈孝瞻}
+- id: auto_子平真诠_135
+  name: 财用煞印格局
+  description: 财用煞印，印旺最宜，逢财必忌。伤食之方，亦任意矣
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [印旺最宜，逢财必忌。伤食之方，亦任意矣]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 45, school: 沈孝瞻}
+- id: auto_子平真诠_136
+  name: 印旺身强用伤食
+  description: 有印而用伤食者，身强印旺，恐其太过，泄身以为秀气。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身强, expected: true}
+  result:
+    texts: [泄身以为秀气]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 46, school: 沈孝瞻}
+- id: auto_子平真诠_137
+  name: 印浅身轻用伤食
+  description: 若印浅身轻，而用层层伤食，则寒贫之局矣。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {lt: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [寒贫之局]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 46, school: 沈孝瞻}
+- id: auto_子平真诠_138
+  name: 印多用财
+  description: 有印多而用财者，印重身强，透财以抑太过，权而用之。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [权而用之]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 46, school: 沈孝瞻}
+- id: auto_子平真诠_139
+  name: 印轻财重
+  description: 若印轻财重，又无劫财以救，则为贪财破印，贫贱之局也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {lt: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [贫贱之局]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 46, school: 沈孝瞻}
+- id: auto_子平真诠_140
+  name: 印重财轻兼露伤食
+  description: 即或印重财轻而兼露伤食，财与食相生，轻而不轻，即可就富，亦不贵矣。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {lt: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [即可就富，亦不贵矣]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 46, school: 沈孝瞻}
+- id: auto_子平真诠_141
+  name: 印兼透官煞
+  description: 又有印而兼透官煞者，或合煞，或有制，皆为贵格。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [皆为贵格]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 46, school: 沈孝瞻}
+- id: auto_子平真诠_142
+  name: 官煞有制则为贵格
+  description: 如壬子、癸卯、丙子、己亥、此官煞有制也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱杀旺, expected: false}
+    - derived_fact: {name: 杀印相生可能, expected: true}
+  result:
+    texts: [皆为贵格]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 47, school: 沈孝瞻}
+- id: auto_子平真诠_143
+  name: 印透七煞而劫财以存煞印为贵格
+  description: 更有印透七煞，而劫财以存煞印，亦有贵格
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1}
+  result:
+    texts: [亦有贵格]
+    aspects: [学业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 47, school: 沈孝瞻}
+- id: auto_子平真诠_144
+  name: 印格用官者，财运反吉
+  description: 其印绶用官者，官露印重，财运反吉
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [财运反吉]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 47, school: 沈孝瞻}
+- id: auto_子平真诠_145
+  name: 印用七煞，运喜伤食
+  description: 印用七煞，运喜伤食
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [运喜伤食]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠.md, chunk_id: 47, school: 沈孝瞻}
+- id: auto_子平真诠_146
+  name: 印用食伤，印轻者不利见财
+  description: 印用食伤，印轻者亦不利见财也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [印轻者亦不利见财也]
+    aspects: [事业, 学业]
+  confidence: 0.42
+  provenance: {book: 八字\子平真诠.md, chunk_id: 47, school: 沈孝瞻}
+- id: auto_子平真诠_147
+  name: 食神带煞格局
+  description: 食用煞印，运喜印旺，切忌财乡。身旺，食伤亦为福运，行官行煞，亦为吉也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [喜行印绶，行官行煞亦为吉也]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 49, school: 沈孝瞻}
+- id: auto_子平真诠_148
+  name: 食神带印透财格局
+  description: 若食神带印，透财以解，运喜财旺，食伤亦吉，印与官煞皆忌也。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [运喜财旺，食伤亦吉，印与官煞皆忌]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 49, school: 沈孝瞻}
+- id: auto_子平真诠_149
+  name: 煞用食制带财印格局
+  description: 然而财先食后，财生煞而食以制之，或印先食后，食太旺而印制，则格成大贵。
+  schools: [沈孝瞻]
+  priority: 3
+  layer: 1
+  tags: [沈孝瞻, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [财先食后，财生煞而食以制之，或印先食后，食太旺而印制，则格成大贵]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠.md, chunk_id: 49, school: 沈孝瞻}

@@ -1,0 +1,185 @@
+- id: auto_紫微斗数全书_001
+  name: 身溺江湖格
+  description: 亥子上，星不入廟名身溺江湖格。男女居戌亥辰巳上名子頭羅網格。身官在巳上，名身入貧民格，主身妻憂亡。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    ten_shen:
+      name: 官杀
+      count: {gte: 0}
+  result:
+    texts: [主身妻憂亡]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 10, school: ''}
+- id: auto_紫微斗数全书_002
+  name: 身命值之，皆為權印相從
+  description: 是以身命值之，皆為權印相從也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [权印相从]
+  confidence: 0.49
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 11, school: ''}
+- id: auto_紫微斗数全书_003
+  name: 身命二宮，所陷刑異哭刃姚星，肢體定主殤破
+  description: 若身命二宮，所陷刑異哭刃姚星，肢體定主殤破。根刃則損己，刑則傷身，不然則破足、折臂、患耳鼻上有宿疾，亦主眼目昏昧。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [定主殤破, 根刃則損己，刑則傷身，不然則破足、折臂、患耳鼻上有宿疾，亦主眼目昏昧]
+  confidence: 0.56
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 11, school: ''}
+- id: auto_紫微斗数全书_004
+  name: 身命值之天空，又日天中，主家道貧窘
+  description: 若身命值之天空，又日天中，主家道貧窘，業如銷雪，必主抱膫忍飢而已矣。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [主家道貧窘，業如銷雪，必主抱膫忍飢而已矣]
+  confidence: 0.49
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 11, school: ''}
+- id: auto_紫微斗数全书_005
+  name: 身命四空，非道即僧
+  description: 經云：身命四空，非道即僧。再有惡星拱照，斷為獨立終身。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [非道即僧, 再有惡星拱照，斷為獨立終身]
+  confidence: 0.56
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 11, school: ''}
+- id: auto_紫微斗数全书_006
+  name: 七宮無殺琴瑟和嗚
+  description: 七宮無殺　　琴瑟和嗚
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    not:
+      ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [夫妻和睦]
+  confidence: 0.56
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 17, school: ''}
+- id: auto_紫微斗数全书_007
+  name: 夫妻離異見分高
+  description: 夫妻離異見分高，若得紅鸞及貴推。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [夫妻離異]
+  confidence: 0.56
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 17, school: ''}
+- id: auto_紫微斗数全书_008
+  name: 夫妻貴印壽為良
+  description: 夫妻貴印壽為良，虛刃毛刑主損傷。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [夫妻貴]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 17, school: ''}
+- id: auto_紫微斗数全书_009
+  name: 刑虛毛刃主重妻
+  description: 刑虛毛刃主重妻，惟有紅鸞貌最奇。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {lte: 0}
+    - ten_shen:
+        name: 偏印
+        count: {lte: 0}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1}
+  result:
+    texts: [重婚]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 17, school: ''}
+- id: auto_紫微斗数全书_010
+  name: 刃刑疾厄怕相逢
+  description: 刃刑疾厄怕相逢，五臟乖張療不通。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+  result:
+    texts: [多疾病]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 17, school: ''}
+- id: auto_紫微斗数全书_011
+  name: 权贵福多
+  description: 主統兵鎮軍之象，殺伐之權，廟子旺辰樂卯身命宮，主權貴福多。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [主權貴福多]
+  confidence: 0.56
+  provenance: {book: 紫微\紫微斗数全书.txt, chunk_id: 46, school: ''}

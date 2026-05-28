@@ -1,0 +1,495 @@
+- id: auto_滴天髓补注_徐乐吾_001
+  name: 身旺从势
+  description: 亥　引辛亥　木之勢盛己土即棄命相從
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [己土即棄命相從]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 10, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_002
+  name: 火旺木焚
+  description: 辰為濕土能培木而洩火也辰富也支全亥子丑或申子辰而干透壬癸水沒木浮宜坐寅寅為木之祿地而藏火土能納水之氣不畏浮沒也火[?]坐辰水沒坐寅為乾濕金木水土下相剋為天和非仁
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [火旺木焚]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 11, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_003
+  name: 丁火柔中不忌甲
+  description: 丁火柔中。內性昭融。抱乙而孝。合壬而忠。旺而不烈衰而不窮。如有嫡母可秋可冬。丁火繼火也內陰而外陽故不忌甲
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 甲木
+      count: {gte: 1}
+  result:
+    texts: [丁火柔中。內性昭融。抱乙而孝。合壬而忠。旺而不烈衰而不窮。如有嫡母可秋可冬。丁火繼火也內陰而外陽故不忌甲]
+  confidence: 0.49
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 12, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_004
+  name: 丙火見己土猶可見戊土尤忌
+  description: 火見己土猶可。而見戊土尤忌生慈戀者失其威猛之性也
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 丙火
+        count: {gte: 1}
+    - ten_shen:
+        name: 戊土
+        count: {gte: 1}
+  result:
+    texts: [火見己土猶可。而見戊土尤忌生慈戀者失其威猛之性也]
+  confidence: 0.49
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 12, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_005
+  name: 戊土春夏宜水
+  description: 戊土高亢生於春夏宜水潤之
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 戊土
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [宜水潤之]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 13, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_006
+  name: 戊土秋冬宜火
+  description: 生於秋冬宜火暖之
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 戊土
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [宜火暖之]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 13, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_007
+  name: 己土不愁木盛
+  description: 甲則合而有情。故不愁木盛
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 己土
+      count: {gte: 1}
+  result:
+    texts: [不愁木盛]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 13, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_008
+  name: 己土不畏水狂
+  description: 見水則納。而能蓄。故不畏水狂
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 己土
+      count: {gte: 1}
+  result:
+    texts: [不畏水狂]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 13, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_009
+  name: 己土火少
+  description: 能洩大[?]火。故云火少
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 己土
+      count: {gte: 1}
+  result:
+    texts: [火少]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 13, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_010
+  name: 己土金多金光
+  description: 火晦能潤金生金。故云金多金光
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 己土
+      count: {gte: 1}
+  result:
+    texts: [金多金光]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 13, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_011
+  name: 庚金得水清
+  description: 庚金帶煞。剛健為最。得水而清。得火而銳。土潤則生。土乾則脆。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 庚金
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [得水而清]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 14, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_012
+  name: 庚金得火锐
+  description: 庚金帶煞。剛健為最。得水而清。得火而銳。土潤則生。土乾則脆。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 庚金
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+  result:
+    texts: [得火而銳]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 14, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_013
+  name: 辛金畏土多
+  description: 辛金最弱溫潤而清畏土之多樂水之盈能扶社稷能救生靈
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 辛金
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [畏土之多]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 14, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_014
+  name: 辛金喜水盈
+  description: 辛金最弱溫潤而清畏土之多樂水之盈能扶社稷能救生靈
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 辛金
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [樂水之盈]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 14, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_015
+  name: 辛金喜丁火
+  description: 辛金最弱溫潤而清畏土之多樂水之盈能扶社稷能救生靈熱則喜母寒則喜丁
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 辛金
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [寒則喜丁]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 14, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_016
+  name: 秋冬金水旺地运回丙辰规则
+  description: 若生於秋冬金水旺地。運回丙辰亦難從化耳。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [生於秋冬金水旺地。運回丙辰亦難從化耳]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 15, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_017
+  name: 厚神冲墓库
+  description: 用在财官忌行运运财官墓库之地
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [忌行运至财官墓库之地]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 19, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_018
+  name: 食伤官行转进之地
+  description: 用在食伤官行转进食伤发用之地
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [行转进食伤发用之地]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 19, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_019
+  name: 旺者沖衰衰者救衰神沖旺旺者發
+  description: 旺者沖衰衰者救衰神沖旺旺者發
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [旺者沖衰衰者救衰神沖旺旺者發]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 23, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_020
+  name: 身弱得印则旺
+  description: 丁巳丑辛丑　此進清比浮總宜陳候后命造即庚辰夫人也癸水生於四月氣勢尚旺雖時坐辰庫涸轍之水何足以濟好在日元臨丑巳丑又會局然印相生元機暗成勿以其身弱不能勝任財官也交入
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: true}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [則正合丁己燥明作富推之說也]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 37, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_021
+  name: 形缺者宜补不足
+  description: 形缺者如上文[?]我之局官用印洩食然少有餘補日元之不足是補之為美也
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [補日元之不足]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 42, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_022
+  name: 伤官见官规则
+  description: 正格之中豈言毫然混雜傷官見官兩節。為正格中之變局。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [为正格中之变局]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 47, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_023
+  name: 正官为用规则
+  description: 正官为用。须财以生之。忌官星有根印以卫之则不为伤官所喜者身旺。行才官旺乡乃能负荷故云以财为引达官
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [行才官旺乡乃能负荷故云以财为引达官]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 49, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_024
+  name: 官星得气规则
+  description: 官星以月令得气为上
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    ten_shen:
+      name: 正官
+      count: {gte: 1}
+  result:
+    texts: [官星以月令得气为上]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 49, school: 徐乐吾}
+- id: auto_滴天髓补注_徐乐吾_025
+  name: 官星破格规则
+  description: 印多泄气时露尤绝。见者即为破格重者无用。轻者减福
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [印多泄气时露尤绝。见者即为破格重者无用。轻者减福]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\滴天髓补注-徐乐吾.txt, chunk_id: 49, school: 徐乐吾}

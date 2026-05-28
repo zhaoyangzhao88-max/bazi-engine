@@ -1,0 +1,2029 @@
+- id: auto_渊海子平_001
+  name: 金旺得火则成器皿
+  description: 金旺得火，方成器皿
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [方成器皿]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_002
+  name: 火旺得水则相济
+  description: 火旺得水，方成相济
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [方成相济]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_003
+  name: 水旺得土则成池沼
+  description: 水旺得土，方成池沼
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [方成池沼]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_004
+  name: 土旺得木则疏通
+  description: 土旺得木，方能疏通
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [方能疏通]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_005
+  name: 木旺得金则成栋樑
+  description: 木旺得金，方成栋樑
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [方成栋樑]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_006
+  name: 强金得水则挫其锋
+  description: 强金得水，方挫其锋
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [方挫其锋]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_007
+  name: 强水得木则泄其势
+  description: 强水得木，方泄其势
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [方泄其势]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_008
+  name: 强木得火则化其顽
+  description: 强木得火，方化其顽
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [方化其顽]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_009
+  name: 强火得土则止其燄
+  description: 强火得土，方止其燄
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [方止其燄]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_010
+  name: 强土得金则制其害
+  description: 强土得金，方制其害
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [方制其害]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 2, school: 徐升}
+- id: auto_渊海子平_011
+  name: 年月日有吉神则时归生旺之处
+  description: 若年月日有吉神，则时归生旺之处；若凶神，则要归时制伏之乡。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [时归生旺之处]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 4, school: 徐升}
+- id: auto_渊海子平_012
+  name: 年月日有凶神则时归制伏之乡
+  description: 若年月日有吉神，则时归生旺之处；若凶神，则要归时制伏之乡。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [时归制伏之乡]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 4, school: 徐升}
+- id: auto_渊海子平_013
+  name: 太岁征战规则
+  description: 日干支冲剋太岁曰征，运支干伤冲太岁亦曰征，太岁干支冲日干支者亦曰征；但看八字有无救助。仔细推详，百发百中。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    any:
+    - {title: 日干支冲克太岁, description: 日干支冲剋太岁, type: ten_shen, name: 日干支冲克太岁}
+  result:
+    texts: [主破耗丧事]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 5, school: 徐升}
+- id: auto_渊海子平_014
+  name: 劫财败财运
+  description: 且如甲乙得寅卯运，名曰劫财败财，主剋父母及剋妻、破财争斗之事
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1, lte: 2, name: '比肩, 劫财'}
+  result:
+    texts: [主剋父母及剋妻、破财争斗之事]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 6, school: 徐升}
+- id: auto_渊海子平_015
+  name: 伤官运
+  description: 行丙丁巳午运，名伤官，主剋子女、讼事、囚繫
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1, lte: 2, name: 伤官}
+  result:
+    texts: [主剋子女、讼事、囚繫]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 6, school: 徐升}
+- id: auto_渊海子平_016
+  name: 七杀官乡运
+  description: 庚辛申酉七杀官乡，主得名，发越太过，则灾病恶疾
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, lte: 2, name: 七杀}
+  result:
+    texts: [主得名，发越太过，则灾病恶疾]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 6, school: 徐升}
+- id: auto_渊海子平_017
+  name: 生气印绶运
+  description: 行壬癸亥子生气印綬运，主吉庆增产
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 2, name: 正印}
+  result:
+    texts: [主吉庆增产]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 6, school: 徐升}
+- id: auto_渊海子平_018
+  name: 财运
+  description: 辰戌丑未戊己财运，主名利皆通
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 2, name: 正财}
+  result:
+    texts: [主名利皆通]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 6, school: 徐升}
+- id: auto_渊海子平_019
+  name: 干旺宜行衰运
+  description: 干旺宜行衰运，干弱宜旺运
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [宜行衰运]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 6, school: 徐升}
+- id: auto_渊海子平_020
+  name: 干弱宜旺运
+  description: 干弱宜旺运
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [宜旺运]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 6, school: 徐升}
+- id: auto_渊海子平_021
+  name: 木命见庚辛申酉多者肝胆病
+  description: 木命见庚辛申酉多者，肝胆病。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+  result:
+    texts: [肝胆病]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 8, school: 徐升}
+- id: auto_渊海子平_022
+  name: 日干弱则退缩怕羞
+  description: ''
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    derived_fact: {name: 身弱, expected: true, source_text: 且如日干弱，则退缩怕羞；日干强，则妄诞，执一自傲。以上自以轻重言之，万无一失。}
+  result:
+    texts: [退缩怕羞]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 10, school: 徐升}
+- id: auto_渊海子平_023
+  name: 日干强则妄诞执一自傲
+  description: ''
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    derived_fact: {name: 身旺, expected: true, source_text: 且如日干弱，则退缩怕羞；日干强，则妄诞，执一自傲。以上自以轻重言之，万无一失。}
+  result:
+    texts: [妄诞，执一自傲]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 10, school: 徐升}
+- id: auto_渊海子平_024
+  name: 伤官见官为祸
+  description: 伤官见官，为祸百端。若伤官不尽，四柱有官星露；岁运若见官星，其祸不可胜言。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [其祸不可胜言, 为祸百端]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 14, school: 徐升}
+- id: auto_渊海子平_025
+  name: 伤官伤尽身弱不怕七杀
+  description: 印綬若伤尽，不留一点；身弱忌官星，不怕七杀。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {eq: 0}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [不怕七杀]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 14, school: 徐升}
+- id: auto_渊海子平_026
+  name: 伤官伤尽行旺运及印绶
+  description: 倘月令在伤官之位，及四柱配合、作事皆在伤官之处；又行身旺乡，真贵人也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {eq: 0}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [真贵人也]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 14, school: 徐升}
+- id: auto_渊海子平_027
+  name: 伤官见官星
+  description: 伤官若伤尽，却喜见官星。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [却喜见官星]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 16, school: 徐升}
+- id: auto_渊海子平_028
+  name: 伤官见财
+  description: 伤官若论财，见祸不轻来。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [见祸不轻来]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 16, school: 徐升}
+- id: auto_渊海子平_029
+  name: 伤官制杀
+  description: 伤官不可例言凶，有制还他衣禄丰；干上食神支带合，儿孙满眼寿如松。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [有制还他衣禄丰, 干上食神支带合，儿孙满眼寿如松]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 16, school: 徐升}
+- id: auto_渊海子平_030
+  name: 伤官见官喜印
+  description: 伤官见官，印运不妨。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 官星
+        count: {gte: 1}
+  result:
+    texts: [印运不妨]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 17, school: 徐升}
+- id: auto_渊海子平_031
+  name: 伤官用印不如刑
+  description: 伤官若用印，剋杀不如刑。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    ten_shen:
+      name: 伤官
+      count: {gte: 1}
+  result:
+    texts: [剋杀不如刑]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 17, school: 徐升}
+- id: auto_渊海子平_032
+  name: 伤官用财忌印
+  description: 伤官用财，不宜印乡。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    ten_shen:
+      name: 伤官
+      count: {gte: 1}
+  result:
+    texts: [不宜印乡]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 17, school: 徐升}
+- id: auto_渊海子平_033
+  name: 杂气财官印不忌
+  description: 杂气财官，印俱不忌。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - ten_shen:
+        name: 官星
+        count: {gte: 1}
+  result:
+    texts: [印俱不忌]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 17, school: 徐升}
+- id: auto_渊海子平_034
+  name: 印绶多根身旺必贫
+  description: 印綬多根，身旺必贫。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 印星
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [必贫]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 17, school: 徐升}
+- id: auto_渊海子平_035
+  name: 财多身弱克父母
+  description: 财多身弱，剋父母。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - derived_fact: {name: 财多身弱, expected: true}
+  result:
+    texts: [剋父母]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 17, school: 徐升}
+- id: auto_渊海子平_036
+  name: 食神旺则福人
+  description: 独一位见之，则为福人；然终亦不清。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1, lte: 1}
+  result:
+    texts: [则为福人；然终亦不清。]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 18, school: 徐升}
+- id: auto_渊海子平_037
+  name: 身旺食神
+  description: 却喜身旺，不喜印綬，亦恐伤其食神也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [则喜身旺，不喜印綬，亦恐伤其食神也。]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 18, school: 徐升}
+- id: auto_渊海子平_038
+  name: 食神运得地发福
+  description: 如运得地，方可发福；大概与财神相似。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [如运得地，方可发福；大概与财神相似。]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 18, school: 徐升}
+- id: auto_渊海子平_039
+  name: 偏财分夺规则
+  description: 偏财好出、亦不惧藏，惟怕有以分夺，反空亡耳；有一于此，官将不成、财将不住。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正官
+          count: {gte: 1}
+  result:
+    texts: [官将不成、财将不住]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 22, school: 徐升}
+- id: auto_渊海子平_040
+  name: 财盛身弱规则
+  description: 若财盛而身弱，运至官乡，是既被财之盗气，复被官之剋身；非惟不发禄，亦防祸患。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [非惟不发禄，亦防祸患]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 22, school: 徐升}
+- id: auto_渊海子平_041
+  name: 官星与兄弟规则
+  description: 如命四柱中元带官星，便作好命看；若四柱中兄弟辈出，纵入官乡，发禄必渺矣！
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1}
+  result:
+    texts: [发禄必渺矣]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 22, school: 徐升}
+- id: auto_渊海子平_042
+  name: 七杀旺得制则为权
+  description: 身旺化之，得为偏官；身弱无制伏，则为七杀。制伏复行制伏运，谓之大运，则为偏官无餘烬矣！《诗诀》★偏官有制化为权，唾手登云发少年；岁运若行身旺地，功名大用福双全。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [则为偏官, 贵中和]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 26, school: 徐升}
+- id: auto_渊海子平_043
+  name: 身弱杀旺则为七杀
+  description: 身旺化之，得为偏官；身弱无制伏，则为七杀。《诗诀》★偏官如虎怕冲多，运旺身强岂奈何；身弱虎强成祸患，身强制伏贵中和。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [则为七杀, 成祸患]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 26, school: 徐升}
+- id: auto_渊海子平_044
+  name: 偏官七杀喜身旺有制伏
+  description: 大抵偏官七杀，最喜身旺、有制伏为妙。元有制伏，可行杀旺之方；元无制伏，可行制伏之运。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [为妙]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 26, school: 徐升}
+- id: auto_渊海子平_045
+  name: 身弱无制伏则为七杀
+  description: 身旺化之，得为偏官；身弱无制伏，则为七杀。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [则为七杀]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 26, school: 徐升}
+- id: auto_渊海子平_046
+  name: 偏官有制伏则为贵命
+  description: 如遇三刑六害、或阳刃魁罡相冲，如是之凶，不可谓之制伏；但运行制伏，此贵人命也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [贵人命也]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 26, school: 徐升}
+- id: auto_渊海子平_047
+  name: 七杀多需制伏
+  description: 如见杀多者，主人凶夭贫薄；月见之重，时见之轻。何也？日七杀，只一位见之，如年时再见，杀多为祸；却要制伏之乡，又要身旺有制伏为权，最怕冲与阳刃大凶。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 2}
+  result:
+    texts: [主人凶夭贫薄]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 28, school: 徐升}
+- id: auto_渊海子平_048
+  name: 时七杀需身旺制伏
+  description: 时七杀只一位，要本身旺，如年月时三处有制伏为福；却要行杀旺运，运三合得地亦发；若无制伏，则要行制伏为福。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {eq: 1}
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [为福]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 28, school: 徐升}
+- id: auto_渊海子平_049
+  name: 身弱杀旺无制伏
+  description: 如【甲午，丙寅，庚子，丙子】：此命身弱，见火局，又见月令丙寅七杀，时又见丙子；火剋庚金，金死于子，身弱杀旺，又无制伏，宜乎带病贫薄。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: true}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正印
+          count: {gte: 1}
+  result:
+    texts: [带病贫薄]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 28, school: 徐升}
+- id: auto_渊海子平_050
+  name: 官星多需除清
+  description: 大凡官星多则杂，务要除而清之，乃可发福。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 2}
+  result:
+    texts: [务要除而清之，乃可发福]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 28, school: 徐升}
+- id: auto_渊海子平_051
+  name: 官星多则需制伏
+  description: 假如甲木用辛金为官，若年是辛，月是酉，时上亦是死官，虽多儘不妨，盖纯一儘好；若有金或庚申，则混杂为杀，以伤其身。要行火乡制伏，则发福也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 2}
+  result:
+    texts: [需行火乡制伏，则发福也]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 29, school: 徐升}
+- id: auto_渊海子平_052
+  name: 喜官星生印，忌财旺破印
+  description: 喜官星生印，忌财旺破印。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正财
+          count: {gte: 1}
+  result:
+    texts: [印綬之人智虑、一生少病、能饱食丰厚、享见成财禄]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 30, school: 徐升}
+- id: auto_渊海子平_053
+  name: 最忌财来乘旺
+  description: 最忌财来乘旺，必生淹滞。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [必生淹滞]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 30, school: 徐升}
+- id: auto_渊海子平_054
+  name: 若用官不显，用印綬为妙
+  description: 若用官不显，用印綬为妙
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    not:
+      ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [用印綬为妙]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 30, school: 徐升}
+- id: auto_渊海子平_055
+  name: 最怕四柱中岁运临财乡，以伤其印
+  description: 最怕四柱中岁运临财乡，以伤其印。若伤印，主破家离祖、出赘；又临死绝之地，若非降官失职，必夭其寿。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [主破家离祖、出赘；又临死绝之地，若非降官失职，必夭其寿]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 30, school: 徐升}
+- id: auto_渊海子平_056
+  name: 官星运入官乡
+  description: 月生日主喜官星，运入官乡禄必清；容貌堂堂多产业，官居廊庙作公卿。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [禄必清, 容貌堂堂多产业, 官居廊庙作公卿]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 32, school: 徐升}
+- id: auto_渊海子平_057
+  name: 印绶格
+  description: 印綬干支喜自然，功名豪富禄高迁；若逢财运来伤印，退职休官免祸愆。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [功名豪富禄高迁]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 32, school: 徐升}
+- id: auto_渊海子平_058
+  name: 印绶身旺
+  description: 印綬不宜身太旺，纵然无事也平常；除非元命多官杀，却有声名作栋樑。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [纵然无事也平常]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 32, school: 徐升}
+- id: auto_渊海子平_059
+  name: 印绶比劫
+  description: 印綬干头重见比，如行运助必伤身；莫言此格无奇妙，运入财乡福禄真。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1}
+  result:
+    texts: [运入财乡福禄真]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 32, school: 徐升}
+- id: auto_渊海子平_060
+  name: 七杀旺得制则为权
+  description: 壬水伤其丙火，申金冲其寅木；又申中有庚七杀，所以利名无成。行己巳运金生之地，见庚子年；庚金为七杀，又见子水，死于非命。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱杀旺, expected: false}
+  result:
+    texts: [则为权]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 34, school: 徐升}
+- id: auto_渊海子平_061
+  name: 男命见劫财多剋妻
+  description: 男命见劫财多剋妻，女命见伤官多剋夫。此极论也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    ten_shen:
+      name: 劫财
+      count: {gte: 1}
+  result:
+    texts: [主剋妻]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 34, school: 徐升}
+- id: auto_渊海子平_062
+  name: 刃杀俱全身旺则贵
+  description: 然，『杀无刃不显，刃无杀不威！』刃杀俱全，非常人有之。大要身旺，运行身旺之乡；不要见伤官、刃旺运。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [非常人有之, 所以为贵]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 35, school: 徐升}
+- id: auto_渊海子平_063
+  name: 命有刃无杀岁运逢杀旺转生厚福
+  description: 若命有刃无杀，岁运逢杀旺之乡，乃转生而反成厚福；如伤官财旺，身弱杀旺，最可忌也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {eq: 0}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: false}
+  result:
+    texts: [乃转生而反成厚福]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 35, school: 徐升}
+- id: auto_渊海子平_064
+  name: 伤官财旺身弱杀旺最忌
+  description: 如伤官财旺，身弱杀旺，最可忌也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: false}
+  result:
+    texts: [最可忌也]
+    aspects: [事业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 35, school: 徐升}
+- id: auto_渊海子平_065
+  name: 杀刃全有印綬贵
+  description: 此命刃杀全，而又以午火为印，所以为贵。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [所以为贵]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 35, school: 徐升}
+- id: auto_渊海子平_066
+  name: 伤官见官最忌
+  description: 午中丁火为印綬，最忌伤官与财相见，缘水生木剋身也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+  result:
+    texts: [最忌伤官与财相见，缘水生木剋身也]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 35, school: 徐升}
+- id: auto_渊海子平_067
+  name: 刑冲破害会合七杀
+  description: 刑冲破害，不喜会合、兼受七杀，要行官乡，便为贵命。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [刑冲破害，不喜会合、兼受七杀，要行官乡，便为贵命。]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 37, school: 徐升}
+- id: auto_渊海子平_068
+  name: 四柱中会合
+  description: 若四柱中一来会合，必主奇祸。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [若四柱中一来会合，必主奇祸。]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 37, school: 徐升}
+- id: auto_渊海子平_069
+  name: 三刑自刑魁罡全
+  description: 三刑自刑魁罡全，发跡疆场。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - derived_fact: {name: 身弱杀旺, expected: true}
+  result:
+    texts: [发跡疆场。]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 37, school: 徐升}
+- id: auto_渊海子平_070
+  name: 阳刃入财乡
+  description: 独阳刃以时言之，四柱中不要入财乡，怕冲阳刃。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+  result:
+    texts: [独阳刃以时言之，四柱中不要入财乡，怕冲阳刃。]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 37, school: 徐升}
+- id: auto_渊海子平_071
+  name: 阳刃要身旺
+  description: 大抵阳刃要身旺，喜有物以去之
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [大抵阳刃要身旺，喜有物以去之。]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 37, school: 徐升}
+- id: auto_渊海子平_072
+  name: 日贵怕刑冲破害
+  description: 日贵者何？即甲戊兼牛羊之类。止有四日：丁酉、丁亥、癸巳、癸卯耳；最怕刑冲破害。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [最怕刑冲破害。]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 37, school: 徐升}
+- id: auto_渊海子平_073
+  name: 贵神运行怕空亡
+  description: 贵神要聚于日；运行怕空亡、及运行太岁，加会不要魁罡。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [贵神要聚于日；运行怕空亡、及运行太岁，加会不要魁罡。]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 37, school: 徐升}
+- id: auto_渊海子平_074
+  name: 日德旺气衰运至魁罡则死
+  description: 若旺气已衰，运至魁罡，其死必矣！
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: false}
+    - ten_shen:
+        name: 魁罡
+        count: {gte: 1}
+  result:
+    texts: [其死必矣]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 38, school: 徐升}
+- id: auto_渊海子平_075
+  name: 火局超迁
+  description: 伏运行逢火局，超迁贵显禄千钟。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [超迁贵显禄千钟]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 41, school: 徐升}
+- id: auto_渊海子平_076
+  name: 金神遇火发达
+  description: 金神遇火贵无疑，金水灾殃定有之；运到火乡多发达，官崇家富两相宜。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 杀印相生可能, expected: true}
+  result:
+    texts: [运到火乡多发达，官崇家富两相宜]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 41, school: 徐升}
+- id: auto_渊海子平_077
+  name: 阳刃中和
+  description: 时遇金神贵气多，如逢阳刃却中和；若逢水运贫而疾，火制名高爵位峨。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [却中和]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 41, school: 徐升}
+- id: auto_渊海子平_078
+  name: 水运贫疾
+  description: 时遇金神贵气多，如逢阳刃却中和；若逢水运贫而疾，火制名高爵位峨。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [贫而疾]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 41, school: 徐升}
+- id: auto_渊海子平_079
+  name: 火制名高
+  description: 时遇金神贵气多，如逢阳刃却中和；若逢水运贫而疾，火制名高爵位峨。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [名高爵位峨]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 41, school: 徐升}
+- id: auto_渊海子平_080
+  name: 偏财是父
+  description: 偏财是父，乃印綬之官星也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    ten_shen:
+      name: 偏财
+      count: {gte: 1}
+  result:
+    texts: [乃印綬之官星也]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 42, school: 徐升}
+- id: auto_渊海子平_081
+  name: 甲日见甲寅字或木局全或临死绝冲刑之地主剋父
+  description: 如甲日以戊为父，再见甲寅字、或木局全、或临死绝冲刑之地，主剋父也
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - {type: ten_shen, name: 比肩, text: 甲寅字}
+    - {type: ten_shen, name: 正印, text: 木局全}
+    - {type: ten_shen, name: 正印, text: 临死绝冲刑之地}
+  result:
+    texts: [主剋父也]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 42, school: 徐升}
+- id: auto_渊海子平_082
+  name: 甲旺戊衰主父有疾少靠
+  description: 如甲旺戊衰，亦主有疾少靠
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - {type: derived_fact, name: 身旺, text: 甲旺}
+    - {type: derived_fact, name: 身弱, text: 戊衰}
+  result:
+    texts: [主有疾少靠]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 42, school: 徐升}
+- id: auto_渊海子平_083
+  name: 戊临生旺、贵人、天月德地，享父之福无穷
+  description: 如戊临生旺、贵人、天月德地，亦主有贵；更得丙丁生助，享父之福无穷
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - {type: ten_shen, name: 正财, text: 戊临生旺}
+    - {type: ten_shen, name: 正财, text: 贵人}
+    - {type: ten_shen, name: 正财, text: 天月德地}
+  result:
+    texts: [享父之福无穷]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 42, school: 徐升}
+- id: auto_渊海子平_084
+  name: 临杀地父死他乡
+  description: 居衰败受临杀地，父死他乡
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [父死他乡]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 42, school: 徐升}
+- id: auto_渊海子平_085
+  name: 父平常
+  description: 居衰败受制之处、墓绝之地，主父平常，不得父力也。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    any:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [父平常，不得父力]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 43, school: 徐升}
+- id: auto_渊海子平_086
+  name: 母慈淑寿长
+  description: 如印长生，主母慈淑寿长、益和子母。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [母慈淑寿长、益和子母]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 43, school: 徐升}
+- id: auto_渊海子平_087
+  name: 母不贤或有残疾不睦
+  description: 如临阳刃杀地、或值绝墓孤寡，主母不贤或有残疾不睦。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [母不贤或有残疾不睦]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 43, school: 徐升}
+- id: auto_渊海子平_088
+  name: 兄姊争财
+  description: 甲木旺相，兄姊争财。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    ten_shen:
+      name: 比肩
+      count: {gte: 1}
+  result:
+    texts: [兄姊争财]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 43, school: 徐升}
+- id: auto_渊海子平_089
+  name: 兄弟姊妹夺财不和
+  description: 甲乙寅卯既多，则兄弟姊妹夺财不和，争斗是非。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    ten_shen:
+      name: 比肩
+      count: {gte: 2}
+  result:
+    texts: [兄弟姊妹夺财不和，争斗是非]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 43, school: 徐升}
+- id: auto_渊海子平_090
+  name: 兄旺弟衰
+  description: 甲木寅月，乙木受制，主兄旺弟衰。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [兄旺弟衰]
+  confidence: 0.49
+  provenance: {book: 八字\渊海子平.md, chunk_id: 43, school: 徐升}
+- id: auto_渊海子平_091
+  name: 财多身弱妻反胜夫
+  description: 财多身弱，妻反胜夫。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    derived_fact: {name: 财多身弱, expected: true}
+  result:
+    texts: [妻反胜夫]
+  confidence: 0.63
+  provenance: {book: 八字\渊海子平.md, chunk_id: 44, school: 徐升}
+- id: auto_渊海子平_092
+  name: 官杀重见妻招干蛊可畏
+  description: 官杀重见，妻招干蛊可畏。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    ten_shen:
+      name: 官杀
+      count: {gte: 2}
+  result:
+    texts: [妻招干蛊可畏]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 44, school: 徐升}
+- id: auto_渊海子平_093
+  name: 伤官见官，子孙凶顽
+  description: 伤官见官，子孙凶顽。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [子孙凶顽]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 45, school: 徐升}
+- id: auto_渊海子平_094
+  name: 时上伤官及空亡，难为子息
+  description: 时上伤官及空亡，难为子息。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [难为子息]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 45, school: 徐升}
+- id: auto_渊海子平_095
+  name: 男命官杀得地，而稟中和者，言其有子
+  description: 男命官杀得地，而稟中和者，言其有子。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [言其有子]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 45, school: 徐升}
+- id: auto_渊海子平_096
+  name: 官杀得地而有扶助，吉曜多者，其子忠孝贤明
+  description: 官杀得地而有扶助，吉曜多者，其子忠孝贤明
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1}
+  result:
+    texts: [其子忠孝贤明]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 45, school: 徐升}
+- id: auto_渊海子平_097
+  name: 八字中若无子星，时上又不生旺，运行官杀旺乡，主有子；运过却无
+  description: 八字中若无子星，时上又不生旺，运行官杀旺乡，主有子；运过却无。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1}
+  result:
+    texts: [主有子；运过却无]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 45, school: 徐升}
+- id: auto_渊海子平_098
+  name: 如柱中有官杀，而行伤、食、休、衰、绝、弱之运，伤损其子；运过方存
+  description: 如柱中有官杀，而行伤、食、休、衰、绝、弱之运，伤损其子；运过方存。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1}
+  result:
+    texts: [伤损其子；运过方存]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 45, school: 徐升}
+- id: auto_渊海子平_099
+  name: 八字有一杀一子，二杀二子
+  description: 八字有一杀一子，二杀二子，
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1}
+  result:
+    texts: [一杀一子，二杀二子]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 45, school: 徐升}
+- id: auto_渊海子平_100
+  name: 官杀逢伤食休衰运
+  description: 如柱中有官杀，而行伤、食、休、衰、绝、弱之运，伤损其子；运过方存。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱杀旺, expected: true}
+  result:
+    texts: [伤损其子]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 46, school: 徐升}
+- id: auto_渊海子平_101
+  name: 身杀两停杀旺多子
+  description: 如柱中身杀两停，而杀逢旺乡，就作多子断之；亦看财神何如，逐时增减，多寡推之。无不验矣！
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 杀印相生可能, expected: true}
+  result:
+    texts: [就作多子断之]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 46, school: 徐升}
+- id: auto_渊海子平_102
+  name: 财多必庶出
+  description: 凡小儿命，见财多，必庶出螟蛉，剋父母也；若幼年行运于财旺之乡亦然。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 财运]
+  conditions:
+    ten_shen:
+      name: 财星
+      count: {gte: 1}
+  result:
+    texts: [必庶出螟蛉，剋父母也]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 46, school: 徐升}
+- id: auto_渊海子平_103
+  name: 身旺喜印绶无财
+  description: 夫小儿命，大要身旺，最喜印綬生之，无财剋之，则易生灾少。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业, 财运]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 财星
+        count: {lte: 0}
+  result:
+    texts: [易生灾少]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 46, school: 徐升}
+- id: auto_渊海子平_104
+  name: 生杀坏印祸
+  description: 【庚子，戊寅，戊子，丁巳】：生月中之后，月逢七杀，赖有丁火为印綬，寅为长生之地，能生戊土；不合见庚子，巳字金长生，其二子之水为财，剋丁火生气，反生月中七杀。七杀
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [七杀来剋身，身弱难敌；故当年十一月，其子死矣！此为生杀坏印之祸也。]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 46, school: 徐升}
+- id: auto_渊海子平_105
+  name: 印绶食神为名贵
+  description: 印綬食神为名贵，有称呼。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [有称呼]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 48, school: 徐升}
+- id: auto_渊海子平_106
+  name: 生气印绶难为子息
+  description: 生气印綬，难为子息。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [难为子息]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 48, school: 徐升}
+- id: auto_渊海子平_107
+  name: 印绶财官富贵
+  description: 印綬财官，必生于富贵之家，才貌贤淑。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+  result:
+    texts: [必生于富贵之家，才貌贤淑]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 48, school: 徐升}
+- id: auto_渊海子平_108
+  name: 伤官见官克夫再嫁
+  description: 伤官见官，剋夫再嫁、身心劳役；虽不伤夫，亦有病患、平生欠福，多主不安。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [剋夫再嫁、身心劳役；虽不伤夫，亦有病患、平生欠福，多主不安]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 48, school: 徐升}
+- id: auto_渊海子平_109
+  name: 伤官见杀者富无财者贫
+  description: 伤官见杀者富，无财者贫。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [伤官见杀者富，无财者贫]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 48, school: 徐升}
+- id: auto_渊海子平_110
+  name: 劫财败财伤官身旺贫贱
+  description: 劫财败财、伤官身旺，贫贱下格。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [贫贱下格]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 48, school: 徐升}
+- id: auto_渊海子平_111
+  name: 女绝其夫之气
+  description: 如天干透出官杀，地支无官杀，更临休囚死绝、退气之地，乃女绝其夫之气，当作偏房婢妾推之。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1, lte: 12, status: 天干透出}
+    - ten_shen:
+        name: 官杀
+        count: {gte: 0, lte: 0, status: 地支无}
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1, lte: 12, status: 休囚死绝、退气之地}
+  result:
+    texts: [女绝其夫之气，当作偏房婢妾推之]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 49, school: 徐升}
+- id: auto_渊海子平_112
+  name: 女命身弱性温柔
+  description: 女命只要身弱，主性纯粹而温柔、能奉公姑、助益夫主
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    derived_fact: {name: 身弱, expected: true, status: 存在}
+  result:
+    texts: [主性纯粹而温柔、能奉公姑、助益夫主]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 49, school: 徐升}
+- id: auto_渊海子平_113
+  name: 女命身强欺夫
+  description: 身强欺夫，不孝公姑、是非生事、性多急躁。身弱为病，身强亦然。
+  schools: [徐升]
+  priority: 3
+  layer: 1
+  tags: [徐升]
+  conditions:
+    derived_fact: {name: 身强, expected: true, status: 存在}
+  result:
+    texts: [身强欺夫，不孝公姑、是非生事、性多急躁。身弱为病，身强亦然]
+  confidence: 0.56
+  provenance: {book: 八字\渊海子平.md, chunk_id: 49, school: 徐升}

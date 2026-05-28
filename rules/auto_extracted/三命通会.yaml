@@ -1,0 +1,1239 @@
+- id: auto_三命通会_001
+  name: 规则一
+  description: 乙丑为正印，具大福德，秋冬富贵寿考，春夏吉中有凶；入格则建功享福，带煞类为凶会。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [入格则建功享福，带煞类为凶会]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 17, school: 万民英}
+- id: auto_三命通会_002
+  name: 规则二
+  description: 甲子乙丑未成器，金见火则成，多见则吉。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [多见则吉]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 17, school: 万民英}
+- id: auto_三命通会_003
+  name: 规则三
+  description: 入贵格则文采发应，主魁甲之贵。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 事业]
+  conditions:
+    ten_shen:
+      name: 正官
+      count: {gte: 1}
+  result:
+    texts: [主魁甲之贵]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 17, school: 万民英}
+- id: auto_三命通会_004
+  name: 规则四
+  description: 得水生之为佳。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    ten_shen:
+      name: 食神
+      count: {gte: 1}
+  result:
+    texts: [为佳]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 17, school: 万民英}
+- id: auto_三命通会_005
+  name: 规则1
+  description: 《五行要论》云：“甲申水自生，含天真学堂，得之入局主智识聪慧，妙用无穷。”
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 土
+        count:
+          gte: 1
+          lte: 5
+          step: 1
+          exclude: [己酉, 己卯, 戊申, 庚子, 辛丑]
+  result:
+    texts: [主智识聪慧，妙用无穷]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 21, school: 万民英}
+- id: auto_三命通会_006
+  name: 规则2
+  description: 丙戌，福壮禄厚之土。木不能克。忌见生旺之金。若遇火盛则贵不可言。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 金
+        count: {gte: 1}
+  result:
+    texts: [忌见生旺之金]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 21, school: 万民英}
+- id: auto_三命通会_007
+  name: 规则3
+  description: 丁亥，临官之土。木不能克。嫌金多，须得火生救之，乃吉。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 金
+        count: {gte: 1}
+  result:
+    texts: [须得火生救之，乃吉]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 21, school: 万民英}
+- id: auto_三命通会_008
+  name: 规则4
+  description: 戊子、己丑，水中之火，又曰神龙之火。遇水方贵，为六气之君火也。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [遇水方贵，为六气之君火也]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 21, school: 万民英}
+- id: auto_三命通会_009
+  name: 规则5
+  description: 《烛神经》云：“丑，胎养之火，其气渐隆。若遇丙寅、戊午之火助之，可成济物之功。”
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+  result:
+    texts: [可成济物之功]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 21, school: 万民英}
+- id: auto_三命通会_010
+  name: 丙申病火得木相助
+  description: 丙申，自病之火，丁酉，自死之火。其气极微，假木相助，其气方生。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    any:
+    - {name: 丙申, type: condition}
+  result:
+    texts: [以木为文明之德，其气方生]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 23, school: 万民英}
+- id: auto_三命通会_011
+  name: 戊戌木得水多木盛为贵格
+  description: 戊戌，土中之木。...利见水多木盛而为贵格。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - {name: 戊戌, type: condition}
+    - {name: 财星, type: ten_shen, description: 水多}
+    - {name: 比劫, type: ten_shen, description: 木盛}
+  result:
+    texts: [为贵格]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 23, school: 万民英}
+- id: auto_三命通会_012
+  name: 己亥木得时则清贵
+  description: 己亥之木，得时则清贵，非时则辛苦。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions: {name: 己亥, type: condition}
+  result:
+    texts: [得时则清贵]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 23, school: 万民英}
+- id: auto_三命通会_013
+  name: 庚子土能克众水
+  description: 庚子，厚德之士。能克众水，不忌他木。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions: {name: 庚子, type: condition}
+  result:
+    texts: [能克众水]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 23, school: 万民英}
+- id: auto_三命通会_014
+  name: 辛丑土爱木恶水
+  description: 辛丑，福聚之土。众木不能克，盖丑为金库，丑中有金，见木何伤？《玉宵宝鉴》云：庚子、辛丑土爱木而恶水，见木为官，见水不相宜。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions: {name: 辛丑, type: condition}
+  result:
+    texts: [见木为官，见水不相宜]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 23, school: 万民英}
+- id: auto_三命通会_015
+  name: 壬寅癸卯金遇火丧气
+  description: 壬寅，自绝之金，癸卯，气散之金。若见众火则丧气，惟水、土朝之则吉。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正印
+          count: {gte: 1}
+  result:
+    texts: [丧气]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 24, school: 万民英}
+- id: auto_三命通会_016
+  name: 甲辰火多火助吉
+  description: 甲辰，偏库之火。多火助之，吉，所谓同气之求，以资其不足。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 2}
+  result:
+    texts: [吉]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 24, school: 万民英}
+- id: auto_三命通会_017
+  name: 乙巳火得水济纯粹
+  description: 乙巳，临官之火。水不能克，盖水绝于巳；得水济之，则为纯粹。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [纯粹]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 24, school: 万民英}
+- id: auto_三命通会_018
+  name: 戊申土见金水多助富贵
+  description: 戊申，重阜之土。木绝于申，不能克。若见金水多助，则富贵尊荣之格也。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [富贵尊荣之格]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 24, school: 万民英}
+- id: auto_三命通会_019
+  name: 火相助则吉
+  description: 己酉，自败之土。其气不足，借火以相助之。见丁卯、丁酉火则吉，切忌死绝。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, type: 火}
+  result:
+    texts: [吉]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 25, school: 万民英}
+- id: auto_三命通会_020
+  name: 水土相助为贵
+  description: 庚戌、辛亥，渐成之金。不可见火，恐有所伤。若得水、土相之为贵。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, type: 水}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, type: 土}
+  result:
+    texts: [为贵]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 25, school: 万民英}
+- id: auto_三命通会_021
+  name: 遇死绝则富贵
+  description: 壬子，专位之木，癸丑，偏库之木。遇死绝则富贵、生旺则贫贱；
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1, type: 水}
+  result:
+    texts: [富贵]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 25, school: 万民英}
+- id: auto_三命通会_022
+  name: 见壬寅、癸卯之金则为优裕
+  description: 甲寅、乙卯，自死之水。虽然死病，土不能克，盖支干二木可以制土。若见壬寅、癸卯之金，则为优裕。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1, type: 水}
+  result:
+    texts: [则为优裕]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 25, school: 万民英}
+- id: auto_三命通会_023
+  name: 丙辰土正印规则
+  description: 丙辰土为正印，建五福吉会之德。禀之者类皆亨大有为，不富即贵，惟犯冲者多为僧道。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [类皆亨大有为，不富即贵]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 26, school: 万民英}
+- id: auto_三命通会_024
+  name: 丁巳土不为绝规则
+  description: 又不为绝，盖一土居二火之下，在父母之乡，乘天属之恩，故不为绝。木不能克，火多益佳。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [木不能克，火多益佳]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 26, school: 万民英}
+- id: auto_三命通会_025
+  name: 己未火衰规则
+  description: 己未，衰火，含余藏宝之气，春夏之月，运入沈潜之乡，则明达峻敏，福庆深远
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 偏财
+      count: {gte: 1}
+  result:
+    texts: [春夏之月，运入沈潜之乡，则明达峻敏，福庆深远]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 26, school: 万民英}
+- id: auto_三命通会_026
+  name: 庚申木入格规则
+  description: 庚申、辛酉二木，金居木上，因金以成器，忌再见金，致毁其器。若见甲申、乙酉水则入格。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - {type: ten_shen, name: 比劫, description: 金居木上, description_type: text, description_value: 忌再见金，致毁其器}
+    - {type: ten_shen, name: 正印, description: 若见甲申、乙酉水, description_type: text, description_value: 则入格}
+  result:
+    texts: [入贵格则是英杰之才，立不世之功]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 26, school: 万民英}
+- id: auto_三命通会_027
+  name: 壬戌癸亥水规则
+  description: 癸亥，临官之水，名曰大海水。盖支干、纳音皆水，忌见群水，虽壬辰水库亦不能当。不忌他土，死绝则吉，生旺则泛滥无所归也
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [死绝则吉，生旺则泛滥无所归]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 26, school: 万民英}
+- id: auto_三命通会_028
+  name: 戊戌之木不畏金
+  description: 戊戌之木不怕于金。何以辩之？丑中金库，木不为鬼；戌中有火，金反受其殃。若戊戌之木，二土在上，一木在下，埋在二土之内，尚未萌芽，不见其形，是土盛木弱。余皆仿此。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count:
+          gte: null
+          lte: null
+          exact: true
+          lt: null
+          gt: null
+          ne: null
+          eq: null
+          nin: null
+          in: null
+          options: {/^gte$/: true, /^gt$/: true, /^lte$/: true, /^lt$/: true, /^ne$/: true, /^eq$/: true, /^nin$/: true, /^in$/: true,
+            /^options$/: true, type: object}
+      十神:
+        name: 正印
+        count:
+          lte: true
+          gte: true
+          exact: false
+          lt: null
+          gt: null
+          ne: null
+          eq: null
+          nin: null
+          in: null
+          options: {/^gte$/: true, /^gt$/: true, /^lte$/: true, /^lt$/: true, /^ne$/: true, /^eq$/: true, /^nin$/: true, /^in$/: true,
+            /^options$/: true, type: object}
+      派生事实: {name: 身弱, expected: true, type: boolean}
+    type: object
+  result:
+    texts: [戊戌之木不怕于金]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 29, school: 万民英}
+- id: auto_三命通会_029
+  name: 庚寅木、丁巳土不畏金木之鬼
+  description: 庚寅木、丁巳土不嫌金木之鬼。金至寅宫，虽为鬼而金绝在寅，故不为鬼；木至巳宫，而巳有生金克木，故不为鬼。若庚寅木逢壬申金，相冲受克。余皆仿此。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count:
+          gte: true
+          lte: null
+          exact: false
+          lt: null
+          gt: null
+          ne: null
+          eq: null
+          nin: null
+          in: null
+          options: {/^gte$/: true, /^gt$/: true, /^lte$/: true, /^lt$/: true, /^ne$/: true, /^eq$/: true, /^nin$/: true, /^in$/: true,
+            /^options$/: true, type: object}
+      十神:
+        name: 食神
+        count:
+          gte: true
+          lte: null
+          exact: false
+          lt: null
+          gt: null
+          ne: null
+          eq: null
+          nin: null
+          in: null
+          options: {/^gte$/: true, /^gt$/: true, /^lte$/: true, /^lt$/: true, /^ne$/: true, /^eq$/: true, /^nin$/: true, /^in$/: true,
+            /^options$/: true, type: object}
+      派生事实: {name: 身旺, expected: true, type: boolean}
+    type: object
+  result:
+    texts: [庚寅木、丁巳土不嫌金木之鬼]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 29, school: 万民英}
+- id: auto_三命通会_030
+  name: 庚午之土不畏木鬼
+  description: 庚午之土，乘南方旺火以养其形，戊申之土自生，庚子之土自盈，不忌木鬼。盖木至午死，申绝子败，又自强之土何伤？余皆仿此。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count:
+          gte: true
+          lte: null
+          exact: false
+          lt: null
+          gt: null
+          ne: null
+          eq: null
+          nin: null
+          in: null
+          options: {/^gte$/: true, /^gt$/: true, /^lte$/: true, /^lt$/: true, /^ne$/: true, /^eq$/: true, /^nin$/: true, /^in$/: true,
+            /^options$/: true, type: object}
+      派生事实: {name: 身旺, expected: true, type: boolean}
+    type: object
+  result:
+    texts: [庚午之土不忌木鬼]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 29, school: 万民英}
+- id: auto_三命通会_031
+  name: 壬申、癸酉、庚戌、辛亥四金气壮不畏鬼
+  description: 壬申，癸酉、庚戌、辛亥四金气壮，不嫌于鬼。戊子之火不畏其鬼，水中霹雳之火，神龙有之，盖有水则雷方鸣，若逢丙午、于未天上水、则有所忌；有相战之功。大凡本命支干受伤
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count:
+          gte: true
+          lte: null
+          exact: false
+          lt: null
+          gt: null
+          ne: null
+          eq: null
+          nin: null
+          in: null
+          options: {/^gte$/: true, /^gt$/: true, /^lte$/: true, /^lt$/: true, /^ne$/: true, /^eq$/: true, /^nin$/: true, /^in$/: true,
+            /^options$/: true, type: object}
+      派生事实: {name: 身旺, expected: true, type: boolean}
+    type: object
+  result:
+    texts: [壬申，癸酉、庚戌、辛亥四金气壮，不嫌于鬼]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 29, school: 万民英}
+- id: auto_三命通会_032
+  name: 珠藏渊海格
+  description: 妙选有珠藏渊海格，以甲子见癸亥，是不用火；逢空有蚌珠照月格，以甲子见己未，是欲合化互贵。盖以海金无形，非空冲则不能出现，而乙丑金库，非旺火则不能陶铸故也。如甲子
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正官
+          count: {gte: 1}
+  result:
+    texts: [此等格局，无有不贵]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 31, school: 万民英}
+- id: auto_三命通会_033
+  name: 蚌珠照月格
+  description: 妙选有珠藏渊海格，以甲子见癸亥，是不用火；逢空有蚌珠照月格，以甲子见己未，是欲合化互贵。盖以海金无形，非空冲则不能出现，而乙丑金库，非旺火则不能陶铸故也。如甲子
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [此等格局，无有不贵]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 31, school: 万民英}
+- id: auto_三命通会_034
+  name: 金泊金格局
+  description: 金泊金者，润色杯盘，增光宫室，打薄须借乎别金，描彩必假乎水力。此金甚微，非木则无所依。以平地为上，有此不宜见火，有火主夭。遇太阳为日间之显，二火相反，不宜同见。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正官
+          count: {gte: 1}
+  result:
+    texts: [此金体薄，有清水助之，亦吉。惟忌炉火，就位相克。]
+    aspects: [事业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 31, school: 万民英}
+- id: auto_三命通会_035
+  name: 砂中金逢火则燥
+  description: 此金非炉火则不能制，但甲午见丙寅，寅中火生，寅午合局，柱无长生之土则燥，更值木助。主疾夭；丙午纳音虽水，而支干纯火，加逢尤凶。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 食伤
+        count: {gte: 1}
+  result:
+    texts: [主疾夭]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 33, school: 万民英}
+- id: auto_三命通会_036
+  name: 剑锋金喜火制
+  description: 丙戌之土中藏火库，乃喜见之金，为同类最喜，清气为上。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [为同类最喜，清气为上]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 33, school: 万民英}
+- id: auto_三命通会_037
+  name: 剑锋金上格
+  description: 大溪、海水，日时相逢为上格
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [为上格]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_038
+  name: 剑锋金秋生更吉
+  description: 秋生更吉
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [秋生更吉]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_039
+  name: 剑锋金宝剑化为青龙
+  description: 日时遇长流在壬辰，为宝剑化为青龙
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [为宝剑化为青龙]
+    aspects: [学业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_040
+  name: 剑锋金癸丑最吉
+  description: 癸丑为剑气冲头，最吉
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [最吉]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_041
+  name: 剑锋金松柏杨柳吉
+  description: 松柏、杨柳亦吉
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [吉]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_042
+  name: 剑锋金大林平地劳苦
+  description: 大林、平地嫌有土制，主劳苦
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [主劳苦]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_043
+  name: 剑锋金阴阳交遇上格
+  description: 火见神龙，阴阳交遇，如壬申逢己丑、癸酉逢戊子，方为上格
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [方为上格]
+    aspects: [事业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_044
+  name: 剑锋金无水救夭
+  description: 遇天上、炉中二火，无水救则夭
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [无水救则夭]
+    aspects: [事业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_045
+  name: 剑锋金金喜同类
+  description: 金喜同类，如壬申见壬申，癸酉见癸酉，有木制之，是谓盘根错节，所以别利器也
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    ten_shen:
+      name: 比肩
+      count: {gte: 1}
+  result:
+    texts: [有木制之，是谓盘根错节，所以别利器也]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_046
+  name: 剑锋金无木主带疾
+  description: 无木主带疾
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    ten_shen:
+      name: 比肩
+      count: {gte: 1}
+  result:
+    texts: [无木主带疾]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_047
+  name: 钗钏金唯宜静水
+  description: 此金藏之闺阁，唯宜静水，井涧、溪流，见之皆吉
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [唯宜静水，井涧、溪流，见之皆吉]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_048
+  name: 钗钏金多见泛
+  description: 多见则泛
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [多见则泛]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_049
+  name: 钗钏金海水贫夭
+  description: 海水贫夭
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [海水贫夭]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_050
+  name: 钗钏金忌丙午真火
+  description: 丙午真火，庚戌所忌
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [所忌]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 34, school: 万民英}
+- id: auto_三命通会_051
+  name: 寅见木多火炎而无水制
+  description: 寅见木多火，炎而无水制，主夭
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 寅
+        count: {gte: 1}
+    - ten_shen:
+        name: 木
+        count: {gte: 2}
+    - not:
+        ten_shen:
+          name: 水
+          count: {gte: 1}
+  result:
+    texts: [主夭]
+  confidence: 0.63
+  provenance: {book: 八字\三命通会.md, chunk_id: 36, school: 万民英}
+- id: auto_三命通会_052
+  name: 天地原有水制
+  description: 天地原有水制，亦主中寿
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 寅
+        count: {gte: 1}
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [亦主中寿]
+  confidence: 0.63
+  provenance: {book: 八字\三命通会.md, chunk_id: 36, school: 万民英}
+- id: auto_三命通会_053
+  name: 命中先爱木
+  description: 命中先爱木，不然火多喜逢之
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+    - ten_shen:
+        name: 木
+        count: {gte: 1}
+  result:
+    texts: [不然火多喜逢之]
+  confidence: 0.63
+  provenance: {book: 八字\三命通会.md, chunk_id: 36, school: 万民英}
+- id: auto_三命通会_054
+  name: 天上火见木
+  description: 此火见木谓之震折，要日时有风与水方得。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1}
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+  result:
+    texts: [见木谓之震折，要日时有风与水方得]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 38, school: 万民英}
+- id: auto_三命通会_055
+  name: 天上火见金
+  description: 见金且能照耀，不能克济。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 金
+        count: {gte: 1}
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+  result:
+    texts: [见金且能照耀，不能克济]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 38, school: 万民英}
+- id: auto_三命通会_056
+  name: 天上火见水
+  description: 水宜涧下，须戊午见丁丑，已未见丙子，阴阳交互，方为福贵
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+  result:
+    texts: [阴阳交互，方为福贵]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 38, school: 万民英}
+- id: auto_三命通会_057
+  name: 水有木相资主爵位崇显
+  description: 水爱井泉、涧下，有木相资，主爵位崇显
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+    - ten_shen:
+        name: 木
+        count: {gte: 1}
+  result:
+    texts: [主爵位崇显]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 40, school: 万民英}
+- id: auto_三命通会_058
+  name: 日时见金为财须有山木助之
+  description: 日时见金为财，须有山木助之则吉，无则凶。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - type: ten_shen
+      name: 正财
+      time: 日时
+      time_operator: in
+      time_value: [日, 时]
+      time_count: {gte: 1}
+  result:
+    texts: [须有山木助之则吉，无则凶]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 41, school: 万民英}
+- id: auto_三命通会_059
+  name: 苍松冬秀格
+  description: 大林木者，枝干撼风，柯条撑月，耸壑昂霄之德，凌云蔽日之功。此木生居东南，春夏之交，长养成林，金假艮土为源，癸丑为山，三命无破陷，最为福厚权贵，戊辰为上，己巳次之
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - {title: 大林木, name: 大林木, description: 此木生居东南，春夏之交，长养成林}
+  result:
+    texts: [最为福厚权贵]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 43, school: 万民英}
+- id: auto_三命通会_060
+  name: 见土为贵
+  description: 此木无论死活，皆欲见土，如己人见甲，虽云化土，然不如辰戌丑未，土局纯金为妙。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - {title: 大林木, name: 大林木, description: 此木生居东南，春夏之交，长养成林}
+    - {title: 见土, name: 见土, description: 此木无论死活，皆欲见土}
+  result:
+    texts: [主富]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 43, school: 万民英}
+- id: auto_三命通会_061
+  name: 见甲戌乙亥烧之主凶夭
+  description: 若此木已死在山之下；见甲戌乙亥烧之，主凶夭
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - {title: 大林木, name: 大林木, description: 此木生居东南，春夏之交，长养成林}
+    - {title: 见甲戌乙亥烧之, name: 见甲戌乙亥烧之, description: 见甲戌乙亥烧之}
+  result:
+    texts: [主凶夭]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 43, school: 万民英}
+- id: auto_三命通会_062
+  name: 见丁未带贵
+  description: 水见天河，戊辰见丁未带贵，虽无土与山，亦主有衣食
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - {title: 大林木, name: 大林木, description: 此木生居东南，春夏之交，长养成林}
+    - {title: 见丁未带贵, name: 见丁未带贵, description: 戊辰见丁未带贵}
+  result:
+    texts: [虽无土与山，亦主有衣食]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 43, school: 万民英}
+- id: auto_三命通会_063
+  name: 见癸亥为贵
+  description: 妙选有苍龙驾海格，是戊辰见癸亥为贵，涧下丁丑最吉，丙子不如
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - {title: 大林木, name: 大林木, description: 此木生居东南，春夏之交，长养成林}
+    - {title: 见癸亥为贵, name: 见癸亥为贵, description: 戊辰见癸亥为贵}
+  result:
+    texts: [是戊辰见癸亥为贵]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 43, school: 万民英}
+- id: auto_三命通会_064
+  name: 寒谷回春
+  description: 得寅卯为寒谷回春，亦贵论也。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - strings: [得寅卯]
+  result:
+    texts: [亦贵论也]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 47, school: 万民英}
+- id: auto_三命通会_065
+  name: 壁上土逢子午吉庆
+  description: 壁上土者，恃栋依梁，兴门立户，却暑御寒之德，遮霜护雪之功。此乃人间壁土，非平地何以为靠？子午，天地正柱，逢之尤为吉庆。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - strings: [壁上土]
+    - strings: [子午]
+  result:
+    texts: [尤为吉庆]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 47, school: 万民英}
+- id: auto_三命通会_066
+  name: 壁上土遇木可为主
+  description: 凡见木皆可为主。
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - strings: [壁上土]
+    - strings: [凡见木]
+  result:
+    texts: [皆可为主]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 47, school: 万民英}
+- id: auto_三命通会_067
+  name: 城头土遇路旁为已成之土
+  description: 凡遇见路旁，为已成之土
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英]
+  conditions:
+    all:
+    - strings: [城头土]
+    - strings: [遇见路旁]
+  result:
+    texts: [为已成之土]
+  confidence: 0.56
+  provenance: {book: 八字\三命通会.md, chunk_id: 47, school: 万民英}
+- id: auto_三命通会_068
+  name: 砂中土得天上火照
+  description: 砂中土者，浪回所积，波渚而成，龙蛇盘隐之宫，陵谷变迁之地。此土清秀，唯喜清金养之，更得犯净之土，主早贵；钗、砂、剑、泊此四金清秀相助，如丙人见辛亥为丙丁入于乾户
+  schools: [万民英]
+  priority: 3
+  layer: 1
+  tags: [万民英, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 4, name: 清金}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 4, name: 天上火}
+  result:
+    texts: [亦可]
+    aspects: [事业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\三命通会.md, chunk_id: 48, school: 万民英}

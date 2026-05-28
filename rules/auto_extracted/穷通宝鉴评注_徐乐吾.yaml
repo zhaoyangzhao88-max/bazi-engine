@@ -1,0 +1,1640 @@
+- id: auto_穷通宝鉴评注_徐乐吾_001
+  name: 活木见火则通明
+  description: 活木见火，则成通明之象
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [成通明之象]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 24, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_002
+  name: 活木见金则伤而成栋梁
+  description: 活木见金则伤，而成栋梁之器
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [则伤，而成栋梁之器]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 24, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_003
+  name: 死木得金而造
+  description: 死木得金而造
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [得金而造]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 24, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_004
+  name: 金木相等格为斲轮
+  description: 金木相等，格为斲轮
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [格为斲轮]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 24, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_005
+  name: 秋生忌金重
+  description: 若向秋生，反傷于斧，是秋生忌金重也
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [忌金重]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 24, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_006
+  name: 春木见土规则
+  description: 春木见土。土，木之财也。三春木旺土虚，然初春木嫩不能克土，暮春土旺，亦防木折。总之春木见土，为配合辅佐。③少见则喜，多见则忌，不宜喧宾夺主也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1, lte: 2, description: 少见}
+  result:
+    texts: [为配合辅佐，少见则喜]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 26, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_007
+  name: 春木见金规则
+  description: 得一点庚金，而有土以生之，则贵。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, lte: 1, description: 一点庚金}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, description: 有土以生之}
+  result:
+    texts: [则贵]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 26, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_008
+  name: 夏木见水规则
+  description: 三夏木性枯槁，故其最需要者为水，得水为用，最为上格。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, description: 得水为用}
+  result:
+    texts: [最为上格]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 26, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_009
+  name: 初秋时宜水土相资
+  description: 初秋之时，火气未除，尤喜水土以滋。... 但秋水性寒，滋木不秀，必得土栽培，木之根基方固。故水土必相资为用，用水不能无土也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+  result:
+    texts: [木之根基方固]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 28, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_010
+  name: 仲秋时宜刚金修削
+  description: 仲秋之令，果已成实，欲得刚金以修削。... 死木得金而造，庚辛必利，正言仲秋之木也。... 惟得金则大用以彰，所谓斧斤斫削，而成梁栋之材是也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 金
+      count: {gte: 1}
+  result:
+    texts: [木之生气内敛，宜加剪除，而成梁栋之材]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 28, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_011
+  name: 暮秋时宜火制金水
+  description: 霜降后不宜水盛，水盛则木漂；寒露节又喜火炎，火炎则木实。... 秋气已深，木不胜秋气之摧残，用金须有火制，用水用土，皆宜火为配合，得火温暖，水之根气自固，故火炎
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+  result:
+    texts: [木实，植根深固]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 28, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_012
+  name: 木多土厚不利自任
+  description: 木多有多材之美，土厚无自任之能。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 2}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+  result:
+    texts: [无自任之能]
+  confidence: 0.42
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 28, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_013
+  name: 冬木用火
+  description: 三冬时节，木气归根，金不能克水反冻木，木虽有病，孰为辅助？惟有年月支，临东南木火生旺之地则吉寅卯辰巳午未，临西北死绝之地则忌申酉戌亥子丑，大运同论。寒木向阳，此
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1, lte: 120, season: 冬}
+  result:
+    texts: [临东南木火生旺之地则吉]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 30, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_014
+  name: 火多不实
+  description: 故火多则不实，火烈则伤物。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 火
+      count: {gte: 1, lte: 120, season: 任意}
+  result:
+    texts: [火多则不实，火烈则伤物]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 30, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_015
+  name: 火性炎上
+  description: 火性炎上，行于东南，顺火之性，欣欣向荣；行于西北，逆火之性，渐次熄灭。故生居南方者，果断有为；生居北方者，拘谨畏意。运程亦喜东南，忌西北，炎上格，行西北运多不贵
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1, lte: 120, season: 任意}
+  result:
+    texts: [行于东南，顺火之性，欣欣向荣；行于西北，逆火之性，渐次熄灭。故生居南方者，果断有为；生居北方者，拘谨畏意。运程亦喜东南，忌西北，炎上格，行西北运多不贵。]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 30, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_016
+  name: 春火忌木多
+  description: 春忌见木，恶其焚也；夏忌见土，恶其晦也；秋忌见金，金难克制；冬忌见水，水旺则灭。故春火欲明不欲炎，炎则不实；秋火欲藏不欲明，明则太燥；冬火欲生不欲杀，杀则熄灭。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 2, season: 春}
+    - ten_shen:
+        name: 食神
+        count: {gte: 3, season: 春}
+  result:
+    texts: [春忌木多，木多则有自焚之忧]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 31, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_017
+  name: 夏火忌土旺
+  description: 春忌见木，恶其焚也；夏忌见土，恶其晦也；秋忌见金，金难克制；冬忌见水，水旺则灭。故春火欲明不欲炎，炎则不实；秋火欲藏不欲明，明则太燥；冬火欲生不欲杀，杀则熄灭。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, lte: 2, season: 夏}
+    - ten_shen:
+        name: 正财
+        count: {gte: 3, season: 夏}
+  result:
+    texts: [夏忌土旺，土旺则晦光]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 31, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_018
+  name: 秋火忌金多
+  description: 春忌见木，恶其焚也；夏忌见土，恶其晦也；秋忌见金，金难克制；冬忌见水，水旺则灭。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 3, season: 秋}
+  result:
+    texts: [秋忌见金，金难克制]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 31, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_019
+  name: 冬火忌水旺
+  description: 春忌见木，恶其焚也；夏忌见土，恶其晦也；秋忌见金，金难克制；冬忌见水，水旺则灭。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    ten_shen:
+      name: 伤官
+      count: {gte: 3, season: 冬}
+  result:
+    texts: [冬忌见水，水旺则灭]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 31, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_020
+  name: 春火用食制煞
+  description: 春火用食制煞，非上格。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [非上格]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 32, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_021
+  name: 火土伤官
+  description: 火土伤官，独难言秀气也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+  result:
+    texts: [独难言秀气]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 32, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_022
+  name: 火炎土燥之局
+  description: 火炎土燥之局，用劫用财，皆不可无水为佐。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+  result:
+    texts: [用劫用财，皆不可无水为佐]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 32, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_023
+  name: 用金
+  description: 见金可以施功，纵重见用财尤遂。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 金
+        count: {gte: 1}
+  result:
+    texts: [重见用财尤遂]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 32, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_024
+  name: 夏火喜煞忌印
+  description: 此言夏火喜煞忌印也。炎炎燥烈，爍石流金，如無水調濟，必遭自焚之殃，此夏暑所以喜時雨也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正印
+          count: {gte: 1}
+  result:
+    texts: [夏火喜煞忌印]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 33, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_025
+  name: 夏月火旺金叠叠必巨富
+  description: 火长夏天金叠叠，必为巨富之格。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [必为巨富之格]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 33, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_026
+  name: 夏火用财用食伤需水配合
+  description: 不論用財用食傷，皆不可無水為配合
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1}
+  result:
+    texts: [皆不可无水为配合]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 33, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_027
+  name: 秋火喜印忌官煞
+  description: 秋月之火，性息体休。火至三秋，气势衰退，如太阳过午将近黄昏，余光虽犹照耀，无复炎烈之威，此秋火之性也。得木生则有复明之庆，遇水克难免须灭之灾。此言秋火，喜印忌官
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1, lte: 12, season: 秋}
+  result:
+    texts: [秋火喜印忌官煞也。火气已衰，光辉不久，得木生之，则有复明之象。将衰之火，见水克之，难免损灭之忧。]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 34, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_028
+  name: 秋火用官煞皆不可无印
+  description: 然有木为救，则可反克为生，故秋火用官煞皆不可无印也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1, lte: 12, season: 秋}
+  result:
+    texts: [秋火用官煞皆不可无印也。]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 34, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_029
+  name: 秋火用食伤用财不能无比劫
+  description: 此言秋火，用食伤，用财，不能无比劫也。火势衰退，见土重则晦其光，金旺乘令，非衰火所能克，故见金多，则损伤其势。土，食伤也。金，财也。见土重金多，唯有得比劫增助其
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1, lte: 12, season: 秋}
+  result:
+    texts: [此言秋火，用食伤，用财，不能无比劫也。]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 34, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_030
+  name: 冬火逢木有救
+  description: 冬见木，绝处逢生，故云有救。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [冬火逢木，绝处逢生，故云有救]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 35, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_031
+  name: 冬火遇水受殃
+  description: 遇水克以为殃。冬见木，绝处逢生，故云有救。水正当旺，以旺水克衰火，无木为救，必受其殃
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [冬火遇水，无木为救，必受其殃]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 35, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_032
+  name: 冬火用木生火
+  description: 用木生火，更宜有土制水，单见寒土，力独不足
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [冬火用木生火，更宜有土制水，单见寒土，力独不足]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 35, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_033
+  name: 冬金衰弱不受火克
+  description: 冬金虽衰，决非衰绝之火所能克金财也，身弱反受其困
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, lte: 12, season: 冬}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [冬金虽衰，决非衰绝之火所能克金财也，身弱反受其困]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 35, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_034
+  name: 冬火见比助为旺
+  description: 十二月丙火而见比助，反作旺论也
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [冬至火届绝灭之际，一阳来复，生机已动，见比助，反作旺论也]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 35, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_035
+  name: 土聚辰未，有滋生之力
+  description: 土聚辰未，有滋生之力；若更所有之五行有气，必主富贵。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 4, step: 1, name: 土}
+  result:
+    texts: [必主富贵]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 38, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_036
+  name: 土聚戌丑，须有水以润之
+  description: 土聚戌丑，须有水以润之，火以暄之。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1, lte: 4, step: 1, name: 土}
+  result:
+    texts: [须有水以润之]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 38, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_037
+  name: 太实而无水，则嫌太燥
+  description: 若太实而无水，则嫌太燥，燥则不和。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1, lte: 4, step: 1, name: 土}
+  result:
+    texts: [则嫌太燥]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 38, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_038
+  name: 太实而无木则不灵
+  description: 太实而无木则不灵
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1, lte: 4, step: 1, name: 土}
+  result:
+    texts: [则不灵]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 38, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_039
+  name: 水多则溃散无用
+  description: 水多则溃散无用
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 4, step: 1, name: 水}
+  result:
+    texts: [则溃散无用]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 38, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_040
+  name: 无火则土不实
+  description: 无火则土不实
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 0, lte: 0, step: 1, name: 火}
+  result:
+    texts: [土不实]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 38, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_041
+  name: 火多则亢旱焦拆
+  description: 火多则亢旱焦拆
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 4, step: 1, name: 火}
+  result:
+    texts: [则亢旱焦拆]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 38, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_042
+  name: 丑宫自有癸水膏润，只要见丙火照暖，即能生长万物
+  description: 丑宫自有癸水膏润，只要见丙火照暖，即能生长万物。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1, lte: 1, step: 1, name: 丑宫}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 1, step: 1, name: 丙火}
+  result:
+    texts: [即能生长万物]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 38, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_043
+  name: 春土喜火生扶
+  description: 春木秉令，得火则化克为生，为杀印相生格，如无火生扶，衰土遇旺木，必遭倾陷矣。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: true}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {lte: 0}
+  result:
+    texts: [春土得火生扶为祥，化克为生，为杀印相生格]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 39, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_044
+  name: 春土忌木太过
+  description: 木旺则土自弱，虽附火生寅，而强弱之性质不同。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 食神
+      count: {gte: 1}
+  result:
+    texts: [春土忌木太过，木旺则土自弱]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 39, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_045
+  name: 春土喜土比助
+  description: 得比劫扶助，则可以制水成功。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 比肩
+      count: {gte: 1}
+  result:
+    texts: [春土得比劫扶助，则可以制水成功]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 39, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_046
+  name: 春土喜金制木
+  description: 得金制木，亦为有益。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [春土得金制木，亦为有益]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 39, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_047
+  name: 春土忌金太多
+  description: 然不可太多，多则盗泄土气，暗受其损矣。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 2}
+  result:
+    texts: [金太多，仍盗土气]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 39, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_048
+  name: 夏土喜水滋潤
+  description: 得盛水滋潤成功
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [夏土得盛水滋润成功]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 39, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_049
+  name: 夏土得盛水滋潤成功
+  description: 得盛水滋潤成功，忌旺火煅煉焦坼。木助火炎，水克無礙；金生水泛，妻財有益。見比肩寒滯不通，如太過又宜木克。此言夏土之用。三夏火土同行，土性燥烈，得盛水，正是土潤溽
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [滋潤成功]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 40, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_050
+  name: 夏土忌旺火煅煉焦坼
+  description: 得盛水滋潤成功，忌旺火煅煉焦坼。木助火炎，水克無礙；金生水泛，妻財有益。見比肩寒滯不通，如太過又宜木克。此言夏土之用。三夏火土同行，土性燥烈，得盛水，正是土潤溽
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [焦坼]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 40, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_051
+  name: 秋月之土，子旺母衰
+  description: 秋月之土，子旺母衰。三秋金神秉令。土，金之母也。子旺母氣自衰，內氣虛弱，秋土之性也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [子旺母衰]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 40, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_052
+  name: 三秋金神主旺之時，更見多金耗竊土氣
+  description: 三秋金神主旺之時，更見多金耗竊土氣，土愈衰矣。木值休囚之際，遇旺金之氣，自然受制，性質純良
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [土愈衰矣]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 40, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_053
+  name: 秋土得火则实
+  description: 三秋土性虚寒，得火则实，故秋土不能离火也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 秋}
+  result:
+    texts: [虚寒之土得火则实]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 41, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_054
+  name: 秋土得比肩则增力
+  description: 秋土虚弱，得比肩则增其力。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 秋}
+  result:
+    texts: [秋土虚弱得比肩则增其力]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 41, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_055
+  name: 冬土喜火温暖
+  description: 三冬天寒地冻，万物收藏之时，惟喜得火，土脉温暖，万物始有生机。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [冬土喜火温暖，万物始有生机]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 41, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_056
+  name: 水旺才丰
+  description: 水旺才丰，金多子秀，火盛有荣，水多无咎。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [水旺则才丰]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 41, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_057
+  name: 金多子秀
+  description: 水旺才丰，金多子秀，火盛有荣，水多无咎。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [金多则子秀]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 41, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_058
+  name: 火盛有荣
+  description: 水旺才丰，金多子秀，火盛有荣，水多无咎。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [火盛则有荣]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 41, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_059
+  name: 水多无咎
+  description: 水旺才丰，金多子秀，火盛有荣，水多无咎。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [水多则无咎]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 41, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_060
+  name: 比肩协助更佳
+  description: 再加比肩协助为佳，更喜身主康强足寿。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, season: 冬}
+  result:
+    texts: [见比肩扶助则更佳]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 41, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_061
+  name: 金火相均格名鑄印
+  description: 金火二者，以相均為貴，金火相均，格名鑄印。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 1.5}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 1.5}
+  result:
+    texts: [格名鑄印]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 44, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_062
+  name: 金火两旺格名乘轩
+  description: 金火两旺，格名乘轩
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1.5}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1.5}
+  result:
+    texts: [格名乘轩]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 44, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_063
+  name: 金火两停为美
+  description: 金火以两停为美，故两金两火最上。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [两金两火最上]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 44, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_064
+  name: 金成火灭
+  description: 金成火灭者，金至申酉之地为成，火至申酉乃病死之位。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [金至申酉之地为成，火至申酉乃病死之位]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 44, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_065
+  name: 金火不均不利
+  description: 金行死衰，则火过旺；火行死衰，则金过旺，皆不均也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    any:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1.5}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1.5}
+  result:
+    texts: [金行死衰，则火过旺；火行死衰，则金过旺，皆不均也]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 44, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_066
+  name: 金见水为食神伤官
+  description: 金見水為食神傷官
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [金见水为食神伤官]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 45, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_067
+  name: 金少见水则金之气泄尽
+  description: 金少而見水，則金之氣泄盡，沉淪無用
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {lte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [金之气泄尽，沉淪無用]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 45, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_068
+  name: 金生冬令水旺见水多不以贵取
+  description: 金生冬令，水旺之時而見水多，金水傷官，不以貴取也
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [不以貴取也]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 45, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_069
+  name: 金见土为印土薄而润则能生金
+  description: 金見土為印，然土薄而潤，則能生金
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [能生金]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 45, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_070
+  name: 金见木为财身旺能任其财必为富贵
+  description: 金見木為財，身旺能任其財，必為富貴
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [必為富貴]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 45, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_071
+  name: 身弱财多反为财困
+  description: 身弱財多，反為財困
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [反為財困]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 45, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_072
+  name: 春月之金贵乎火气为荣
+  description: 春月之金，餘寒未盡，貴乎火氣為榮
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [贵乎火气为荣]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 45, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_073
+  name: 春金不能无土而土多有埋金之忧
+  description: 春金不能无土，而土多有埋金之忧
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [不能无土，而土多有埋金之忧]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 45, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_074
+  name: 春金不能无火而火旺有熔之虑
+  description: 春金不能无火，而火旺有熔之虑
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [不能无火，而火旺有熔之虑]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 45, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_075
+  name: 春金需土辅
+  description: 总之春金不能无土，而土多有埋金之忧；不能无火，而火旺有熔之虑，言厚土为辅者，三春木旺之时，土气虚浮，不厚则不能得辅金之用也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 2, description: 土气虚浮，不厚则不能得辅金之用也}
+  result:
+    texts: [春金需土辅]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 46, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_076
+  name: 春金需火制
+  description: 金来比助，扶持最妙。比而无火，失类非良。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 2, description: 春金需土辅}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1, lte: 2, description: 比而无火，失类非良}
+  result:
+    texts: [春金需火制]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 46, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_077
+  name: 夏金畏死绝
+  description: 夏月之金，尤为柔弱。形质未具，尤嫌死绝。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 2, description: 夏金体性柔弱}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 2, description: 年日时支，再临死绝之位}
+  result:
+    texts: [夏金畏死绝]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 46, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_078
+  name: 夏金不畏火多
+  description: 夏金体性柔弱，何以火多不畏？盖巳午未月，皆暗藏土，暗土虽不能生金，有土隔之，火亦不能熔金
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 2, description: 夏金体性柔弱}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1, lte: 2, description: 火多不畏}
+  result:
+    texts: [夏金不畏火多]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 46, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_079
+  name: 夏金喜土润生金
+  description: 夏金喜土，只宜一二点，更须有水润之。土润生金，为最适宜。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {lte: 2, gte: 1, note: 只宜一二点}
+  result:
+    texts: [土润生金，为最适宜]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 47, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_080
+  name: 秋金用官杀喜财
+  description: 故秋金用官杀，喜财相生，不宜以印为辅，以损为益也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1, note: 用官杀}
+  result:
+    texts: [秋金用官杀，喜财相生，不宜以印为辅，以损为益也。]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 47, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_081
+  name: 强金得水挫其锋
+  description: 强金得水，方挫其锋，气旺得泄，金清水秀，愈显其精神，为金水伤官格。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true, note: 强金}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, note: 得水}
+  result:
+    texts: [气旺得泄，金清水秀，愈显其精神，为金水伤官格。]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 47, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_082
+  name: 金水伤官格
+  description: ①強金得水，方挫其鋒，氣旺得泄，金清水秀，愈顯其精神，為金水傷官格。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [金清水秀，愈顯其精神]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 48, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_083
+  name: 食神生财格
+  description: 以水培木，而金任之，为食神生财格，皆上格也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [为食神生财格]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 48, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_084
+  name: 冬金遇旺水
+  description: 水为时令旺气，金见水为真伤官，金能生水，水旺金沉，衰金遇旺水，有沉潛之患，不能以傷官為用也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [衰金遇旺水，有沉潛之患]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 48, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_085
+  name: 火土相生温养金
+  description: 火土相生，金得温养，方能显其用，故云：子母成功。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [金得温养，方能显其用]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 48, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_086
+  name: 官杀助印
+  description: 印亦无益，必须有官杀助之，方得温养之利。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [方得温养之利]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 49, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_087
+  name: 金水伤官不能离官
+  description: 金水伤官，不能离官
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    ten_shen:
+      name: 伤官
+      count: {gte: 1}
+  result:
+    texts: [不能离官]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 49, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_088
+  name: 土金印绶不能缺官
+  description: 土金印绶，亦不能缺官
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [不能缺官]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 49, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_089
+  name: 坐下财官多主富贵
+  description: 坐下财官，多主富贵
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [多主富贵]
+    aspects: [事业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 49, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_090
+  name: 水火均则合既济之美
+  description: 水火均，则合既济之美
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [合既济之美]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 49, school: 徐乐吾}
+- id: auto_穷通宝鉴评注_徐乐吾_091
+  name: 水土混则有浊源之凶
+  description: 水土混，则有浊源之凶
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [有浊源之凶]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴评注-徐乐吾.txt, chunk_id: 49, school: 徐乐吾}

@@ -1,0 +1,238 @@
+# 紫微斗数中州派规则
+# 来源：许铨仁《紫微斗数第一本书》+ 陈世兴《紫微斗数进阶》
+# 系统：路线A — 基于八字事实的紫微参考视角
+
+- id: ziwei_hua_lu_ming_gong
+  name: 生年禄在命宫
+  schools: [紫微中州派]
+  layer: 1
+  priority: 3
+  tags: [紫微, 化禄, 性格]
+  conditions:
+    all:
+      - derived_fact: {name: "身旺", expected: true}
+      - ten_shen: {name: "比肩", count: {gte: 2}}
+  result:
+    texts:
+      - 命宫化禄，主忙碌随和，个性乐于施舍，人缘极佳
+      - 禄入命宫，福禄自来，一生衣食无虞
+    aspects: [性格, 财运]
+  confidence: 0.55
+  provenance: {book: "许铨仁紫微第一本", school: 紫微中州派}
+
+- id: ziwei_hua_lu_xiong_di
+  name: 生年禄在兄弟宫
+  schools: [紫微中州派]
+  layer: 1
+  priority: 3
+  tags: [紫微, 化禄, 六亲]
+  conditions:
+    all:
+      - ten_shen: {name: "比肩", count: {gte: 1}}
+      - ten_shen: {name: "劫财", count: {gte: 1}}
+  result:
+    texts:
+      - 禄入兄弟宫，兄弟姐妹聪明有才，缘分深厚，可借助手足之力发财
+    aspects: [六亲, 财运]
+  confidence: 0.52
+  provenance: {book: "许铨仁紫微第一本", school: 紫微中州派}
+
+- id: ziwei_hua_lu_zi_nv
+  name: 生年禄在子女宫
+  schools: [紫微中州派]
+  layer: 1
+  priority: 3
+  tags: [紫微, 化禄, 六亲]
+  conditions:
+    all:
+      - ten_shen: {name: "食神", count: {gte: 1}}
+      - derived_fact: {name: "身旺", expected: false}
+  result:
+    texts:
+      - 禄入子女宫，子女有福禄，可得子女财或合伙财，桃花财旺
+    aspects: [六亲, 财运]
+  confidence: 0.52
+  provenance: {book: "许铨仁紫微第一本", school: 紫微中州派}
+
+- id: ziwei_hua_ji_ming_gong
+  name: 化忌入命宫
+  schools: [紫微中州派]
+  layer: 1
+  priority: 3
+  tags: [紫微, 化忌, 性格]
+  conditions:
+    all:
+      - ten_shen: {name: "七杀", count: {gte: 1}}
+      - derived_fact: {name: "身弱", expected: true}
+      - derived_fact: {name: "杀印相生可能", expected: false}
+  result:
+    texts:
+      - 化忌守命，劳碌奔波，多逢是非阻滞，须化解方能转运
+      - 忌入命宫，主一生多波折，早年尤需谨慎
+    aspects: [性格, 运势]
+  confidence: 0.58
+  provenance: {book: "许铨仁紫微第一本", school: 紫微中州派}
+
+- id: ziwei_guan_lu_gong_wang
+  name: 官禄宫旺
+  schools: [紫微中州派]
+  layer: 1
+  priority: 3
+  tags: [紫微, 官禄, 事业]
+  conditions:
+    all:
+      - ten_shen: {name: "正官", count: {gte: 1}}
+      - derived_fact: {name: "身旺", expected: true}
+  result:
+    texts:
+      - 官禄宫有力，事业气数旺，功名官运可期，适合从政或大机构任职
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: "陈世兴紫微进阶", school: 紫微中州派}
+
+- id: ziwei_qian_yi_gong_wang
+  name: 迁移宫旺利外出
+  schools: [紫微中州派]
+  layer: 1
+  priority: 3
+  tags: [紫微, 迁移, 运势]
+  conditions:
+    all:
+      - ten_shen: {name: "偏财", count: {gte: 1}}
+      - derived_fact: {name: "财星≥1", expected: true}
+      - derived_fact: {name: "身旺", expected: true}
+  result:
+    texts:
+      - 迁移宫旺，外出运佳，离乡发展优于守土，老运走势向好
+      - 适合异地或海外发展，机遇多在外地
+    aspects: [迁移, 财运]
+  confidence: 0.54
+  provenance: {book: "许铨仁紫微第一本", school: 紫微中州派}
+
+- id: ziwei_fu_de_gong_ji
+  name: 福德宫受克
+  schools: [紫微中州派]
+  layer: 1
+  priority: 3
+  tags: [紫微, 福德, 健康]
+  conditions:
+    all:
+      - ten_shen: {name: "七杀", count: {gte: 2}}
+      - derived_fact: {name: "身弱", expected: true}
+  result:
+    texts:
+      - 福德宫受压，享福能力弱，内心多忧虑，需修养心性方得安宁
+    aspects: [健康, 性格]
+  confidence: 0.53
+  provenance: {book: "陈世兴紫微进阶", school: 紫微中州派}
+
+- id: ziwei_ji_ru_cai_bo
+  name: 化忌入财帛
+  schools: [紫微中州派]
+  layer: 1
+  priority: 3
+  tags: [紫微, 化忌, 财运]
+  conditions:
+    all:
+      - derived_fact: {name: "财多身弱", expected: true}
+      - ten_shen: {name: "七杀", count: {gte: 1}}
+  result:
+    texts:
+      - 财帛宫化忌，财来财去难积聚，须防破财漏财，理财需格外谨慎
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: "许铨仁紫微第一本", school: 紫微中州派}
+
+- id: ziwei_sha_po_lang_ge
+  name: 紫微杀破狼格
+  schools: [紫微中州派]
+  layer: 1
+  priority: 4
+  tags: [紫微, 格局, 事业]
+  conditions:
+    all:
+      - ten_shen: {name: "七杀", count: {gte: 1}}
+      - ten_shen: {name: "偏财", count: {gte: 1}}
+      - ten_shen: {name: "食神", count: {gte: 1}}
+  result:
+    texts:
+      - 命带杀破狼格局，个性积极进取，善于开创，适合军警商贾，一生多波折但终能成就
+      - 此格局主白手起家，早年辛苦，中晚年方见成就
+    aspects: [事业, 性格]
+  confidence: 0.60
+  provenance: {book: "陈世兴紫微进阶", school: 紫微中州派}
+
+- id: ziwei_ji_ke_ji_chang
+  name: 机月同梁格
+  schools: [紫微中州派]
+  layer: 1
+  priority: 4
+  tags: [紫微, 格局, 事业]
+  conditions:
+    all:
+      - ten_shen: {name: "正印", count: {gte: 1}}
+      - ten_shen: {name: "正官", count: {gte: 1}}
+      - derived_fact: {name: "身旺", expected: true}
+      - derived_fact: {name: "印星≥2", expected: true}
+  result:
+    texts:
+      - 机月同梁格，宜公职、文职、服务业，稳定发展优于冒险，适合大机构任职
+      - 此格主平稳，不宜经商冒险，一生衣食无忧
+    aspects: [事业, 性格]
+  confidence: 0.58
+  provenance: {book: "陈世兴紫微进阶", school: 紫微中州派}
+
+- id: ziwei_zi_wei_zai_hai
+  name: 紫微在亥格
+  schools: [紫微中州派]
+  layer: 2
+  priority: 4
+  tags: [紫微, 格局, 贵气]
+  conditions:
+    all:
+      - derived_fact: {name: "印星≥2", expected: true}
+      - derived_fact: {name: "官杀≥1", expected: true}
+      - derived_fact: {name: "身旺", expected: true}
+      - ten_shen: {name: "正印", count: {gte: 1}}
+  result:
+    texts:
+      - 紫微在亥，主贵气，一生贵人相助，官场顺遂，名誉过人
+    aspects: [事业, 贵人]
+  confidence: 0.55
+  provenance: {book: "紫微斗数全书", school: 紫微中州派}
+
+- id: ziwei_xian_dao_hai_mao_wei
+  name: 限到亥卯未发迹
+  schools: [紫微中州派]
+  layer: 2
+  priority: 4
+  tags: [紫微, 大运, 时机]
+  conditions:
+    all:
+      - derived_fact: {name: "杀印相生可能", expected: true}
+      - derived_fact: {name: "印星≥1", expected: true}
+  result:
+    texts:
+      - 行运逢亥卯未木局，印绶得令，此为黄金运程，宜把握时机大力进取
+    aspects: [大运, 时机]
+  confidence: 0.54
+  provenance: {book: "紫微斗数全书", school: 紫微中州派}
+
+- id: ziwei_wu_tan_chou_wei
+  name: 武贪丑未发迹
+  schools: [紫微中州派]
+  layer: 2
+  priority: 4
+  tags: [紫微, 大运, 财运]
+  conditions:
+    all:
+      - ten_shen: {name: "偏财", count: {gte: 1}}
+      - ten_shen: {name: "七杀", count: {gte: 1}}
+      - derived_fact: {name: "身旺", expected: false}
+  result:
+    texts:
+      - 武贪格逢丑未大运，偏财运爆发，宜把握此窗口期大胆投资经营
+      - 此运财气突至，但需防暴起暴落
+    aspects: [大运, 财运]
+  confidence: 0.56
+  provenance: {book: "紫微斗数全书", school: 紫微中州派}

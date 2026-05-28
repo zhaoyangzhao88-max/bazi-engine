@@ -1,0 +1,1145 @@
+- id: auto_命理约言_001
+  name: 官印格
+  description: 正官格——兼印曰官印格、兼财曰财官格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [正官格兼印曰官印格]
+    aspects: [事业, 学业]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_002
+  name: 财官格
+  description: 正官格——兼印曰官印格、兼财曰财官格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [正官格兼财曰财官格]
+    aspects: [事业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_003
+  name: 煞印格
+  description: 偏官格——兼印曰煞印格、兼财曰财煞格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [偏官格兼印曰煞印格]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_004
+  name: 财煞格
+  description: 偏官格——兼印曰煞印格、兼财曰财煞格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [偏官格兼财曰财煞格]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_005
+  name: 官印格
+  description: 印 格——兼官曰官印格、兼煞曰煞印格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [印格兼官曰官印格]
+    aspects: [事业, 学业]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_006
+  name: 煞印格
+  description: 印 格——兼官曰官印格、兼煞曰煞印格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [印格兼煞曰煞印格]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_007
+  name: 财官格
+  description: 财 格——兼官曰财官格、兼煞曰财煞格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [财格兼官曰财官格]
+    aspects: [事业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_008
+  name: 财煞格
+  description: 财 格——兼官曰财官格、兼煞曰财煞格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [财格兼煞曰财煞格]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_009
+  name: 食神制煞格
+  description: 食神格——用煞曰食神制煞格、用财曰食神生财格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [食神格用煞曰食神制煞格]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_010
+  name: 食神生财格
+  description: 食神格——用煞曰食神制煞格、用财曰食神生财格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [食神格用财曰食神生财格]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_011
+  name: 伤官用印格
+  description: 伤官格——取印曰伤官用印格、取财曰伤官生财格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [伤官格取印曰伤官用印格]
+    aspects: [事业, 学业]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_012
+  name: 伤官生财格
+  description: 伤官格——取印曰伤官用印格、取财曰伤官生财格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [伤官格取财曰伤官生财格]
+    aspects: [事业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 10, school: 陈素庵}
+- id: auto_命理约言_013
+  name: 官印贫贱
+  description: 时失局，官印可以贫贱。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    ten_shen:
+      name: 官杀
+      count: {gte: 1}
+  result:
+    texts: [可以贫贱]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 12, school: 陈素庵}
+- id: auto_命理约言_014
+  name: 弱者宜扶
+  description: 凡弱者宜扶，扶之者即用神也。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [宜扶]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 12, school: 陈素庵}
+- id: auto_命理约言_015
+  name: 强者亦抑
+  description: 凡强者亦抑，抑之者即用神也。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [抑之者即用神]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 12, school: 陈素庵}
+- id: auto_命理约言_016
+  name: 日主中和原则
+  description: 凡日主最贵中和，自然吉多凶少，日主太强太弱，自然吉少凶多。惟可抑之强，可扶之弱，则存乎作用耳。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业, 学业]
+  conditions:
+    not:
+      any:
+      - ten_shen:
+          name: 正印
+          count: {gte: 100, lte: 100, unit: percent}
+      - ten_shen:
+          name: 偏印
+          count: {gte: 100, lte: 100, unit: percent}
+      - ten_shen:
+          name: 正财
+          count: {gte: 100, lte: 100, unit: percent}
+      - ten_shen:
+          name: 偏财
+          count: {gte: 100, lte: 100, unit: percent}
+      - ten_shen:
+          name: 正官
+          count: {gte: 100, lte: 100, unit: percent}
+      - ten_shen:
+          name: 七杀
+          count: {gte: 100, lte: 100, unit: percent}
+      - ten_shen:
+          name: 食神
+          count: {gte: 100, lte: 100, unit: percent}
+      - ten_shen:
+          name: 伤官
+          count: {gte: 100, lte: 100, unit: percent}
+  result:
+    texts: [日主最贵中和，自然吉多凶少]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 17, school: 陈素庵}
+- id: auto_命理约言_017
+  name: 木日强则用金克之
+  description: 木日强，则用金克之，用火泄之
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [用金克之, 用火泄之]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\命理约言.md, chunk_id: 17, school: 陈素庵}
+- id: auto_命理约言_018
+  name: 木日弱则用水生之
+  description: 木日弱，则用水生之，用木助之
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 学业]
+  conditions:
+    ten_shen:
+      name: 偏印
+      count: {gte: 1}
+  result:
+    texts: [用水生之, 用木助之]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\命理约言.md, chunk_id: 17, school: 陈素庵}
+- id: auto_命理约言_019
+  name: 日主强弱规则
+  description: 和而已。旧谓男命日主不嫌于强，然过强则亦取咎。女命日主不嫌于弱，然过弱则亦受亏。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - derived_fact: {name: 身弱, expected: false}
+  result:
+    texts: [男命日主不嫌于强，然过强则亦取咎。女命日主不嫌于弱，然过弱则亦受亏。]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 18, school: 陈素庵}
+- id: auto_命理约言_020
+  name: 时上喜神生旺规则
+  description: 凡局中喜神，引之时上，生旺则俞吉，衰绝则不吉，局中忌神，引之时上，生旺则俞凶，衰绝则不凶。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [凡局中喜神，引之时上，生旺则俞吉，衰绝则不吉。]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 18, school: 陈素庵}
+- id: auto_命理约言_021
+  name: 时上忌神衰绝规则
+  description: 凡局中喜神，引之时上，生旺则俞吉，衰绝则不吉，局中忌神，引之时上，生旺则俞凶，衰绝则不凶。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    derived_fact: {name: 身旺, expected: false}
+  result:
+    texts: [局中忌神，引之时上，生旺则俞凶，衰绝则不凶。]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 18, school: 陈素庵}
+- id: auto_命理约言_022
+  name: 喜神过旺时上克泄规则
+  description: 又有喜神过旺，喜时上克之泄之，凶神无制，喜时上克之化之，较为得力。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [又有喜神过旺，喜时上克之泄之。]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 18, school: 陈素庵}
+- id: auto_命理约言_023
+  name: 凶神无制时上克化规则
+  description: 又有喜神过旺，喜时上克之泄之，凶神无制，喜时上克之化之，较为得力。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    derived_fact: {name: 身旺, expected: false}
+  result:
+    texts: [凶神无制，喜时上克之化之。]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 18, school: 陈素庵}
+- id: auto_命理约言_024
+  name: 官星得时得势
+  description: 官星得时得势与否，适当月令，又透天干为上
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {type: ten_shen, name: 官星, description: 适当月令，又透天干}
+  result:
+    texts: [为上]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 21, school: 陈素庵}
+- id: auto_命理约言_025
+  name: 官星太多需食伤制
+  description: 若官星太多，亦需食伤制之
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    ten_shen:
+      name: 官星
+      count: {gte: 2}
+  result:
+    texts: [需食伤制之]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 21, school: 陈素庵}
+- id: auto_命理约言_026
+  name: 官星强旺遇五忌减贵气
+  description: 官之强旺者，遇此五忌，但减贵气
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {type: ten_shen, name: 官星, description: 强旺}
+    - {type: derived_fact, name: 冲破, description: 有}
+    - {type: derived_fact, name: 伤官, description: 有}
+    - {type: derived_fact, name: 食众暗损, description: 有}
+    - {type: derived_fact, name: 印众泄气, description: 有}
+    - {type: derived_fact, name: 时归死绝, description: 有}
+  result:
+    texts: [减贵气]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 21, school: 陈素庵}
+- id: auto_命理约言_027
+  name: 官星衰弱遇五忌则坏
+  description: 官之衰弱者，遇次五忌，则坏矣
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {type: ten_shen, name: 官星, description: 衰弱}
+    - {type: derived_fact, name: 冲破, description: 有}
+    - {type: derived_fact, name: 伤官, description: 有}
+    - {type: derived_fact, name: 食众暗损, description: 有}
+    - {type: derived_fact, name: 印众泄气, description: 有}
+    - {type: derived_fact, name: 时归死绝, description: 有}
+  result:
+    texts: [则坏矣]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 21, school: 陈素庵}
+- id: auto_命理约言_028
+  name: 日干强则煞星不制
+  description: 日干强，则一点煞星亦可不制
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [一点煞星亦可不制]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 22, school: 陈素庵}
+- id: auto_命理约言_029
+  name: 日干弱则煞星必制
+  description: 日干弱，则不问煞之多寡，必须制之
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: true}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [必须制之]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 22, school: 陈素庵}
+- id: auto_命理约言_030
+  name: 煞星得时得势
+  description: 当令而又透干，为煞旺
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 杀印相生可能, expected: true}
+  result:
+    texts: [为煞旺]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 22, school: 陈素庵}
+- id: auto_命理约言_031
+  name: 煞星太旺则制化两用
+  description: 煞太旺则制化两用，但须食神配正印，则不相战也
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [煞太旺则制化两用，但须食神配正印，则不相战也]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 22, school: 陈素庵}
+- id: auto_命理约言_032
+  name: 煞星太弱则宜财神滋之
+  description: 煞星太弱，宜财神滋之
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [煞星太弱，宜财神滋之]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 22, school: 陈素庵}
+- id: auto_命理约言_033
+  name: 制神太过则宜印破之
+  description: 制神太过，宜印破之
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [制神太过，宜印破之]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 22, school: 陈素庵}
+- id: auto_命理约言_034
+  name: 食神去煞
+  description: 煞，如甲日得丁能克辛而去之，不能合庚而留之也，阴日食神能去煞，不能留官如丁日得己，能克癸而去之，不能合壬而留之。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [食神能去煞，不能留官]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 24, school: 陈素庵}
+- id: auto_命理约言_035
+  name: 官煞并见去留
+  description: 然官煞并见，则得合而留也。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 2}
+  result:
+    texts: [官煞并见，则得合而留]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\命理约言.md, chunk_id: 24, school: 陈素庵}
+- id: auto_命理约言_036
+  name: 官煞独见去留
+  description: 盖官煞独见，则因合而忘，官煞并见，则得合而留也。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {eq: 1}
+  result:
+    texts: [官煞独见，则因合而忘]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\命理约言.md, chunk_id: 24, school: 陈素庵}
+- id: auto_命理约言_037
+  name: 官煞去留法
+  description: 总之官煞相混，去留净尽为上，虽不净尽，而调剂合宜，势归于一者亦妙。煞不能归一，宁以官混煞，勿使煞混官也。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1}
+  result:
+    texts: [官煞相混，去留净尽为上，虽不净尽，而调剂合宜，势归于一者亦妙。煞不能归一，宁以官混煞，勿使煞混官]
+    aspects: [事业]
+  confidence: 0.42
+  provenance: {book: 八字\命理约言.md, chunk_id: 24, school: 陈素庵}
+- id: auto_命理约言_038
+  name: 用食神去煞
+  description: 皆用食神去煞，用伤官去官，虽巳申子丑为六合，寅戌卯未为三合，然合自合，克自克，犹之合自合，刑自刑也，官煞去一，则其一自留，不必更求留之之神。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [七杀去一]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 25, school: 陈素庵}
+- id: auto_命理约言_039
+  name: 用伤官去官
+  description: 皆用食神去煞，用伤官去官，虽巳申子丑为六合，寅戌卯未为三合，然合自合，克自克，犹之合自合，刑自刑也，官煞去一，则其一自留，不必更求留之之神。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [正官去一]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 25, school: 陈素庵}
+- id: auto_命理约言_040
+  name: 官煞相混去留法
+  description: 至于人命，又有官煞两停，或俱有克合，或俱无克合，不分去留，而亦富贵者，一则日主旺甚，官煞皆轻，正赖其合力琢削
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [官煞两停不分去留而亦富贵者，一则日主旺甚，官煞皆轻，正赖其合力琢削]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 26, school: 陈素庵}
+- id: auto_命理约言_041
+  name: 日主强健用伤官喜财
+  description: 用伤官大法，日主强健则喜财，日主衰弱则喜印，财印俱正俱偏，则恐其相争，财印一正一偏，则不嫌并露，然亦看全局理气及财印情势。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {name: 伤官, description: 略成气象}
+  result:
+    texts: [日主强健则喜财]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 31, school: 陈素庵}
+- id: auto_命理约言_042
+  name: 日主衰弱用伤官喜印
+  description: 用伤官大法，日主强健则喜财，日主衰弱则喜印，财印俱正俱偏，则恐其相争，财印一正一偏，则不嫌并露，然亦看全局理气及财印情势。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {name: 伤官, description: 略成气象}
+  result:
+    texts: [日主衰弱则喜印]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 31, school: 陈素庵}
+- id: auto_命理约言_043
+  name: 制伤官强法
+  description: 制伤之法，印运为上，帮身次之。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {name: 伤官, description: 强}
+  result:
+    texts: [制伤之法，印运为上，帮身次之]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 31, school: 陈素庵}
+- id: auto_命理约言_044
+  name: 扶伤官弱法
+  description: 扶伤之法，伤食运为上，比劫次之。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {name: 伤官, description: 弱}
+  result:
+    texts: [扶伤之法，伤食运为上，比劫次之]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 31, school: 陈素庵}
+- id: auto_命理约言_045
+  name: 身弱伤强可见官
+  description: 身弱伤强而有印绶，可以见官，官生印绶，则身能任伤也。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {name: 身弱, description: 有印绶}
+  result:
+    texts: [身弱伤强而有印绶，可以见官，官生印绶，则身能任伤也]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 31, school: 陈素庵}
+- id: auto_命理约言_046
+  name: 身强财弱可见官
+  description: 身强财弱而有比劫，可以见官，官制比劫，则财不受夺也。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {name: 身强, description: 财弱，有比劫}
+  result:
+    texts: [身强财弱而有比劫，可以见官，官制比劫，则财不受夺也]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 31, school: 陈素庵}
+- id: auto_命理约言_047
+  name: 强身有印绶见官
+  description: 强而有印绶，可以见官，官生印绶，则身能任伤也。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [可以见官，官生印绶，则身能任伤也。]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 32, school: 陈素庵}
+- id: auto_命理约言_048
+  name: 官煞轻浅喜食伤
+  description: 若官煞轻浅，其情恒向食伤，不必当时得令，但透干成象，即可取用，反以官煞为病神矣。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {type: derived_fact, name: 身旺, value: true}
+  result:
+    texts: [局中官煞轻浅，喜食伤，以官煞为病神]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 33, school: 陈素庵}
+- id: auto_命理约言_049
+  name: 比劫主衰煞旺
+  description: 比与劫，主衰煞旺则用之
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {type: derived_fact, name: 身弱, value: true}
+  result:
+    texts: [主衰煞旺则用比劫]
+  confidence: 0.49
+  provenance: {book: 八字\命理约言.md, chunk_id: 33, school: 陈素庵}
+- id: auto_命理约言_050
+  name: 比劫身弱财多
+  description: 比与劫，主衰煞旺则用之，身弱财多则用之
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {type: derived_fact, name: 身弱, value: true}
+    - type: ten_shen
+      name: 财星
+      value: {gte: 1}
+  result:
+    texts: [身弱财多则用比劫]
+  confidence: 0.49
+  provenance: {book: 八字\命理约言.md, chunk_id: 33, school: 陈素庵}
+- id: auto_命理约言_051
+  name: 比劫主衰煞旺则用之
+  description: 比与劫，主衰煞旺则用之，身弱财多则用之。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+    - derived_fact: {name: 杀旺, expected: true}
+  result:
+    texts: [则用之]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 34, school: 陈素庵}
+- id: auto_命理约言_052
+  name: 比劫身弱财多则用之
+  description: 比与劫，主衰煞旺则用之，身弱财多则用之。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+    - derived_fact: {name: 财多身弱, expected: true}
+  result:
+    texts: [则用之]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 34, school: 陈素庵}
+- id: auto_命理约言_053
+  name: 刃煞相合为贵而有权
+  description: 盖刃煞皆刚暴之物，相合则如猛将悍卒，处置得宜，为我宣威奋武，人命值之，贵而有权。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [为我宣威奋武，人命值之，贵而有权]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 34, school: 陈素庵}
+- id: auto_命理约言_054
+  name: 满柱皆官从官
+  description: 凡看日主无根，满柱皆官则当从官
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 4}
+  result:
+    texts: [当从官]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 37, school: 陈素庵}
+- id: auto_命理约言_055
+  name: 满柱皆煞从煞
+  description: 满柱皆煞则当从煞
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 4}
+  result:
+    texts: [当从煞]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 37, school: 陈素庵}
+- id: auto_命理约言_056
+  name: 满柱皆财从财
+  description: 满柱皆财则当从财
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 4}
+  result:
+    texts: [当从财]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 37, school: 陈素庵}
+- id: auto_命理约言_057
+  name: 满柱皆食从食
+  description: 满柱皆食则当从食
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 4}
+  result:
+    texts: [当从食]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 37, school: 陈素庵}
+- id: auto_命理约言_058
+  name: 满柱皆伤从伤
+  description: 满柱皆伤则当从伤
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count: {gte: 4}
+  result:
+    texts: [当从伤]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 37, school: 陈素庵}
+- id: auto_命理约言_059
+  name: 五行得气规则
+  description: 有占一方秀气者，木日全寅卯辰，为曲直格；火日全巳午未，为炎上格；金日全申酉戌，为从革格；水日全亥子丑，为润下格；土日全辰戌丑未为稼穑格，土合四方为方也。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 3}
+    - ten_shen:
+        name: 火
+        count: {gte: 3}
+    - ten_shen:
+        name: 金
+        count: {gte: 3}
+    - ten_shen:
+        name: 水
+        count: {gte: 3}
+    - ten_shen:
+        name: 土
+        count: {gte: 2}
+  result:
+    texts: [五行得气，自成局面，亦可取用]
+  confidence: 0.63
+  provenance: {book: 八字\命理约言.md, chunk_id: 39, school: 陈素庵}
+- id: auto_命理约言_060
+  name: 两神成象格
+  description: 两神成象者，八字五行之二，而又均停，如相生则金水各半，不遇火土混之；木火各半，不遇金水混之。相克，则金木各半，不遇火混之；火金各半，不遇水混之。只是两神清澈，所
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    all:
+    - {title: 两神成象者，八字五行之二，而又均停}
+  result:
+    texts: [此等四柱不少，须详审无偏无混方取，又须有情理，无刑冲，行运一路清澈为妙]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 40, school: 陈素庵}
+- id: auto_命理约言_061
+  name: 冲官破格
+  description: 若冲子午而局有子午，或干透癸丁己，冲巳亥而局有巳亥，或干透丙戊壬，皆为破格。
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵]
+  conditions:
+    any:
+    - All:
+      - ten_shen:
+          name: 官星
+          count: {gte: 1, lte: 3, note: 冲子午或冲巳亥时，局中官星数量}
+      - any:
+        - ten_shen:
+            name: 子午
+            count: {gte: 1, note: 冲子午时，局中子午数量}
+        - ten_shen:
+            name: 癸丁己
+            count: {gte: 1, note: 冲子午时，干透癸丁己数量}
+        - ten_shen:
+            name: 巳亥
+            count: {gte: 1, note: 冲巳亥时，局中巳亥数量}
+        - ten_shen:
+            name: 丙戊壬
+            count: {gte: 1, note: 冲巳亥时，干透丙戊壬数量}
+  result:
+    texts: [冲官破格，不利]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 41, school: 陈素庵}
+- id: auto_命理约言_062
+  name: 印星不遭冲克父母俱全
+  description: 印不论偏正，但不遭冲克，则父母俱全
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正印
+          count: {gte: 1}
+  result:
+    texts: [父母俱全]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 43, school: 陈素庵}
+- id: auto_命理约言_063
+  name: 食神伤官不遭冲克有子
+  description: 食神伤官不遭冲克，则有子
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 食神
+          count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 伤官
+          count: {gte: 1}
+  result:
+    texts: [有子]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 43, school: 陈素庵}
+- id: auto_命理约言_064
+  name: 财不遭劫夺夫妻皆老
+  description: 财不遭劫夺，官煞不遭冲克，则夫妻皆老
+  schools: [陈素庵]
+  priority: 3
+  layer: 1
+  tags: [陈素庵, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正财
+          count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 偏财
+          count: {gte: 1}
+  result:
+    texts: [夫妻皆老]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\命理约言.md, chunk_id: 43, school: 陈素庵}

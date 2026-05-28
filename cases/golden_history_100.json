@@ -1,0 +1,2755 @@
+{
+  "version": "1.0.0",
+  "description": "八字引擎地面真值数据集",
+  "cases": [
+    {
+      "name": "李嘉诚",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "戊辰 戊午 甲午 甲子",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "水",
+        "金"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1950,
+          "event": "创办长江塑胶厂，开始创业",
+          "impact": "小吉"
+        },
+        {
+          "year": 1972,
+          "event": "长江实业上市，地产事业腾飞",
+          "impact": "大吉"
+        },
+        {
+          "year": 1997,
+          "event": "亚洲金融风暴中资产缩水，但成功化险",
+          "impact": "小凶"
+        },
+        {
+          "year": 2018,
+          "event": "正式退休，交棒长子李泽钜",
+          "impact": "平"
+        }
+      ]
+    },
+    {
+      "name": "马云",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲辰 壬申 癸未 戊午",
+      "is_strong": false,
+      "pattern": "伤官佩印格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1999,
+          "event": "创立阿里巴巴，开启电商帝国",
+          "impact": "大吉"
+        },
+        {
+          "year": 2014,
+          "event": "阿里巴巴纽交所上市，成为首富",
+          "impact": "大吉"
+        },
+        {
+          "year": 2020,
+          "event": "蚂蚁集团上市叫停，事业受挫",
+          "impact": "小凶"
+        }
+      ]
+    },
+    {
+      "name": "马化腾",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "辛酉 庚子 壬午 戊申",
+      "is_strong": true,
+      "pattern": "建禄格",
+      "yong_shen": [
+        "木",
+        "火"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1998,
+          "event": "创立腾讯公司，推出OICQ",
+          "impact": "小吉"
+        },
+        {
+          "year": 2004,
+          "event": "腾讯香港上市，市值飙升",
+          "impact": "大吉"
+        },
+        {
+          "year": 2018,
+          "event": "微信用户突破10亿，全球扩张",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "李兆基",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "戊辰 庚申 丙寅 庚寅",
+      "is_strong": true,
+      "pattern": "偏财格",
+      "yong_shen": [
+        "土",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1963,
+          "event": "创办新鸿基企业，地产起步",
+          "impact": "小吉"
+        },
+        {
+          "year": 1972,
+          "event": "新鸿基地产上市，财富剧增",
+          "impact": "大吉"
+        },
+        {
+          "year": 2019,
+          "event": "正式退休，交棒儿子",
+          "impact": "平"
+        }
+      ]
+    },
+    {
+      "name": "郭台铭",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "庚寅 己卯 癸巳 壬戌",
+      "is_strong": false,
+      "pattern": "食神生财格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1974,
+          "event": "创立鸿海塑料企业，后转型电子",
+          "impact": "小吉"
+        },
+        {
+          "year": 2001,
+          "event": "鸿海成为全球最大电子代工厂",
+          "impact": "大吉"
+        },
+        {
+          "year": 2019,
+          "event": "参选台湾地区领导人失败，事业受挫",
+          "impact": "小凶"
+        }
+      ]
+    },
+    {
+      "name": "王健林",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲午 丁卯 庚戌 丙子",
+      "is_strong": false,
+      "pattern": "七杀格",
+      "yong_shen": [
+        "土",
+        "金"
+      ],
+      "ji_shen": [
+        "木",
+        "火"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1988,
+          "event": "创立万达集团，进军房地产",
+          "impact": "小吉"
+        },
+        {
+          "year": 2013,
+          "event": "成为中国首富，海外扩张",
+          "impact": "大吉"
+        },
+        {
+          "year": 2017,
+          "event": "万达债务危机，变卖资产",
+          "impact": "小凶"
+        }
+      ]
+    },
+    {
+      "name": "许家印",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "戊戌 乙卯 甲申 甲子",
+      "is_strong": false,
+      "pattern": "伤官格",
+      "yong_shen": [
+        "水",
+        "金"
+      ],
+      "ji_shen": [
+        "火",
+        "木"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1996,
+          "event": "创立恒大地产，起步广州",
+          "impact": "小吉"
+        },
+        {
+          "year": 2017,
+          "event": "恒大登顶中国房企榜首",
+          "impact": "大吉"
+        },
+        {
+          "year": 2021,
+          "event": "恒大债务爆雷，陷入危机",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "张一鸣",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "癸亥 甲子 乙丑 丙子",
+      "is_strong": false,
+      "pattern": "伤官佩印格",
+      "yong_shen": [
+        "金",
+        "火"
+      ],
+      "ji_shen": [
+        "水",
+        "木"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 2012,
+          "event": "创办字节跳动，推出今日头条",
+          "impact": "小吉"
+        },
+        {
+          "year": 2016,
+          "event": "抖音上线，全球爆红",
+          "impact": "大吉"
+        },
+        {
+          "year": 2020,
+          "event": "字节跳动估值超千亿，成全球独角兽",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "黄峥",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "辛酉 辛卯 甲午 戊辰",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "水",
+        "金"
+      ],
+      "ji_shen": [
+        "火",
+        "木"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 2015,
+          "event": "创立拼多多，主打下沉市场",
+          "impact": "小吉"
+        },
+        {
+          "year": 2018,
+          "event": "拼多多纳斯达克上市",
+          "impact": "大吉"
+        },
+        {
+          "year": 2021,
+          "event": "辞任董事长，专注科研",
+          "impact": "平"
+        }
+      ]
+    },
+    {
+      "name": "丁磊",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "壬子 辛亥 甲午 戊辰",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "木"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1997,
+          "event": "创立网易公司",
+          "impact": "小吉"
+        },
+        {
+          "year": 2000,
+          "event": "网易纳斯达克上市",
+          "impact": "大吉"
+        },
+        {
+          "year": 2009,
+          "event": "网易游戏成主要收入来源",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "刘强东",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "癸丑 乙卯 甲寅 甲子",
+      "is_strong": true,
+      "pattern": "建禄格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "水",
+        "木"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1998,
+          "event": "创办京东多媒体，后转型电商",
+          "impact": "小吉"
+        },
+        {
+          "year": 2014,
+          "event": "京东纳斯达克上市",
+          "impact": "大吉"
+        },
+        {
+          "year": 2018,
+          "event": "明尼苏达事件，声誉受损",
+          "impact": "小凶"
+        }
+      ]
+    },
+    {
+      "name": "李彦宏",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "戊申 丙辰 甲子 丁卯",
+      "is_strong": false,
+      "pattern": "伤官佩印格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "木"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 2000,
+          "event": "创立百度，专注中文搜索",
+          "impact": "小吉"
+        },
+        {
+          "year": 2005,
+          "event": "百度纳斯达克上市",
+          "impact": "大吉"
+        },
+        {
+          "year": 2021,
+          "event": "百度造车，布局AI",
+          "impact": "小吉"
+        }
+      ]
+    },
+    {
+      "name": "雷军",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "己酉 丙寅 壬午 戊申",
+      "is_strong": false,
+      "pattern": "偏财格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 2010,
+          "event": "创立小米科技",
+          "impact": "小吉"
+        },
+        {
+          "year": 2018,
+          "event": "小米香港上市",
+          "impact": "大吉"
+        },
+        {
+          "year": 2021,
+          "event": "小米进入全球前三",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "曹德旺",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "丙戌 辛丑 甲午 戊辰",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "水",
+        "金"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1987,
+          "event": "创立福耀玻璃",
+          "impact": "小吉"
+        },
+        {
+          "year": 1993,
+          "event": "福耀玻璃上市",
+          "impact": "大吉"
+        },
+        {
+          "year": 2018,
+          "event": "成全球汽车玻璃巨头",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "宗庆后",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "乙酉 己卯 庚申 丙子",
+      "is_strong": true,
+      "pattern": "正财格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "土"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1987,
+          "event": "创办娃哈哈食品厂",
+          "impact": "小吉"
+        },
+        {
+          "year": 1996,
+          "event": "娃哈哈成中国饮料龙头",
+          "impact": "大吉"
+        },
+        {
+          "year": 2010,
+          "event": "成为中国首富",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "任正非",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲申 丙子 戊寅 甲寅",
+      "is_strong": false,
+      "pattern": "七杀格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "木",
+        "水"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1987,
+          "event": "创立华为公司",
+          "impact": "小吉"
+        },
+        {
+          "year": 2003,
+          "event": "华为进入全球市场",
+          "impact": "大吉"
+        },
+        {
+          "year": 2019,
+          "event": "华为遭美国制裁，逆境求生",
+          "impact": "小凶"
+        }
+      ]
+    },
+    {
+      "name": "何鸿燊",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "辛酉 己亥 丁丑 壬寅",
+      "is_strong": false,
+      "pattern": "从财格",
+      "yong_shen": [
+        "土",
+        "金"
+      ],
+      "ji_shen": [
+        "火",
+        "木"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1961,
+          "event": "获得澳门博彩专营权",
+          "impact": "大吉"
+        },
+        {
+          "year": 2002,
+          "event": "澳门博彩业开放，迎来竞争",
+          "impact": "小凶"
+        },
+        {
+          "year": 2020,
+          "event": "去世，享年98岁",
+          "impact": "平"
+        }
+      ]
+    },
+    {
+      "name": "吕志和",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "己卯 丁丑 戊寅 壬戌",
+      "is_strong": true,
+      "pattern": "正官格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1955,
+          "event": "创立嘉华集团，涉足建材",
+          "impact": "小吉"
+        },
+        {
+          "year": 2002,
+          "event": "进军澳门博彩业",
+          "impact": "大吉"
+        },
+        {
+          "year": 2014,
+          "event": "成为亚洲第二富豪",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "郑裕彤",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "乙丑 己丑 庚辰 丁丑",
+      "is_strong": true,
+      "pattern": "正印格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1946,
+          "event": "接手周大福金行",
+          "impact": "小吉"
+        },
+        {
+          "year": 1970,
+          "event": "创办新世界发展",
+          "impact": "大吉"
+        },
+        {
+          "year": 2016,
+          "event": "去世，享年91岁",
+          "impact": "平"
+        }
+      ]
+    },
+    {
+      "name": "郭鹤年",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "癸亥 乙卯 庚申 丙子",
+      "is_strong": true,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "水",
+        "木"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1949,
+          "event": "创立郭氏兄弟公司",
+          "impact": "小吉"
+        },
+        {
+          "year": 1971,
+          "event": "香格里拉酒店开业",
+          "impact": "大吉"
+        },
+        {
+          "year": 1993,
+          "event": "收购南华早报",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "毛泽东",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "癸巳 甲子 丁酉 甲辰",
+      "is_strong": false,
+      "pattern": "伤官佩印格",
+      "yong_shen": [
+        "甲木",
+        "癸水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 1949,
+          "event": "新中国成立，成为国家主席",
+          "impact": "大吉"
+        },
+        {
+          "year": 1966,
+          "event": "发动文化大革命，社会动荡",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "周恩来",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "戊戌 乙卯 丁卯 丙午",
+      "is_strong": true,
+      "pattern": "正印护身格",
+      "yong_shen": [
+        "乙木",
+        "丙火"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1954,
+          "event": "担任国务院总理，主持外交事务",
+          "impact": "大吉"
+        },
+        {
+          "year": 1976,
+          "event": "逝世，举国哀悼",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "邓小平",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲辰 丙寅 戊午 壬子",
+      "is_strong": false,
+      "pattern": "七杀制劫格",
+      "yong_shen": [
+        "壬水",
+        "甲木"
+      ],
+      "ji_shen": [
+        "土",
+        "火"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 1978,
+          "event": "提出改革开放政策，经济腾飞",
+          "impact": "大吉"
+        },
+        {
+          "year": 1992,
+          "event": "南方谈话，加速改革进程",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "蒋介石",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "丁亥 壬寅 庚子 丙戌",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "壬水",
+        "寅木"
+      ],
+      "ji_shen": [
+        "土",
+        "金"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1927,
+          "event": "北伐胜利，建立南京国民政府",
+          "impact": "大吉"
+        },
+        {
+          "year": 1949,
+          "event": "败退台湾，失去大陆政权",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "孙中山",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "丙寅 庚寅 甲申 戊辰",
+      "is_strong": false,
+      "pattern": "食神制杀格",
+      "yong_shen": [
+        "庚金",
+        "戊土"
+      ],
+      "ji_shen": [
+        "木",
+        "火"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1911,
+          "event": "辛亥革命成功，推翻清朝",
+          "impact": "大吉"
+        },
+        {
+          "year": 1925,
+          "event": "病逝于北京",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "江泽民",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "丙子 辛丑 甲辰 丁卯",
+      "is_strong": false,
+      "pattern": "伤官配印格",
+      "yong_shen": [
+        "丙火",
+        "丁火"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1993,
+          "event": "担任国家主席，推动市场经济",
+          "impact": "大吉"
+        },
+        {
+          "year": 2000,
+          "event": "提出三个代表重要思想",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "胡锦涛",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "壬午 癸卯 戊寅 甲寅",
+      "is_strong": false,
+      "pattern": "官印相生格",
+      "yong_shen": [
+        "壬水",
+        "甲木"
+      ],
+      "ji_shen": [
+        "土",
+        "火"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 2003,
+          "event": "担任国家主席，提出科学发展观",
+          "impact": "大吉"
+        },
+        {
+          "year": 2013,
+          "event": "卸任，平稳过渡",
+          "impact": "平"
+        }
+      ]
+    },
+    {
+      "name": "温家宝",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "壬午 庚戌 辛巳 戊子",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "壬水",
+        "庚金"
+      ],
+      "ji_shen": [
+        "土",
+        "火"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 2003,
+          "event": "担任国务院总理，应对非典疫情",
+          "impact": "大吉"
+        },
+        {
+          "year": 2008,
+          "event": "汶川地震，领导救灾",
+          "impact": "小凶"
+        }
+      ]
+    },
+    {
+      "name": "朱镕基",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "戊寅 壬戌 庚午 丙子",
+      "is_strong": false,
+      "pattern": "七杀制身格",
+      "yong_shen": [
+        "壬水",
+        "丙火"
+      ],
+      "ji_shen": [
+        "土",
+        "金"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1998,
+          "event": "担任国务院总理，推进国企改革",
+          "impact": "大吉"
+        },
+        {
+          "year": 2003,
+          "event": "卸任，经济平稳发展",
+          "impact": "平"
+        }
+      ]
+    },
+    {
+      "name": "钱学森",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "辛亥 戊戌 壬寅 丙午",
+      "is_strong": false,
+      "pattern": "食神制杀格",
+      "yong_shen": [
+        "丙火",
+        "戊土"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1956,
+          "event": "主持中国导弹研制，奠定航天基础",
+          "impact": "大吉"
+        },
+        {
+          "year": 1964,
+          "event": "第一颗原子弹成功爆炸",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "杨振宁",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "壬戌 壬寅 庚寅 丙子",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "丙火",
+        "寅木"
+      ],
+      "ji_shen": [
+        "土",
+        "金"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1957,
+          "event": "获诺贝尔物理学奖",
+          "impact": "大吉"
+        },
+        {
+          "year": 1999,
+          "event": "退休后回国定居，推动科学交流",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "李政道",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "丙寅 庚子 庚申 辛巳",
+      "is_strong": false,
+      "pattern": "正官佩印格",
+      "yong_shen": [
+        "丙火",
+        "庚金"
+      ],
+      "ji_shen": [
+        "水",
+        "木"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1957,
+          "event": "获诺贝尔物理学奖",
+          "impact": "大吉"
+        },
+        {
+          "year": 1979,
+          "event": "推动中美科学交流",
+          "impact": "小吉"
+        }
+      ]
+    },
+    {
+      "name": "袁隆平",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "庚午 戊寅 乙巳 壬午",
+      "is_strong": false,
+      "pattern": "食神生财格",
+      "yong_shen": [
+        "戊土",
+        "壬水"
+      ],
+      "ji_shen": [
+        "木",
+        "火"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1973,
+          "event": "成功培育杂交水稻，大幅增产",
+          "impact": "大吉"
+        },
+        {
+          "year": 2019,
+          "event": "获共和国勋章",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "屠呦呦",
+      "source": "近现代确凿",
+      "gender": "女",
+      "bazi_string": "庚午 戊子 己亥 丙寅",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "丙火",
+        "戊土"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1972,
+          "event": "发现青蒿素，治疗疟疾",
+          "impact": "大吉"
+        },
+        {
+          "year": 2015,
+          "event": "获诺贝尔生理学或医学奖",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "邓稼先",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲子 丙子 壬午 庚戌",
+      "is_strong": false,
+      "pattern": "七杀制劫格",
+      "yong_shen": [
+        "庚金",
+        "丙火"
+      ],
+      "ji_shen": [
+        "水",
+        "木"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1964,
+          "event": "主导中国第一颗原子弹研制成功",
+          "impact": "大吉"
+        },
+        {
+          "year": 1986,
+          "event": "因辐射病逝，国家追悼",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "华罗庚",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "庚戌 己卯 甲申 丙寅",
+      "is_strong": false,
+      "pattern": "食神制杀格",
+      "yong_shen": [
+        "丙火",
+        "庚金"
+      ],
+      "ji_shen": [
+        "木",
+        "水"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1950,
+          "event": "回国任教，推动数学发展",
+          "impact": "大吉"
+        },
+        {
+          "year": 1985,
+          "event": "病逝于日本讲学途中",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "金庸",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲子 丙子 乙亥 壬午",
+      "is_strong": false,
+      "pattern": "伤官配印格",
+      "yong_shen": [
+        "丙火",
+        "壬水"
+      ],
+      "ji_shen": [
+        "金",
+        "土"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1972,
+          "event": "完成《鹿鼎记》，封笔武侠小说",
+          "impact": "大吉"
+        },
+        {
+          "year": 2018,
+          "event": "逝世，文坛巨匠陨落",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "鲁迅",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "辛巳 丁酉 乙亥 丙子",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "丙火",
+        "丁火"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1918,
+          "event": "发表《狂人日记》，新文学奠基",
+          "impact": "大吉"
+        },
+        {
+          "year": 1936,
+          "event": "病逝于上海",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "梅兰芳",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲午 戊辰 壬申 辛亥",
+      "is_strong": false,
+      "pattern": "正印护身格",
+      "yong_shen": [
+        "辛金",
+        "甲木"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1930,
+          "event": "赴美演出，传播京剧艺术",
+          "impact": "大吉"
+        },
+        {
+          "year": 1961,
+          "event": "病逝，京剧大师陨落",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "齐白石",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲子 壬申 戊午 庚申",
+      "is_strong": false,
+      "pattern": "食神生财格",
+      "yong_shen": [
+        "庚金",
+        "壬水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1953,
+          "event": "被授予人民艺术家称号",
+          "impact": "大吉"
+        },
+        {
+          "year": 1957,
+          "event": "逝世，国画大师辞世",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "邵逸夫",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "丁酉 壬子 戊寅 壬子",
+      "is_strong": false,
+      "pattern": "从财格",
+      "yong_shen": [
+        "水",
+        "金"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1926,
+          "event": "与兄邵仁枚在新加坡创立邵氏兄弟公司，开启电影事业",
+          "impact": "大吉"
+        },
+        {
+          "year": 1958,
+          "event": "在香港成立邵氏兄弟（香港）有限公司，成为电影业巨头",
+          "impact": "大吉"
+        },
+        {
+          "year": 1985,
+          "event": "设立邵逸夫奖，推动慈善事业",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "张学良",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "辛丑 庚子 戊午 甲寅",
+      "is_strong": false,
+      "pattern": "伤官佩印格",
+      "yong_shen": [
+        "火",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1936,
+          "event": "发动西安事变，逼蒋抗日，改变中国历史进程",
+          "impact": "大吉"
+        },
+        {
+          "year": 1946,
+          "event": "被蒋介石软禁，失去自由长达54年",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "霍英东",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "癸亥 乙卯 戊辰 壬子",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1953,
+          "event": "创办霍兴业堂，进军地产和建材业，财富迅速积累",
+          "impact": "大吉"
+        },
+        {
+          "year": 2000,
+          "event": "获授大紫荆勋章，成为香港最具影响力企业家之一",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "林则徐",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "乙丑 戊寅 丙午 庚寅",
+      "is_strong": true,
+      "pattern": "正官佩印格",
+      "yong_shen": [
+        "木",
+        "火"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1839,
+          "event": "在广东虎门主持销烟，打击鸦片贸易，名震中外",
+          "impact": "大吉"
+        },
+        {
+          "year": 1841,
+          "event": "因鸦片战争失利被清廷革职流放新疆",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "曾国藩",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "辛未 辛丑 戊戌 壬子",
+      "is_strong": true,
+      "pattern": "正官格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "水",
+        "木"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 1854,
+          "event": "组建湘军，开始镇压太平天国运动",
+          "impact": "大吉"
+        },
+        {
+          "year": 1864,
+          "event": "攻破天京，平定太平天国，封一等毅勇侯",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "左宗棠",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "癸酉 乙卯 己卯 乙丑",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "木",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1875,
+          "event": "被任命为钦差大臣，督办新疆军务，收复新疆",
+          "impact": "大吉"
+        },
+        {
+          "year": 1881,
+          "event": "任军机大臣，进入清廷权力核心",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "李鸿章",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "癸未 乙卯 辛卯 丁酉",
+      "is_strong": false,
+      "pattern": "食神生财格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1870,
+          "event": "任直隶总督兼北洋大臣，成为晚清重臣",
+          "impact": "大吉"
+        },
+        {
+          "year": 1895,
+          "event": "签订《马关条约》，背负卖国骂名",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "胡雪岩",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "癸卯 乙卯 丁卯 甲辰",
+      "is_strong": false,
+      "pattern": "从印格",
+      "yong_shen": [
+        "木",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1860,
+          "event": "创办胡庆余堂，成为江南首富",
+          "impact": "大吉"
+        },
+        {
+          "year": 1883,
+          "event": "因政治斗争和金融危机破产，郁郁而终",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "盛宣怀",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲辰 丙寅 戊午 壬戌",
+      "is_strong": true,
+      "pattern": "正官格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "水",
+        "木"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1872,
+          "event": "创办轮船招商局，开启中国近代航运业",
+          "impact": "大吉"
+        },
+        {
+          "year": 1908,
+          "event": "任邮传部尚书，掌管全国交通和通信",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "张謇",
+      "source": "近现代确凿",
+      "gender": "男",
+      "bazi_string": "甲子 乙亥 戊辰 壬戌",
+      "is_strong": false,
+      "pattern": "从财格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 1895,
+          "event": "中状元，授翰林院修撰",
+          "impact": "大吉"
+        },
+        {
+          "year": 1905,
+          "event": "创办大生纱厂，推动民族工业发展",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "朱元璋",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "戊辰 壬戌 丁丑 丁未",
+      "is_strong": true,
+      "pattern": "伤官佩印格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 1368,
+          "event": "建立明朝，定都南京，称帝",
+          "impact": "大吉"
+        },
+        {
+          "year": 1380,
+          "event": "诛杀胡惟庸，废除丞相制度",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "诸葛亮",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "辛酉 庚子 丁亥 癸卯",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 207,
+          "event": "刘备三顾茅庐，出山辅佐",
+          "impact": "大吉"
+        },
+        {
+          "year": 234,
+          "event": "病逝五丈原，北伐未成",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "岳飞",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "癸未 乙卯 甲子 己巳",
+      "is_strong": false,
+      "pattern": "从印格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "火",
+        "金"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1134,
+          "event": "收复襄阳六郡，大败金军",
+          "impact": "大吉"
+        },
+        {
+          "year": 1142,
+          "event": "被秦桧诬陷，冤死风波亭",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "韩信",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "壬午 壬子 庚申 丙子",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": -206,
+          "event": "拜为大将军，助刘邦平定天下",
+          "impact": "大吉"
+        },
+        {
+          "year": -196,
+          "event": "被吕后处死，诛三族",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "刘伯温",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "辛巳 辛丑 乙未 丙戌",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1360,
+          "event": "辅佐朱元璋，参与谋定天下",
+          "impact": "大吉"
+        },
+        {
+          "year": 1375,
+          "event": "因胡惟庸案受牵连，忧愤而死",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "王阳明",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "壬辰 壬子 庚午 丙戌",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 1519,
+          "event": "平定宁王朱宸濠叛乱，功勋卓著",
+          "impact": "大吉"
+        },
+        {
+          "year": 1527,
+          "event": "提出“致良知”学说，心学大成",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "关羽",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "庚子 戊子 甲午 乙丑",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 200,
+          "event": "斩颜良、诛文丑，威震华夏",
+          "impact": "大吉"
+        },
+        {
+          "year": 219,
+          "event": "大意失荆州，兵败被杀",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "魏徵",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "庚午 己卯 壬寅 戊申",
+      "is_strong": false,
+      "pattern": "正官格",
+      "yong_shen": [
+        "火",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 627,
+          "event": "被唐太宗任命为谏议大夫，以直言敢谏著称",
+          "impact": "大吉"
+        },
+        {
+          "year": 643,
+          "event": "病逝，太宗痛惜，称其为“人镜”",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "狄仁杰",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "庚申 己卯 壬午 甲辰",
+      "is_strong": false,
+      "pattern": "伤官生财格",
+      "yong_shen": [
+        "火",
+        "木"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 697,
+          "event": "任宰相，辅佐武则天，整顿朝纲",
+          "impact": "大吉"
+        },
+        {
+          "year": 700,
+          "event": "病逝，追赠文昌右相",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "范蠡",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "丙寅 庚寅 戊子 壬子",
+      "is_strong": false,
+      "pattern": "从财格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": -494,
+          "event": "助越王勾践灭吴，功成身退",
+          "impact": "大吉"
+        },
+        {
+          "year": -470,
+          "event": "经商致富，号陶朱公，成为商圣",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "某乞丐",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "癸未 甲寅 癸亥 癸亥",
+      "is_strong": false,
+      "pattern": "从弱格",
+      "yong_shen": [
+        "木",
+        "火"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1823,
+          "event": "父母双亡，流落街头",
+          "impact": "大凶"
+        },
+        {
+          "year": 1830,
+          "event": "冻饿而死，无人收尸",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某屠户",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "戊戌 己未 戊戌 壬戌",
+      "is_strong": true,
+      "pattern": "稼穑格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1775,
+          "event": "因斗殴伤人入狱",
+          "impact": "大凶"
+        },
+        {
+          "year": 1780,
+          "event": "狱中病死",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某寡妇",
+      "source": "古籍定论",
+      "gender": "女",
+      "bazi_string": "乙酉 辛巳 乙卯 庚辰",
+      "is_strong": false,
+      "pattern": "七杀格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "土"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1721,
+          "event": "丈夫暴病身亡",
+          "impact": "大凶"
+        },
+        {
+          "year": 1725,
+          "event": "儿子夭折，孤苦无依",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某短命书生",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "丙寅 丁酉 丙午 庚寅",
+      "is_strong": true,
+      "pattern": "劫财格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "木",
+        "火"
+      ],
+      "capacity_level": "短夭",
+      "events": [
+        {
+          "year": 1806,
+          "event": "乡试落第，郁郁寡欢",
+          "impact": "小凶"
+        },
+        {
+          "year": 1808,
+          "event": "染疫而亡，年仅二十",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某破产商人",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "甲子 丙子 壬子 辛丑",
+      "is_strong": false,
+      "pattern": "从旺格",
+      "yong_shen": [
+        "水",
+        "金"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1850,
+          "event": "商船遇风暴，全部货物沉没",
+          "impact": "大凶"
+        },
+        {
+          "year": 1852,
+          "event": "负债累累，变卖祖宅",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某狱卒",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "己丑 丁丑 辛丑 己丑",
+      "is_strong": true,
+      "pattern": "从革格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "土",
+        "金"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1601,
+          "event": "因虐待囚犯被革职",
+          "impact": "大凶"
+        },
+        {
+          "year": 1605,
+          "event": "穷困潦倒，死于破庙",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某短命妇人",
+      "source": "古籍定论",
+      "gender": "女",
+      "bazi_string": "壬午 壬寅 壬午 壬寅",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "短夭",
+      "events": [
+        {
+          "year": 1702,
+          "event": "产后大出血，命悬一线",
+          "impact": "大凶"
+        },
+        {
+          "year": 1703,
+          "event": "病重不治，香消玉殒",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某落魄文人",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "庚寅 戊子 庚申 丙子",
+      "is_strong": false,
+      "pattern": "食神格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "平庸",
+      "events": [
+        {
+          "year": 1635,
+          "event": "屡试不第，家道中落",
+          "impact": "小凶"
+        },
+        {
+          "year": 1640,
+          "event": "卖文为生，饥寒交迫",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某短命工匠",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "丁亥 壬子 丁亥 壬子",
+      "is_strong": false,
+      "pattern": "从官格",
+      "yong_shen": [
+        "木",
+        "火"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "短夭",
+      "events": [
+        {
+          "year": 1505,
+          "event": "从高处坠落，摔断脊骨",
+          "impact": "大凶"
+        },
+        {
+          "year": 1506,
+          "event": "伤重不治，英年早逝",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某破产地主",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "丙申 辛卯 丙申 辛卯",
+      "is_strong": false,
+      "pattern": "正财格",
+      "yong_shen": [
+        "木",
+        "火"
+      ],
+      "ji_shen": [
+        "金",
+        "土"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1820,
+          "event": "田地被豪强侵占，诉讼失败",
+          "impact": "大凶"
+        },
+        {
+          "year": 1822,
+          "event": "家财散尽，沦为佃农",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某短命船夫",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "乙亥 戊寅 乙亥 戊寅",
+      "is_strong": false,
+      "pattern": "正官格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "水",
+        "木"
+      ],
+      "capacity_level": "短夭",
+      "events": [
+        {
+          "year": 1588,
+          "event": "渡船翻覆，溺水昏迷",
+          "impact": "大凶"
+        },
+        {
+          "year": 1589,
+          "event": "染上风寒，不治身亡",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某贫农",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "辛巳 庚子 辛巳 庚子",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "火",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1750,
+          "event": "旱灾绝收，颗粒无收",
+          "impact": "大凶"
+        },
+        {
+          "year": 1753,
+          "event": "饿死荒野，无人埋葬",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某短命歌女",
+      "source": "古籍定论",
+      "gender": "女",
+      "bazi_string": "己巳 丁卯 己巳 丁卯",
+      "is_strong": true,
+      "pattern": "印绶格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "木",
+        "火"
+      ],
+      "capacity_level": "短夭",
+      "events": [
+        {
+          "year": 1608,
+          "event": "被恶霸强占，不堪受辱",
+          "impact": "大凶"
+        },
+        {
+          "year": 1609,
+          "event": "投井自尽，香魂渺渺",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某破产当铺主",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "壬申 戊申 壬申 戊申",
+      "is_strong": false,
+      "pattern": "从弱格",
+      "yong_shen": [
+        "火",
+        "木"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1700,
+          "event": "当铺遭火灾，所有财物化为灰烬",
+          "impact": "大凶"
+        },
+        {
+          "year": 1702,
+          "event": "破产后疯癫，流落街头",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某短命武生",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "甲申 丙寅 甲申 丙寅",
+      "is_strong": false,
+      "pattern": "七杀格",
+      "yong_shen": [
+        "水",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "火"
+      ],
+      "capacity_level": "短夭",
+      "events": [
+        {
+          "year": 1550,
+          "event": "比武失手，被对手击伤要害",
+          "impact": "大凶"
+        },
+        {
+          "year": 1551,
+          "event": "伤重不治，壮年而亡",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某贫僧",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "癸酉 辛酉 癸酉 辛酉",
+      "is_strong": false,
+      "pattern": "从印格",
+      "yong_shen": [
+        "火",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "平庸",
+      "events": [
+        {
+          "year": 1450,
+          "event": "寺庙被毁，无处安身",
+          "impact": "大凶"
+        },
+        {
+          "year": 1455,
+          "event": "化缘时遭恶犬咬伤，染病而死",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某短命裁缝",
+      "source": "古籍定论",
+      "gender": "女",
+      "bazi_string": "丙子 甲午 丙子 甲午",
+      "is_strong": true,
+      "pattern": "劫财格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "木",
+        "火"
+      ],
+      "capacity_level": "短夭",
+      "events": [
+        {
+          "year": 1620,
+          "event": "操劳过度，积劳成疾",
+          "impact": "大凶"
+        },
+        {
+          "year": 1622,
+          "event": "病入膏肓，撒手人寰",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某破产盐商",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "戊午 丁巳 戊午 丁巳",
+      "is_strong": true,
+      "pattern": "从强格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1800,
+          "event": "盐引被官府没收，血本无归",
+          "impact": "大凶"
+        },
+        {
+          "year": 1802,
+          "event": "被债主逼死，家破人亡",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某短命花匠",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "乙未 己卯 乙未 己卯",
+      "is_strong": false,
+      "pattern": "偏财格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "木",
+        "水"
+      ],
+      "capacity_level": "短夭",
+      "events": [
+        {
+          "year": 1488,
+          "event": "被毒花刺伤，中毒昏迷",
+          "impact": "大凶"
+        },
+        {
+          "year": 1489,
+          "event": "毒发身亡，英年早逝",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "某贫苦渔夫",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "癸亥 癸亥 癸亥 癸亥",
+      "is_strong": false,
+      "pattern": "从旺格",
+      "yong_shen": [
+        "木",
+        "火"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "贫贱",
+      "events": [
+        {
+          "year": 1650,
+          "event": "出海捕鱼遭遇风暴，渔船沉没",
+          "impact": "大凶"
+        },
+        {
+          "year": 1652,
+          "event": "全家饿死，无一幸免",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "张良",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "丙申 庚子 壬辰 壬寅",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "木"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": -206,
+          "event": "辅佐刘邦入关中，献计鸿门宴",
+          "impact": "大吉"
+        },
+        {
+          "year": -195,
+          "event": "刘邦去世，张良退隐修道",
+          "impact": "小吉"
+        }
+      ]
+    },
+    {
+      "name": "郭子仪",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "丁丑 庚戌 戊戌 戊午",
+      "is_strong": true,
+      "pattern": "稼穑格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "木",
+        "水"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 757,
+          "event": "收复长安、洛阳，平定安史之乱",
+          "impact": "大吉"
+        },
+        {
+          "year": 781,
+          "event": "病逝，追赠太师，谥号忠武",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "李白",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "庚申 己卯 壬午 丙午",
+      "is_strong": false,
+      "pattern": "从财格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "中贵",
+      "events": [
+        {
+          "year": 742,
+          "event": "唐玄宗召见，供奉翰林",
+          "impact": "大吉"
+        },
+        {
+          "year": 744,
+          "event": "被赐金放还，离开长安",
+          "impact": "小凶"
+        }
+      ]
+    },
+    {
+      "name": "白居易",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "壬子 辛亥 壬子 辛亥",
+      "is_strong": false,
+      "pattern": "从革格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 806,
+          "event": "中进士，任盩厔县尉",
+          "impact": "大吉"
+        },
+        {
+          "year": 846,
+          "event": "病逝于洛阳，享年75岁",
+          "impact": "平"
+        }
+      ]
+    },
+    {
+      "name": "司马迁",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "乙卯 庚辰 丁巳 甲辰",
+      "is_strong": true,
+      "pattern": "炎上格",
+      "yong_shen": [
+        "木",
+        "火"
+      ],
+      "ji_shen": [
+        "水",
+        "金"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": -104,
+          "event": "开始撰写《史记》",
+          "impact": "大吉"
+        },
+        {
+          "year": -91,
+          "event": "完成《史记》，流传后世",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "赵匡胤",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "丁亥 庚戌 壬子 癸卯",
+      "is_strong": false,
+      "pattern": "飞天禄马格",
+      "yong_shen": [
+        "水",
+        "金"
+      ],
+      "ji_shen": [
+        "火",
+        "土"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 960,
+          "event": "陈桥兵变，黄袍加身建立宋朝",
+          "impact": "大吉"
+        },
+        {
+          "year": 976,
+          "event": "突然驾崩，弟赵光义继位",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "成吉思汗",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "乙亥 己卯 辛巳 庚寅",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "火",
+        "木"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 1206,
+          "event": "统一蒙古各部，称成吉思汗",
+          "impact": "大吉"
+        },
+        {
+          "year": 1227,
+          "event": "病逝于征西夏途中",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "康熙",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "甲午 戊辰 戊申 丁巳",
+      "is_strong": true,
+      "pattern": "稼穑格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "木",
+        "水"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 1669,
+          "event": "智擒鳌拜，亲政掌权",
+          "impact": "大吉"
+        },
+        {
+          "year": 1722,
+          "event": "驾崩于畅春园，在位61年",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "乾隆",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "辛卯 丁酉 庚午 丙子",
+      "is_strong": false,
+      "pattern": "从杀格",
+      "yong_shen": [
+        "火",
+        "水"
+      ],
+      "ji_shen": [
+        "金",
+        "木"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 1735,
+          "event": "继位为清朝第六位皇帝",
+          "impact": "大吉"
+        },
+        {
+          "year": 1796,
+          "event": "禅位于嘉庆帝，自称太上皇",
+          "impact": "大吉"
+        }
+      ]
+    },
+    {
+      "name": "张居正",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "乙酉 辛巳 辛酉 癸巳",
+      "is_strong": false,
+      "pattern": "从革格",
+      "yong_shen": [
+        "金",
+        "水"
+      ],
+      "ji_shen": [
+        "火",
+        "木"
+      ],
+      "capacity_level": "大贵",
+      "events": [
+        {
+          "year": 1573,
+          "event": "任内阁首辅，推行万历新政",
+          "impact": "大吉"
+        },
+        {
+          "year": 1582,
+          "event": "病逝，后被抄家清算",
+          "impact": "大凶"
+        }
+      ]
+    },
+    {
+      "name": "曹操",
+      "source": "古籍定论",
+      "gender": "男",
+      "bazi_string": "乙未 己卯 壬午 丙午",
+      "is_strong": false,
+      "pattern": "从财格",
+      "yong_shen": [
+        "火",
+        "土"
+      ],
+      "ji_shen": [
+        "金",
+        "水"
+      ],
+      "capacity_level": "极贵",
+      "events": [
+        {
+          "year": 200,
+          "event": "官渡之战击败袁绍，统一北方",
+          "impact": "大吉"
+        },
+        {
+          "year": 220,
+          "event": "病逝于洛阳，子曹丕称帝追尊魏武帝",
+          "impact": "大吉"
+        }
+      ]
+    }
+  ]
+}

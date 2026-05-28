@@ -1,0 +1,66 @@
+# 元规则 — 管理规则间的覆盖关系
+
+- id: "sha_yin_priority_over_shi_zhi"
+  name: "杀印优先于食制"
+  description: "杀印和食制同时存在时，杀印优先"
+  schools: ["徐乐吾", "袁树珊"]
+  priority: 10
+  layer: 6
+  tags: ["元规则", "优先级"]
+  conditions:
+    all:
+      - rule_fired:
+          rule_id: "sha_yin_xiang_sheng"
+      - rule_fired:
+          rule_id: "sha_yao_shi_zhi"
+  result:
+    aspects: ["元规则"]
+    texts:
+      - "杀印相生优先于食神制杀"
+  meta_overrides:
+    - "sha_yao_shi_zhi"
+    - "shi_shen_zhi_sha"
+  is_blocking: true
+  confidence: 1.0
+
+- id: "yin_xing_priority_over_shi_zhi"
+  name: "印化优先于食制"
+  description: "印星化杀和食神制杀冲突时，印化优先"
+  schools: ["徐乐吾"]
+  priority: 9
+  layer: 6
+  tags: ["元规则", "优先级"]
+  conditions:
+    all:
+      - rule_fired:
+          rule_id: "yin_xing_hua_sha"
+      - rule_fired:
+          rule_id: "shi_shen_zhi_sha"
+  result:
+    aspects: ["元规则"]
+    texts:
+      - "印星化杀优先于食神制杀"
+  meta_overrides:
+    - "shi_shen_zhi_sha"
+  is_blocking: true
+  confidence: 1.0
+
+- id: "climate_overrides_pattern"
+  name: "调候优先于格局"
+  description: "调候为急，调候需求压过格局需求"
+  schools: []
+  priority: 10
+  layer: 6
+  tags: ["元规则", "调候"]
+  conditions:
+    all:
+      - derived_fact:
+          name: "需调候"
+          expected: true
+  result:
+    aspects: ["元规则"]
+    texts:
+      - "调候为急，先用神后格局"
+  meta_overrides: []
+  is_blocking: false
+  confidence: 0.90

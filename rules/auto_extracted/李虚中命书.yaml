@@ -1,0 +1,1718 @@
+- id: auto_李虚中命书_001
+  name: 土旺金荣
+  description: 戊寅地官承，乃生体安和之土。若资之以火，土俱盛金旺之荣，虽多反制，尚可高崇，为不常之用〔得官不旺，贵出自然〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [虽多反制，尚可高崇，为不常之用]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 3, school: ''}
+- id: auto_李虚中命书_002
+  name: 金助土成
+  description: 辛巳地官承，为资始之金。身坚而体柔，欲平火之制。若金助土成，则为光大之器〔丙官在下，务贵于禄〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [则为光大之器]
+    aspects: [事业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 3, school: ''}
+- id: auto_李虚中命书_003
+  name: 木得水荣
+  description: 壬午天官合，乃化薪之木。畏在火强，得水资之，或处生旺而逢土，亦可富贵。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: false}
+  result:
+    texts: [亦可富贵]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 3, school: ''}
+- id: auto_李虚中命书_004
+  name: 水得金制
+  description: 癸未禄自备，为伐根之木。气败而体柔，不嫌金制，喜水之荣，及会元而借生主，乃重器成德之材〔癸在巳申，喜逢甲乙〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: false}
+  result:
+    texts: [乃重器成德之材]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 3, school: ''}
+- id: auto_李虚中命书_005
+  name: 水源长流
+  description: 甲申地禄生，乃源泉之水。务有资助，流长而无鬼，则为运广之渊，可享高厚之福〔禄始生要干，生旺而无官〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {lte: 0}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [可享高厚之福]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 3, school: ''}
+- id: auto_李虚中命书_006
+  name: 丙戌禄德合
+  description: 丙戌禄德合，乃禄资支附坚固火钟之土。若资之以木，光耀不群，盖本重不须旺也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 0, lte: 0}
+  result:
+    texts: [光耀不群，盖本重不须旺也]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 4, school: ''}
+- id: auto_李虚中命书_007
+  name: 丁亥地贵符
+  description: 丁亥地贵符，乃福壮临官之土。若润之以水，丽泽以金，处魁罡坤艮之方，可以显功遂名
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [可以显功遂名]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 4, school: ''}
+- id: auto_李虚中命书_008
+  name: 戊子天禄合
+  description: 戊子天禄合，乃神龙之火。利于震巽，不畏水刑。支干得官，皆可显用，水木盛则尤佳
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [皆可显用，水木盛则尤佳]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 4, school: ''}
+- id: auto_李虚中命书_009
+  name: 己丑神头禄
+  description: 己丑神头禄，乃余光不凡之火。惟期体重，不假奇财。若禄有资而命有成，方入康荣之贵局
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 0, lte: 0}
+  result:
+    texts: [若禄有资而命有成，方入康荣之贵局]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 4, school: ''}
+- id: auto_李虚中命书_010
+  name: 庚寅地奇备
+  description: 庚寅地奇备，不避刑冲，宁辞衰败，乃五行坚实之木。若得和柔之气，德贵相符，必作显扬大用
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [必作显扬大用]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 4, school: ''}
+- id: auto_李虚中命书_011
+  name: 辛卯贵冲命
+  description: 辛卯贵冲命，自旺经制之木，不畏霜雪，气节凌云，可制之以金，损之以火，而逢旺相，即成巨室之材。若平易而无金火，生于曲直之会，亦为贵重矣
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 0, lte: 0}
+  result:
+    texts: [亦为贵重矣]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 4, school: ''}
+- id: auto_李虚中命书_012
+  name: 壬辰禄清洁
+  description: 壬辰禄清洁，乃会贵守成之水。五行不杂，在兑坎之间。无物来制，文明清异之资，可享高厚之福
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 0, lte: 0}
+  result:
+    texts: [可享高厚之福]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 4, school: ''}
+- id: auto_李虚中命书_013
+  name: 癸巳地带合
+  description: 癸巳地带合，乃流远澄清之水。若溢之，以水在火，木荣方音，中无土，则有济物惠施之德也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 0, lte: 0}
+  result:
+    texts: [则有济物惠施之德也]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 4, school: ''}
+- id: auto_李虚中命书_014
+  name: 庚戌禄符源
+  description: 庚戌禄符源，乃钝弱成用之金，火轻金重，魁罡相乘。可以休逸，福禄自然。忌木火之极，则命迍蹇
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {lte: 0.5, gte: 0.1}
+    - ten_shen:
+        name: 金
+        count: {gte: 0.5}
+  result:
+    texts: [可以休逸，福禄自然]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 7, school: ''}
+- id: auto_李虚中命书_015
+  name: 辛亥地禄印
+  description: 辛亥地禄印，乃木旺禄休之金。得平火之革，然后制于克伐。或冲击于金水之中，得以平安守职，富贵优游
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 0.5}
+    - ten_shen:
+        name: 金
+        count: {gte: 0.5}
+    - ten_shen:
+        name: 火
+        count: {gte: 0.1, lte: 0.5}
+  result:
+    texts: [得以平安守职，富贵优游]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 7, school: ''}
+- id: auto_李虚中命书_016
+  name: 壬子神头禄
+  description: 壬子神头禄，乃体柔用刚之木。居旺相而得金，遇贵地而无火，则可以扬名当世
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 0.5}
+    - ten_shen:
+        name: 金
+        count: {gte: 0.1}
+    - ten_shen:
+        name: 火
+        count: {lte: 0.1}
+  result:
+    texts: [则可以扬名当世]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 7, school: ''}
+- id: auto_李虚中命书_017
+  name: 癸丑禄得源
+  description: 癸丑禄得源，乃刚柔相济之木。水土承于旺方，则生育利物，金制于生成，皆可以立功，立事
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 0.5}
+    - ten_shen:
+        name: 水
+        count: {gte: 0.5}
+    - ten_shen:
+        name: 土
+        count: {gte: 0.5}
+  result:
+    texts: [皆可以立功，立事]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 7, school: ''}
+- id: auto_李虚中命书_018
+  name: 甲寅神头禄
+  description: 甲寅神头禄，乃渊深处静之水。若资之木旺土衰，则为奇特贵异
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 0.5}
+    - ten_shen:
+        name: 土
+        count: {lte: 0.1}
+  result:
+    texts: [则为奇特贵异]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 7, school: ''}
+- id: auto_李虚中命书_019
+  name: 乙卯神头禄
+  description: 乙卯神头禄，乃死中受气之水。虽败无妨。或会源于音地，木有不达之者。此一水皆喜土而清
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 0.5}
+    - ten_shen:
+        name: 土
+        count: {gte: 0.1}
+  result:
+    texts: [此一水皆喜土而清]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 7, school: ''}
+- id: auto_李虚中命书_020
+  name: 丙辰禄自裕
+  description: 丙辰禄自裕，乃发施养生之土。喜于火助，不畏掩冲。夫如是者，自然荣贵
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 0.5}
+  result:
+    texts: [自然荣贵]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 7, school: ''}
+- id: auto_李虚中命书_021
+  name: 丁巳神头禄
+  description: 丁巳神头禄，是绝中受气之土。喜逢土助，不畏死败。惟能朝命建元，可以文章妙选
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 土
+        count: {gte: 0.5}
+  result:
+    texts: [可以文章妙选]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 7, school: ''}
+- id: auto_李虚中命书_022
+  name: 旺中受绝喜木助
+  description: 戊午天禄备，乃神发离明之火。旺中受绝，喜木助于衰方，忌火乘于己旺。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1, lte: 1, note: 旺中}
+  result:
+    texts: [旺中受绝，喜木助于衰方]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 8, school: ''}
+- id: auto_李虚中命书_023
+  name: 庚申神头禄
+  description: 庚申神头禄，乃未坚柔末之木。春相夏旺，金重而得火，土重而得水，则为出常之器。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 金
+        count: {gte: 1, note: 金重}
+    - ten_shen:
+        name: 火
+        count: {gte: 1, note: 得火}
+    - ten_shen:
+        name: 土
+        count: {gte: 1, note: 得水}
+  result:
+    texts: [则为出常之器]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 8, school: ''}
+- id: auto_李虚中命书_024
+  name: 壬戌禄官顺
+  description: 壬戌禄官顺，乃杳冥之水。喜于死败，要土之击发，则能博施之，功及物也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1, note: 喜于死败}
+    - ten_shen:
+        name: 土
+        count: {gte: 1, note: 要土之击发}
+  result:
+    texts: [则能博施之，功及物也]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 8, school: ''}
+- id: auto_李虚中命书_025
+  name: 主本保合则不贫贱
+  description: 主本保合，未有贫贱之人。时日乖违，岂有久荣之理
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - derived_fact: {name: 身中和, expected: true}
+    - derived_fact: {name: 比劫夺财倾向, expected: false}
+  result:
+    texts: [未有贫贱之人]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 25, school: ''}
+- id: auto_李虚中命书_026
+  name: 年克日减力
+  description: 年克日，减力也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    ten_shen:
+      name: 正官
+      count: {gte: 1}
+  result:
+    texts: [减力也]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 25, school: ''}
+- id: auto_李虚中命书_027
+  name: 日克年主贵气但多迍剥
+  description: 日克年，虽主贵气，亦多迍剥
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [虽主贵气，亦多迍剥]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 25, school: ''}
+- id: auto_李虚中命书_028
+  name: 日时俱克年则乖离尤甚
+  description: 况日时俱克于年，乖离尤甚也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [乖离尤甚也]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 25, school: ''}
+- id: auto_李虚中命书_029
+  name: 三元入墓日时自旺
+  description: 三元入墓，日时自旺。虽运并绝逢鬼，鬼亦不能取
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [虽运并绝逢鬼，鬼亦不能取]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 25, school: ''}
+- id: auto_李虚中命书_030
+  name: 必死有生凶中反吉
+  description: 必死有生，凶中反吉
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [凶中反吉]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 25, school: ''}
+- id: auto_李虚中命书_031
+  name: 水多沉潜伏溺
+  description: 水得水多，则沉潜伏溺，小巧多权，苗而不秀，声誉汪洋
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 水
+      count: {gte: 1}
+  result:
+    texts: [沉潜伏溺，小巧多权，苗而不秀，声誉汪洋]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 27, school: ''}
+- id: auto_李虚中命书_032
+  name: 水得火多崇礼贪饕
+  description: 水得火多，则崇礼贪饕，自恃深虑，多忧，猛断后悔
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 火
+      count: {gte: 1}
+  result:
+    texts: [崇礼贪饕，自恃深虑，多忧，猛断后悔]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 27, school: ''}
+- id: auto_李虚中命书_033
+  name: 水得木多流而不止
+  description: 水得木多，则流而不止，执志反柔，临事汗漫，奢俭失中
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 木
+      count: {gte: 1}
+  result:
+    texts: [流而不止，执志反柔，临事汗漫，奢俭失中]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 27, school: ''}
+- id: auto_李虚中命书_034
+  name: 水得金多本末常安
+  description: 水得金多，则本末常安，多得资援。好义不实，智大多淫，智胜义负，则性灵强
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 金
+      count: {gte: 1}
+  result:
+    texts: [本末常安，多得资援。好义不实，智大多淫，智胜义负，则性灵强]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 27, school: ''}
+- id: auto_李虚中命书_035
+  name: 水得土多沉静执塞
+  description: 水得土多，则沉静执塞，内利外钝，忍妒多恨，信义无决
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 土
+      count: {gte: 1}
+  result:
+    texts: [沉静执塞，内利外钝，忍妒多恨，信义无决]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 27, school: ''}
+- id: auto_李虚中命书_036
+  name: 火多崇礼义洎
+  description: 火得火多，则崇礼义洎，明外昏内，自华而俭。既旺即已，不可速达
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 火
+      count: {gte: 1}
+  result:
+    texts: [崇礼义洎，明外昏内，自华而俭。既旺即已，不可速达]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 27, school: ''}
+- id: auto_李虚中命书_037
+  name: 火得木多自恃威福
+  description: 火得木多，则自恃威福，聪明志懦，动思依辅。静则志明，好辩是非
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 木
+      count: {gte: 1}
+  result:
+    texts: [自恃威福，聪明志懦，动思依辅。静则志明，好辩是非]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 27, school: ''}
+- id: auto_李虚中命书_038
+  name: 火得金多志不自胜
+  description: 火得金多，则志不自胜，好辩而刚，礼义失中，直而招谤
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 金
+      count: {gte: 1}
+  result:
+    texts: [志不自胜，好辩而刚，礼义失中，直而招谤]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 27, school: ''}
+- id: auto_李虚中命书_039
+  name: 火得土多立用沉密
+  description: 火得土多，则立用沉密，利害敢为，言清行浊，执不通变
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 土
+      count: {gte: 1}
+  result:
+    texts: [立用沉密，利害敢为，言清行浊，执不通变]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 27, school: ''}
+- id: auto_李虚中命书_040
+  name: 火得水多
+  description: 火得水多，则为德不均，巧而忘礼，多易多难，摭取艰险，计深反害
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [为德不均，巧而忘礼，多易多难，摭取艰险，计深反害]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_041
+  name: 木得木多
+  description: 木得木多，则柔懦泛交，曲直自循，多学不实，聪明华洁
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 比劫
+      count: {gte: 1}
+  result:
+    texts: [柔懦泛交，曲直自循，多学不实，聪明华洁]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_042
+  name: 木得金多
+  description: 木得金多，则克制憔悴，刚而无断，静思悔动，誉义不常
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [克制憔悴，刚而无断，静思悔动，誉义不常]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_043
+  name: 木得土多
+  description: 木得土多，则取舍自信，华而不奢，体柔伏刚，言必鉴人，智不自胜
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+  result:
+    texts: [取舍自信，华而不奢，体柔伏刚，言必鉴人，智不自胜]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_044
+  name: 木得水多
+  description: 木得水多，则漂流不定，言行相违，处吉不宁，趋时委曲
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [漂流不定，言行相违，处吉不宁，趋时委曲]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_045
+  name: 木得火多
+  description: 木得火多，则驰聘聪明，好学不切，礼繁义乱，明他害己，善恶决发
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 食神
+      count: {gte: 1}
+  result:
+    texts: [驰聘聪明，好学不切，礼繁义乱，明他害己，善恶决发]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_046
+  name: 金得金多
+  description: 金得金多，则刚直尚勇，见义必为，过不自知，忘仁好义，思礼好胜
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 比劫
+      count: {gte: 1}
+  result:
+    texts: [刚直尚勇，见义必为，过不自知，忘仁好义，思礼好胜]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_047
+  name: 金得木多
+  description: 金得木多，则辩分曲直，利害兼资，置德怀忿，朋友失义
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 食神
+      count: {gte: 1}
+  result:
+    texts: [辩分曲直，利害兼资，置德怀忿，朋友失义]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_048
+  name: 金得火多
+  description: 金得火多，则口才辩利，好礼忘义，动止宽和，中心鄙吝
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 食神
+      count: {gte: 1}
+  result:
+    texts: [口才辩利，好礼忘义，动止宽和，中心鄙吝]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_049
+  name: 金得水多
+  description: 金得水多，则计虑不深，为人无恩，临事龌龊，或是或非
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [计虑不深，为人无恩，临事龌龊，或是或非]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_050
+  name: 金得土多
+  description: 金得土多，则失中有成，口俭心慈，作为暗昧，多处嫌疑
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+  result:
+    texts: [失中有成，口俭心慈，作为暗昧，多处嫌疑]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 28, school: ''}
+- id: auto_李虚中命书_051
+  name: 火无水
+  description: 火无水，水无土，土无木，木须金，金须火〔火无水降，亦能自润。水无土壅，莫不成流。土无木制，旷野安然。木须金克，可以成材。金无火锻，不能成器〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {lte: 0}
+    - ten_shen:
+        name: 七杀
+        count: {lte: 0}
+  result:
+    texts: [火无水降，亦能自润]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 30, school: ''}
+- id: auto_李虚中命书_052
+  name: 水无土
+  description: 火无水，水无土，土无木，木须金，金须火〔火无水降，亦能自润。水无土壅，莫不成流。土无木制，旷野安然。木须金克，可以成材。金无火锻，不能成器〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {lte: 0}
+  result:
+    texts: [水无土壅，莫不成流]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 30, school: ''}
+- id: auto_李虚中命书_053
+  name: 土无木
+  description: 火无水，水无土，土无木，木须金，金须火〔火无水降，亦能自润。水无土壅，莫不成流。土无木制，旷野安然。木须金克，可以成材。金无火锻，不能成器〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 食神
+      count: {lte: 0}
+  result:
+    texts: [土无木制，旷野安然]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 30, school: ''}
+- id: auto_李虚中命书_054
+  name: 木须金
+  description: 火无水，水无土，土无木，木须金，金须火〔火无水降，亦能自润。水无土壅，莫不成流。土无木制，旷野安然。木须金克，可以成材。金无火锻，不能成器〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [木须金克，可以成材]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 30, school: ''}
+- id: auto_李虚中命书_055
+  name: 金须火
+  description: 火无水，水无土，土无木，木须金，金须火〔火无水降，亦能自润。水无土壅，莫不成流。土无木制，旷野安然。木须金克，可以成材。金无火锻，不能成器〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [金无火锻，不能成器]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 30, school: ''}
+- id: auto_李虚中命书_056
+  name: 体重须鬼
+  description: 体重须鬼，禄轻须官，刑虽全，败虽孤，夫须鲜，妻须倍，吉须显，煞凶须沉昧，天盘须会，地带须连
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [体重须鬼，禄轻须官]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 30, school: ''}
+- id: auto_李虚中命书_057
+  name: 禄轻须官
+  description: 体重须鬼，禄轻须官，刑虽全，败虽孤，夫须鲜，妻须倍，吉须显，煞凶须沉昧，天盘须会，地带须连
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [体重须鬼，禄轻须官]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 30, school: ''}
+- id: auto_李虚中命书_058
+  name: 命顺旺则贵
+  description: 命顺旺，财在中也。又能先论纳音轻重，而分干禄命财，更身有命，则贵可知也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [则贵可知]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 32, school: ''}
+- id: auto_李虚中命书_059
+  name: 先取上清后下浊
+  description: 先上清而得之下浊，后下浊而升越上清〔先取上之轻清为用神之福，次看浊气居下上，虽清而不秀，则取下浊有用之气为福所升越为上矣〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - derived_fact: {name: 身中和, expected: true}
+    - derived_fact: {name: 需调候, expected: true}
+  result:
+    texts: [先取上之轻清为用神之福，次看浊气居下上，虽清而不秀，则取下浊有用之气为福所升越为上矣]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 36, school: ''}
+- id: auto_李虚中命书_060
+  name: 寅中有甲得阴土为妻
+  description: 寅中有甲，得阴土以为妻，方知甲与己合，丑寅未会〔甲乙寅未相合，甲寅同体，丑未同己，故寅见丑未为合〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1}
+  result:
+    texts: [方知甲与己合，丑寅未会]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 36, school: ''}
+- id: auto_李虚中命书_061
+  name: 子巳体壬丁之会
+  description: 子巳体壬丁之会，卯申同乙庚之交，丙午辛酉无干，不为破刑。癸始亥中，辰戌得同乎戊，此乃有无之相承，异乎六合之配偶〔此言皆天地同道而分一二三，生而阴阳数异而为支干，
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [卯申同乙庚之交，丙午辛酉无干，不为破刑。癸始亥中，辰戌得同乎戊，此乃有无之相承，异乎六合之配偶]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 36, school: ''}
+- id: auto_李虚中命书_062
+  name: 连属不言孤寡清绝
+  description: 连属不言，孤寡清绝〔一作纯粹〕，可胜乖违〔如亥得寅，戌寅见丑未，或支干朝会包裹贵人，连属本命，虽犯孤寡亦吉。如壬辰丁亥、甲午己未，虽主木乖违，却有清纯秀气可以为
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: true}
+    - derived_fact: {name: 比劫夺财倾向, expected: true}
+  result:
+    texts: [可胜乖违。如亥得寅，戌寅见丑未，或支干朝会包裹贵人，连属本命，虽犯孤寡亦吉。如壬辰丁亥、甲午己未，虽主木乖违，却有清纯秀气可以为福]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 36, school: ''}
+- id: auto_李虚中命书_063
+  name: 四孟带煞必克
+  description: 四孟，是孤绝之方，带煞必克
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [主妨害尊亲, 主妨害父母]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 38, school: ''}
+- id: auto_李虚中命书_064
+  name: 身土遇火生而渐利
+  description: 身土遇火生而渐利
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 火
+      count: {gte: 1}
+  result:
+    texts: [身土遇火生而渐利]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 38, school: ''}
+- id: auto_李虚中命书_065
+  name: 命水得金降而优长
+  description: 命水得金降而优长
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 金
+      count: {gte: 1}
+  result:
+    texts: [命水得金降而优长]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 38, school: ''}
+- id: auto_李虚中命书_066
+  name: 金多须火
+  description: 金多须火，或从革以成名
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 金
+      count: {gte: 1}
+  result:
+    texts: [或从革以成名]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 38, school: ''}
+- id: auto_李虚中命书_067
+  name: 木重得金
+  description: 木重得金，揉曲直而任使
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 金
+      count: {gte: 1}
+  result:
+    texts: [揉曲直而任使]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 38, school: ''}
+- id: auto_李虚中命书_068
+  name: 水流不止，息土以攘之
+  description: 水流不止，息土以攘之
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 土
+      count: {gte: 1}
+  result:
+    texts: [息土以攘之]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 38, school: ''}
+- id: auto_李虚中命书_069
+  name: 火盛无依，惟水以济之
+  description: 火盛无依，惟水以济之
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    ten_shen:
+      name: 水
+      count: {gte: 1}
+  result:
+    texts: [惟水以济之]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 38, school: ''}
+- id: auto_李虚中命书_070
+  name: 甲午爱官旺
+  description: 甲午爱官旺，辛酉忌生旺
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    ten_shen:
+      name: 官鬼
+      count: {gte: 1}
+  result:
+    texts: [可为贵旺]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 39, school: ''}
+- id: auto_李虚中命书_071
+  name: 官鬼旺相
+  description: 戊午火旺盛，见木水相乘，则官在其间也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官鬼
+        count: {gte: 1, lte: 3, condition: 旺相}
+  result:
+    texts: [见木水相乘，则官在其间也]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 41, school: ''}
+- id: auto_李虚中命书_072
+  name: 得墓者守成
+  description: 凡得五行在墓，其中见财富官贵者，发旺即已当功成身退，守之乃荣本末，皆旺而运气。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 五行
+        count: {gte: 1, lte: 3, condition: 在墓}
+  result:
+    texts: [发旺即已当功成身退，守之乃荣本末，皆旺而运气]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 41, school: ''}
+- id: auto_李虚中命书_073
+  name: 天月德临月将事合神
+  description: 天月德临月将事合神，乃主紫绶金章之贵。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 天月德
+        count: {gte: 1, lte: 3, condition: 临月将事合神}
+  result:
+    texts: [主紫绶金章之贵]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 41, school: ''}
+- id: auto_李虚中命书_074
+  name: 主本倒乱
+  description: 火年水日，更先逢生旺，继逢死绝。人生元命犯以上之格，皆主贫贱害身。如此而元命有气，却得富贵者，必不久而多凶也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱杀旺, expected: true}
+  result:
+    texts: [贫贱之人皆从此出]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 45, school: ''}
+- id: auto_李虚中命书_075
+  name: 父子乖违
+  description: 日克年，时克月，贫贱之人皆从此出。人生元命犯以上之格，皆主贫贱害身。如此而元命有气，却得富贵者，必不久而多凶也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱杀旺, expected: true}
+  result:
+    texts: [贫贱之人皆从此出]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 45, school: ''}
+- id: auto_李虚中命书_076
+  name: 禄期本地
+  description: 禄期本地，身命旺相，禄承马在，贵合两同。如甲人生亥卯未地，或寅卯辰中，即生旺气也。如壬辰得辛亥、丙寅、己亥，甲寅得乙未、丙子、己亥也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [必得富贵]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 45, school: ''}
+- id: auto_李虚中命书_077
+  name: 木官不重
+  description: 木官不重〔木须要金而木通，用甲重而无金者，须得支有〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 1, type: 木}
+  result:
+    texts: [木须要金而木通，用甲重而无金者，须得支有]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 46, school: ''}
+- id: auto_李虚中命书_078
+  name: 金鬼无偏
+  description: 金鬼无偏〔金须要火而金相当，或须重而合会于丙〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1, type: 金}
+  result:
+    texts: [金须要火而金相当，或须重而合会于丙]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 46, school: ''}
+- id: auto_李虚中命书_079
+  name: 用刑者有时
+  description: 用刑者有时〔如寅刑巳而生在春，制克有用〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true, type: 寅刑巳}
+  result:
+    texts: [如寅刑巳而生在春，制克有用]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 46, school: ''}
+- id: auto_李虚中命书_080
+  name: 守刑者不乱
+  description: 守刑者不乱〔如癸巳刑戊申而无丁干者是〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - derived_fact: {name: 身弱, expected: false, type: 癸巳刑戊申}
+  result:
+    texts: [如癸巳刑戊申而无丁干者是]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 46, school: ''}
+- id: auto_李虚中命书_081
+  name: 三奇顺得富贵
+  description: 事，顺得三奇〔金木水火土金，而三元有旺气，得生克相顺，尤嘉也。辛酉生人得甲午月、戊寅日、庚申时者，是三奇之顺得也〕。富贵之人，皆能应此〔人生元命，支干四柱，应以
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [主富贵。纵无气，亦主闻名，挺特出群]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 47, school: ''}
+- id: auto_李虚中命书_082
+  name: 三奇逆顺贵
+  description: 五行各有奇仪，须分逆顺〔若三奇各带合，须前后五辰合为上，更分顺逆之用〕。甲戊庚金奇，喜辰戌丑未，或金方乙丙丁火奇，喜寅午戌，或酉方丙辛癸水奇，喜亥子丑申辰方，丁
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+    - derived_fact: {name: 需调候, expected: true}
+  result:
+    texts: [皆吉。惟嫌不连顺]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 47, school: ''}
+- id: auto_李虚中命书_083
+  name: 三奇逆顺贵（刑败害）
+  description: 胎本立于岁前，因岁得之胎月，故立胎在岁后。月前空刑败害，日时倒乱，却得顺奇，不为倒也〔三刑八败六害，空亡相生相绝倒乱者，却得三奇，顺在本方，亦主富贵〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+    - derived_fact: {name: 需调候, expected: true}
+    - derived_fact: {name: 杀印相生可能, expected: true}
+  result:
+    texts: [亦主富贵]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 47, school: ''}
+- id: auto_李虚中命书_084
+  name: 五行旺方长远
+  description: 日时之力不辅三元，或耗或克，主灾多。行年根苗花实，乃胎月日时相顺为贵。若五行更到旺方，即为长远。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+    - derived_fact: {name: 需调候, expected: true}
+    - derived_fact: {name: 杀印相生可能, expected: true}
+  result:
+    texts: [即为长远]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 47, school: ''}
+- id: auto_李虚中命书_085
+  name: 支干冲刑之官
+  description: 应得位者，支干各有所刑官。或无气也，上下须依乎父母〔入前格而贵者，支干中须有冲刑之官，如无官，须以德运为清也。当死绝处，须要逢父母，故子晋云：赖五行之救助〕。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+    - derived_fact: {name: 需调候, expected: true}
+    - derived_fact: {name: 杀印相生可能, expected: true}
+  result:
+    texts: [入前格而贵者，支干中须有冲刑之官，如无官，须以德运为清也。当死绝处，须要逢父母，故子晋云：赖五行之救助]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 47, school: ''}
+- id: auto_李虚中命书_086
+  name: 当死绝处须要逢父母
+  description: 当死绝处，须要逢父母，故子晋云：赖五行之救助。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [贵]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 48, school: ''}
+- id: auto_李虚中命书_087
+  name: 支连干会，连珠真同，凤凰薮刑，全贵全天赦
+  description: 支连干会，连珠真同，凤凰薮刑，全贵全天赦，禄食麒麟窟。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏官
+        count: {gte: 1}
+  result:
+    texts: [贵]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 48, school: ''}
+- id: auto_李虚中命书_088
+  name: 卯酉自分承，不承魁罡言之，会不会
+  description: 卯酉自分承，不承魁罡言之，会不会。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏官
+        count: {gte: 1}
+  result:
+    texts: [凶]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 48, school: ''}
+- id: auto_李虚中命书_089
+  name: 罡中旺乙魁里伏辛贵神
+  description: 罡中旺乙魁里伏辛贵神，得癸小吉，隐丁。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏官
+        count: {gte: 1}
+  result:
+    texts: [贵]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 48, school: ''}
+- id: auto_李虚中命书_090
+  name: 有阴而无阳，乃四方之贡土
+  description: 有阴而无阳，乃四方之贡土。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏官
+        count: {gte: 1}
+  result:
+    texts: [贵]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 48, school: ''}
+- id: auto_李虚中命书_091
+  name: 阳守正于魁罡，阴有用于丑未
+  description: 阳守正于魁罡，阴有用于丑未。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏官
+        count: {gte: 1}
+  result:
+    texts: [贵]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 48, school: ''}
+- id: auto_李虚中命书_092
+  name: 金在火乡贵而迁
+  description: 金在火乡贵而迁，逐财则孤劳
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [贵而迁]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 49, school: ''}
+- id: auto_李虚中命书_093
+  name: 金本轻生于火乡
+  description: 若金本轻而生于火乡，更遇之，多必短夭刑折
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [多必短夭刑折]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 49, school: ''}
+- id: auto_李虚中命书_094
+  name: 贵神当位诸煞伏藏
+  description: 贵神当位，诸煞伏藏
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [诸煞伏藏]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 49, school: ''}
+- id: auto_李虚中命书_095
+  name: 七元刑劫败害
+  description: 或遇七元，刑劫败害，元亡冲破在上，无可救者，为头目之疾
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [为头目之疾]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\李虚中命书.md, chunk_id: 49, school: ''}

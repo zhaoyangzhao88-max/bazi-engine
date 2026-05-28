@@ -1,0 +1,482 @@
+- id: auto_子平真诠评注_徐乐吾_001
+  name: 阴干从势无情义
+  description: 五阴从势无情义，四柱财官偏盛，则从财官，即使日元稍有根苗，或通月令之气，亦所不论。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - dsl: {name: 五阴, description: 阴干如五阴}
+    - dsl: {name: 财官偏盛, description: 四柱财官偏盛}
+  result:
+    texts: [五阴从财官，即使日元稍有根苗，或通月令之气，亦所不论。]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 10, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_002
+  name: 阴干印绶有根不畏克制
+  description: 五阴则不然，四柱财官偏盛，则从财官，即使日元稍有根苗，或通月令之气，亦所不论。然或印绶有根，则又不嫌身弱，不畏克制。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - dsl: {name: 五阴, description: 阴干如五阴}
+    - dsl: {name: 印绶有根, description: 印绶有根}
+  result:
+    texts: [不嫌身弱，不畏克制。]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 10, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_003
+  name: 阳干不从势
+  description: 五阳从气不从势，只要四柱略有根，或印有根，则弱归其弱，而不从。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - dsl: {name: 五阳, description: 阳干如五阳}
+    - dsl: {name: 略有根, description: 四柱略有根}
+  result:
+    texts: [弱归其弱，而不从。]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 10, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_004
+  name: 官非其官
+  description: 甲木日主，月干透辛为官，年干透丙，丙辛相合，官与食神，两失其用
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [两失其用]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 23, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_005
+  name: 财印两失其用
+  description: 甲用癸印，透戊作合，财印两失其用
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [两失其用]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 23, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_006
+  name: 煞不攻身
+  description: 甲逢庚为煞，与乙作合，而煞不攻身
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    ten_shen:
+      name: 七杀
+      count: {gte: 1}
+  result:
+    texts: [煞不攻身]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 23, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_007
+  name: 丁不为伤官
+  description: 甲逢丁为伤，与壬作合，而丁不为伤官
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    ten_shen:
+      name: 伤官
+      count: {gte: 1}
+  result:
+    texts: [丁不为伤官]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 23, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_008
+  name: 壬不夺食
+  description: 甲逢壬为枭，与丁作合，而壬不夺食
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    ten_shen:
+      name: 偏印
+      count: {gte: 1}
+  result:
+    texts: [壬不夺食]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 23, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_009
+  name: 煞刃格成立条件
+  description: 煞刃格，以煞制刃为用。丁壬相合，因遥隔，壬煞不失其用，而煞刃格以成。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1}
+  result:
+    texts: [煞刃格成立，需要七杀制劫财。]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 27, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_010
+  name: 合官留煞
+  description: 两官并透，名为重官；两煞并透，是为重煞。合一留一，反以成格。官煞并透，是为混杂，合官留煞，或合煞留官，反以取清。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 2}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 2}
+  result:
+    texts: [合一留一，反以成格。官煞并透，是为混杂，合官留煞，或合煞留官，反以取清。]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 27, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_011
+  name: 用甲克伤官以留时上伤官生财损印
+  description: 如林主席森命造，戊辰、甲寅、丁卯、戊申，戊土伤官，年时两透，用甲克去年上伤官，而留时上伤官以生财损印，格局反清
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 伤官
+        count:
+          gte: 2
+          lte: 2
+          eq: 2
+          lt: 3
+          gt: 1
+          ne: 0
+          in: [1, 2, 3]
+          nin: [0, 4, 5]
+  result:
+    texts: [格局反清]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 28, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_012
+  name: 甲己相合制住比劫护财
+  description: 月令偏财生官，劫财重重，喜得甲己相合，官星之情，专向日主，制住比劫，使不能争财，所谓用官制劫护财也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [制住比劫，使不能争财，所谓用官制劫护财也]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 28, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_013
+  name: 用官制劫护财
+  description: 甲用己财；甲己相合，己土之财，专向日主也。见星辰节。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [制住比劫，使不能争财]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 29, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_014
+  name: 官星合去
+  description: 丙火调候为用，无如戊全癸相合，日主之情，向财不向印，癸水虽不能越戊克丙，而日主向用之情不专矣。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [官星虽不合去，而用神之情不专矣]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 29, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_015
+  name: 煞星合去
+  description: 甲用庚煞，透乙相合，则虽合而不去。书云：“甲以乙妹妻庚，凶为吉兆”。相合则煞不攻身，非谓去之也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [煞不攻身，非谓去之也]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 29, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_016
+  name: 多夫之象
+  description: 三丙争合一辛，又不能化。多夫之象，女命最忌。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 3}
+    - ten_shen:
+        name: 正官
+        count: {eq: 1}
+  result:
+    texts: [多夫之象, 女命最忌]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 30, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_017
+  name: 合化印被财破
+  description: 又如上某哑子造，庚申、乙酉、丁丑、庚戌，亦为化金，因合化而印被财破也（见上性情章）
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 印星
+        count: {gte: 1}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1}
+  result:
+    texts: [印被财破]
+    aspects: [学业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 31, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_018
+  name: 丁壬相合化木
+  description: 丁壬相合，支临寅亥，必然化木，作为印论。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [必然化木，作为印论]
+    aspects: [学业, 财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 31, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_019
+  name: 戊癸相合化火
+  description: 戊癸相合，支临巳午，必然化火，作为劫论。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [必然化火，作为劫论]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 31, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_020
+  name: 比印重叠不弱
+  description: 甲乙木生于申酉月，为失时则衰，若比印重叠，年日时支，又通根比印，即为党众，虽失时而不弱也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [虽失时而不弱也]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 38, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_021
+  name: 扶抑规则
+  description: 日元强者抑之，日元弱者扶之，此以扶抑为用神也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 日元
+        count: {gte: 1, lte: 1, note: 此处表示日元本身，而非十神数量}
+  result:
+    texts: [日元强者抑之，日元弱者扶之]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 47, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_022
+  name: 调候
+  description: 金水生于冬令，木火生于夏令，气候太寒太燥，以调和气候为急。此以调候为用神也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    any:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+  result:
+    texts: [以调和气候为急]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 48, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_023
+  name: 专旺
+  description: 四柱之气势，偏于一方其势不可逆，惟有顺其气势为用，或从或化，及一方专旺等格局皆是也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [顺其气势为用]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 48, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_024
+  name: 通关
+  description: 两神对峙，强弱均平，各不相下，须调和之为美，此以通关为用也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [须调和之为美]
+  confidence: 0.56
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 48, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_025
+  name: 扶抑
+  description: 扶抑日元为用。扶有二，印以生之，劫以助之是也。抑亦有二，官煞以克之，食伤以泄之是也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    any:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+  result:
+    texts: [扶抑日元为用]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 48, school: 徐乐吾}
+- id: auto_子平真诠评注_徐乐吾_026
+  name: 财旺身弱
+  description: 财旺身弱，月令己土官星透出，财官两旺而身弱，故
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [财官两旺而身弱]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\子平真诠评注-徐乐吾.md, chunk_id: 48, school: 徐乐吾}

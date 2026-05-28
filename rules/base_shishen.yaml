@@ -1,0 +1,219 @@
+# 十神基础规则
+
+- id: "sha_yin_xiang_sheng"
+  name: "杀印相生"
+  description: "七杀旺而有印星化杀，主贵"
+  schools: []
+  priority: 6
+  layer: 1
+  tags: ["格局", "事业", "贵气"]
+  conditions:
+    all:
+      - ten_shen:
+          name: "七杀"
+          count: { gte: 1 }
+      - any:
+          - ten_shen:
+              name: "正印"
+              count: { gte: 1 }
+          - ten_shen:
+              name: "偏印"
+              count: { gte: 1 }
+      - derived_fact:
+          name: "杀印相生可能"
+          expected: true
+  result:
+    aspects: ["事业", "贵气"]
+    texts:
+      - "杀印相生，功名显达"
+      - "七杀有制化为权，更需印星来化"
+    judgments:
+      - type: "格局标签"
+        value: "杀印相生格"
+  confidence: 0.85
+
+- id: "sha_yao_shi_zhi"
+  name: "杀邀食制"
+  description: "七杀旺而有食神制之，主权"
+  schools: ["梁湘润"]
+  priority: 5
+  layer: 1
+  tags: ["格局", "事业", "权力"]
+  conditions:
+    all:
+      - ten_shen:
+          name: "七杀"
+          count: { gte: 1 }
+      - ten_shen:
+          name: "食神"
+          count: { gte: 1 }
+      - derived_fact:
+          name: "食神制杀可能"
+          expected: true
+  result:
+    aspects: ["事业"]
+    texts:
+      - "七杀有制化为权"
+      - "食神制杀，英雄独压万人"
+    judgments:
+      - type: "格局标签"
+        value: "杀邀食制格"
+  confidence: 0.78
+
+- id: "bi_jie_duo_cai"
+  name: "比劫夺财"
+  description: "比劫多而财星弱，财来财去"
+  schools: []
+  priority: 5
+  layer: 1
+  tags: ["财运", "六亲"]
+  conditions:
+    all:
+      - derived_fact:
+          name: "比劫夺财倾向"
+          expected: true
+      - any:
+          - ten_shen:
+              name: "正财"
+              count: { lte: 1 }
+          - ten_shen:
+              name: "偏财"
+              count: { lte: 1 }
+  result:
+    aspects: ["财运", "六亲"]
+    texts:
+      - "比劫夺财，财来财去"
+      - "不宜合伙经营，易因朋友破财"
+    judgments:
+      - type: "财运标签"
+        value: "财来财去"
+  confidence: 0.75
+
+- id: "shang_guan_jian_guan"
+  name: "伤官见官"
+  description: "伤官与正官同见，易有官非口舌"
+  schools: []
+  priority: 6
+  layer: 1
+  tags: ["事业", "官非"]
+  conditions:
+    all:
+      - ten_shen:
+          name: "伤官"
+          count: { gte: 1 }
+      - ten_shen:
+          name: "正官"
+          count: { gte: 1 }
+      - not:
+          derived_fact:
+            name: "印星≥1"
+            expected: true
+  result:
+    aspects: ["事业", "官非"]
+    texts:
+      - "伤官见官，为祸百端"
+      - "易有口舌官非，宜谨言慎行"
+    judgments:
+      - type: "事业标签"
+        value: "伤官见官"
+  confidence: 0.80
+
+- id: "cai_wang_shen_ruo"
+  name: "财旺身弱"
+  description: "财星旺而日主弱，富屋贫人"
+  schools: []
+  priority: 5
+  layer: 1
+  tags: ["财运", "健康"]
+  conditions:
+    all:
+      - derived_fact:
+          name: "财多身弱"
+          expected: true
+      - ten_shen:
+          name: "财星"
+          count: { gte: 3 }
+  result:
+    aspects: ["财运"]
+    texts:
+      - "财旺身弱，富屋贫人"
+      - "见财而不能担，易因财致祸"
+    judgments:
+      - type: "财运标签"
+        value: "富屋贫人"
+  confidence: 0.75
+
+- id: "shen_ruo_sha_wang"
+  name: "身弱杀旺"
+  description: "日主弱而七杀旺，压力重重"
+  schools: []
+  priority: 6
+  layer: 1
+  tags: ["健康", "事业"]
+  conditions:
+    all:
+      - derived_fact:
+          name: "身弱杀旺"
+          expected: true
+  result:
+    aspects: ["事业", "健康"]
+    texts:
+      - "身弱杀旺，一生压力大"
+      - "宜印星化杀或食神制杀"
+    judgments:
+      - type: "事业标签"
+        value: "压力重重"
+  confidence: 0.80
+
+- id: "shi_shen_zhi_sha"
+  name: "食神制杀"
+  description: "食神制七杀，以智取威"
+  schools: []
+  priority: 5
+  layer: 1
+  tags: ["事业", "权力"]
+  conditions:
+    all:
+      - ten_shen:
+          name: "七杀"
+          count: { gte: 1 }
+      - ten_shen:
+          name: "食神"
+          count: { gte: 1 }
+      - derived_fact:
+          name: "印星≥1"
+          expected: false
+  result:
+    aspects: ["事业"]
+    texts:
+      - "食神制杀，英雄独压万人"
+      - "以智谋获取权力"
+    judgments:
+      - type: "事业标签"
+        value: "以智取威"
+  confidence: 0.72
+
+- id: "yin_xing_hua_sha"
+  name: "印星化杀"
+  description: "印星化七杀，以德服人"
+  schools: ["徐乐吾", "袁树珊"]
+  priority: 6
+  layer: 1
+  tags: ["事业", "贵气"]
+  conditions:
+    all:
+      - ten_shen:
+          name: "七杀"
+          count: { gte: 1 }
+      - derived_fact:
+          name: "印星≥1"
+          expected: true
+  result:
+    aspects: ["事业"]
+    texts:
+      - "印星化杀，以德服人"
+      - "杀印相生，主贵"
+    judgments:
+      - type: "事业标签"
+        value: "杀印相生"
+  confidence: 0.78

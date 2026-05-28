@@ -1,0 +1,337 @@
+- id: auto_玉照定真经_郭璞_001
+  name: 身弱杀旺
+  description: 若胎月日時中帶陽干戊陰干孤見者定母不壽也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [定母不壽]
+  confidence: 0.49
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 2, school: ''}
+- id: auto_玉照定真经_郭璞_002
+  name: 身旺得制则为权
+  description: '制是若為官也若納音為鬼
+
+    旺者官也納音若土以木進退千音識辨要明得失若
+
+    為鬼鬼旺後有水生官也'
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [则为权]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 14, school: ''}
+- id: auto_玉照定真经_郭璞_003
+  name: 身旺相富貴
+  description: '人千則尊人見喜旺相則因富貴人進身生納音則中下
+
+    人吉或後人進旺返此則凶退耳假令庚逢巳者生干
+
+    也外干同推假令水逢金逢本卦相應而出自尊顏為木
+
+    金者亦佳返此為劣'
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [因富貴人進身生納音則中下人吉或後人進旺返此則凶退耳]
+    aspects: [事业, 学业]
+  confidence: 0.49
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 14, school: ''}
+- id: auto_玉照定真经_郭璞_004
+  name: 本卦相應富貴
+  description: '但得本家卦更犯旺相者富貴矣假令
+
+    丙子水人庚子月土寅辰金日甲申時水十一月水旺
+
+    又得申子辰潤下卦又云水旺相無土則不成氣象金
+
+    有土成用之象若不得時得本卦者返戰無功定出'
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [富貴矣]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 14, school: ''}
+- id: auto_玉照定真经_郭璞_005
+  name: 比劫夺财倾向规则
+  description: 也巳卯日乙丑時庚申胎乙庚化真時日暗投孤兒金到丑上墓絕故主一姓三名外同寡女子但時日見暗合者是假令癸巳日時或戊子日
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1, lte: 2, step: 1, type: integer}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1, lte: 2, step: 1, type: integer}
+  result:
+    texts: [主一姓三名外同寡女子]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 18, school: ''}
+- id: auto_玉照定真经_郭璞_006
+  name: 身弱杀旺规则
+  description: 乙於命敗之鄉出於偏房外妾王天后主婦人乙六合干名私門干主邪淫身不正之人也故主外婦小下奷妻所生也假令壬午人乙卯時或乙卯人壬辰時外同
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    derived_fact: {name: 身弱杀旺, expected: true}
+  result:
+    texts: [主外婦小下奷妻所生也]
+  confidence: 0.49
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 18, school: ''}
+- id: auto_玉照定真经_郭璞_007
+  name: 旺乡有鬼贵显规则
+  description: 旺鄉有鬼者自須貴顯身如到建申之地有官貴者貴人丙寅日時辛卯木人丁卯日時癸卯金人丁酉日時辛亥金人丁巳日時外見官見鬼干皆要旺者也外煩
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 官鬼
+        count: {gte: 1, lte: 2, step: 1, type: integer}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [自須貴顯]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 18, school: ''}
+- id: auto_玉照定真经_郭璞_008
+  name: 六月七月戌巳多见主后人官
+  description: 官假令六月七月戌巳多見者主後人為鄉內之官也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 戌
+        count: {gte: 1}
+    - ten_shen:
+        name: 巳
+        count: {gte: 1}
+  result:
+    texts: [主後人為鄉內之官也]
+  confidence: 0.56
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 20, school: ''}
+- id: auto_玉照定真经_郭璞_009
+  name: 四月五月戌巳多见为财
+  description: 假令戌巳多見四月五月見之為財外
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 戌
+        count: {gte: 1}
+    - ten_shen:
+        name: 巳
+        count: {gte: 1}
+  result:
+    texts: [為財]
+  confidence: 0.49
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 20, school: ''}
+- id: auto_玉照定真经_郭璞_010
+  name: 子日巳时五阳前建出清官
+  description: 假令子日巳時五陽前建定出清官
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [六亲]
+  conditions:
+    all:
+    - ten_shen:
+        name: 子
+        count: {gte: 1}
+    - ten_shen:
+        name: 巳
+        count: {gte: 1}
+  result:
+    texts: [定出清官]
+    aspects: [六亲]
+  confidence: 0.56
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 20, school: ''}
+- id: auto_玉照定真经_郭璞_011
+  name: 戊午年火四月丁卯日巳时丁旺戊建犯刑空
+  description: 假令戊午年火四月丁卯日巳巳時丁旺四月戊建又犯巳時戊丁乙皆前也外微此後五逢之犯刑空盜賊非劫
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 戊
+        count: {gte: 1}
+    - ten_shen:
+        name: 丁
+        count: {gte: 1}
+    - ten_shen:
+        name: 巳
+        count: {gte: 1}
+  result:
+    texts: [犯刑空盜賊非劫]
+  confidence: 0.49
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 20, school: ''}
+- id: auto_玉照定真经_郭璞_012
+  name: 庚午人辛巳月巳亥日癸酉时壬申胎巳亥空亡自刑劫杀
+  description: 假令庚午人辛巳月巳亥日癸酉時壬申胎巳亥空亡自刑劫殺癸酉自刑時金破日日破年月刑胎相衝辰戌丙戌居墓若終凶辰巳寅辛壬癸見全也以戌
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 庚
+        count: {gte: 1}
+    - ten_shen:
+        name: 辛
+        count: {gte: 1}
+    - ten_shen:
+        name: 巳
+        count: {gte: 1}
+    - ten_shen:
+        name: 亥
+        count: {gte: 1}
+    - ten_shen:
+        name: 癸
+        count: {gte: 1}
+    - ten_shen:
+        name: 酉
+        count: {gte: 1}
+    - ten_shen:
+        name: 壬
+        count: {gte: 1}
+    - ten_shen:
+        name: 申
+        count: {gte: 1}
+  result:
+    texts: [主非盜橫事之定]
+  confidence: 0.49
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 20, school: ''}
+- id: auto_玉照定真经_郭璞_013
+  name: 戊见母墓丙辰丙戌辰多关讼官嗔
+  description: 戊見母墓丙辰丙戌辰多而關訟官嗔故曰罡也戌見而凶頑小輩戊主虛詐小下之句中
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 戊
+        count: {gte: 1}
+    - ten_shen:
+        name: 辰
+        count: {gte: 1}
+    - ten_shen:
+        name: 丙
+        count: {gte: 1}
+    - ten_shen:
+        name: 戌
+        count: {gte: 1}
+  result:
+    texts: [故曰罡也戌見而凶頑小輩戊主虛詐小下之句中]
+  confidence: 0.49
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 20, school: ''}
+- id: auto_玉照定真经_郭璞_014
+  name: 六甲多主尊荣
+  description: 若有甲氣則貴無則近貴耳假令己卯人得天綱如逢日時散夫天綱者十干盡處為天綱也若逢六癸主其凶失人口不逢六癸尚免散失耳假令壬申人得癸巳日時是矣又云但六甲盡處定癸者是耳木
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 甲
+        count: {gte: 1}
+  result:
+    texts: [更相得者尊榮若有甲氣則貴無則近貴耳]
+  confidence: 0.56
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 20, school: ''}
+- id: auto_玉照定真经_郭璞_015
+  name: 金旺木弱则耗散
+  description: 卯日時春土死卯上見土外同酉上見木主門戶小通 終有耗散耳假令辛酉日時
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [終有耗散耳]
+    aspects: [事业]
+  confidence: 0.49
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 21, school: ''}
+- id: auto_玉照定真经_郭璞_016
+  name: 水多见土则散而流
+  description: 壬癸都向旺中必須流落土多則散而流也或水多亦同若無土者不成氣象散
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 4, name: 水}
+  result:
+    texts: [则散而流]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\玉照定真经-郭璞.txt, chunk_id: 27, school: ''}

@@ -1,0 +1,1618 @@
+- id: auto_穷通宝鉴_001
+  name: 秋生忌金重
+  description: 若向秋生，反伤於斧，是秋生忌金重也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count:
+          gte: 1
+          lte: 4
+          eq: 4
+          lt: 5
+          gt: 3
+          ne: 0
+          between: [4, 4]
+  result:
+    texts: [秋生木被金伤]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 23, school: ''}
+- id: auto_穷通宝鉴_002
+  name: 初春木喜火温
+  description: 立春后,雨水前,为初春,得丙火温暧则敷荣，见水多则萎绝
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1, lte: 2, season: 春}
+  result:
+    texts: [得丙火温暧则敷荣]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 24, school: ''}
+- id: auto_穷通宝鉴_003
+  name: 初春木忌水盛
+  description: 立春后,雨水前,为初春,得丙火温暧则敷荣，见水多则萎绝
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1, lte: 2, season: 春}
+  result:
+    texts: [见水多则萎绝]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 24, school: ''}
+- id: auto_穷通宝鉴_004
+  name: 仲春木宜水火并用
+  description: 仲春阳气渐壮，宜水火并用
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1, lte: 2, season: 春}
+  result:
+    texts: [宜水火并用]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 24, school: ''}
+- id: auto_穷通宝鉴_005
+  name: 暮春木需水
+  description: 暮春阳壮木渴，非得水不可。无水则根槁枝乾
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1, lte: 2, season: 春}
+  result:
+    texts: [暮春阳壮木渴，非得水不可]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 24, school: ''}
+- id: auto_穷通宝鉴_006
+  name: 春木见土少见则喜
+  description: 春木见土，为配合辅佐，少见则喜，多见则忌
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1, lte: 2, season: 春}
+  result:
+    texts: [少见则喜]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 24, school: ''}
+- id: auto_穷通宝鉴_007
+  name: 春木见土多见则忌
+  description: 春木见土，为配合辅佐，少见则喜，多见则忌
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1, lte: 2, season: 春}
+  result:
+    texts: [多见则忌]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 24, school: ''}
+- id: auto_穷通宝鉴_008
+  name: 春木忌逢金重
+  description: 忌逢金重
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1, lte: 2, season: 春}
+  result:
+    texts: [忌逢金重]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 24, school: ''}
+- id: auto_穷通宝鉴_009
+  name: 春木用金官杀
+  description: 为配合辅佐，（如春木用金官杀，只宜财生，不宜印化），少见则喜，多见则忌，不宜喧宾夺主也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {lte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {lte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正印
+          count: {gte: 1}
+  result:
+    texts: [适合，但不宜喧宾夺主]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 25, school: ''}
+- id: auto_穷通宝鉴_010
+  name: 春木木旺得金
+  description: 设使木旺，得金则良，终身获福。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    all:
+    - derived_fact: {name: 身旺, expected: true}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [终身获福]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 25, school: ''}
+- id: auto_穷通宝鉴_011
+  name: 夏木见水
+  description: 三夏木性枯杭，故其最需要者为水，得水为用，最为上格。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [最为上格]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 25, school: ''}
+- id: auto_穷通宝鉴_012
+  name: 夏木见火
+  description: 故最忌为火，如火旺而无水制，总非上格。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    ten_shen:
+      name: 正官
+      count: {gte: 1}
+    not:
+      ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [总非上格]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 25, school: ''}
+- id: auto_穷通宝鉴_013
+  name: 夏木见土
+  description: 土宜在薄，不可厚重，厚则反为灾咎。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业, 财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+    not:
+      ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [反为灾咎]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 25, school: ''}
+- id: auto_穷通宝鉴_014
+  name: 食神生财格
+  description: 为食神生财格，则为有益，但运宜水乡，不利东南，火土旺故也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [为有益，但运宜水乡，不利东南]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 26, school: ''}
+- id: auto_穷通宝鉴_015
+  name: 夏木用金
+  description: 夏木用金，非取其克，火旺金熔，虽多奚益，但夏木不可无水，而水至巳午未月为绝胎养之宫，非得金生之，无源之水易涸，不可欠缺者，言取以为辅佐也。书云：逢印看煞，即是此
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 金
+        count: {gte: 1}
+  result:
+    texts: [夏木不可无水，而水至巳午未月为绝胎养之宫，非得金生之，无源之水易涸，不可欠缺者，言取以为辅佐也。逢印看煞]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 26, school: ''}
+- id: auto_穷通宝鉴_016
+  name: 用劫
+  description: 此言用劫，夏木，死木也，（巳午未为木之病死墓地），有旺火泄其气，不能以偏旺成格，即使木火伤官。或财多用劫，亦非水配合不为功，木虽多，奚益哉。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+  result:
+    texts: [即使木火伤官。或财多用劫，亦非水配合不为功，木虽多，奚益哉。]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 26, school: ''}
+- id: auto_穷通宝鉴_017
+  name: 初秋之时
+  description: 初秋之时，火气未除，尤喜水土以滋。初秋指立秋后、处暑前、言之，水至申宫，其气已绝，申宫金水同行，煞印相资，为绝处逢生，但秋水性寒，滋木不秀，必得土栽培，木之根基
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+  result:
+    texts: [但秋水性寒，滋木不秀，必得土栽培，木之根基方固，故水土必相资为用，用水不能无土也。]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 26, school: ''}
+- id: auto_穷通宝鉴_018
+  name: 仲秋之木
+  description: 仲伙者，处暑后，霜降前也。大气循环，理无绝灭木至秋，虽外象凋残，而生气内敛，残枝败叶，窒碍生机，宜加剪除，书云：死木得金而造，庚辛必利，正言仲秋之木也，水滋不生
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 金
+        count: {gte: 1}
+  result:
+    texts: [秋木得金而造，庚辛必利，正言仲秋之木也，水滋不生。]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 26, school: ''}
+- id: auto_穷通宝鉴_019
+  name: 秋木用金需火制
+  description: 秋气已深，木不胜秋气之摧残，用金须有火制，用水用土，皆宜火为配合，得火温暖，水之根气自固，故火炎则木实
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [用金须有火制，得火温暖，水之根气自固，故火炎则木实]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 27, school: ''}
+- id: auto_穷通宝鉴_020
+  name: 秋木衰退喜比劫
+  description: 秋木衰退，喜比劫为助
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [秋木衰退，喜比劫为助]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 27, school: ''}
+- id: auto_穷通宝鉴_021
+  name: 冬木需土培
+  description: 欲土多以培养，恶水盛而忘形
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [欲土多以培养]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 27, school: ''}
+- id: auto_穷通宝鉴_022
+  name: 冬木用火
+  description: 冬月之木，最需要而不可缺少者，为火，寒木向阳，无火温暖，木不敷荣，虽重见，不厌其多也，火能温木，土亦能温木，三冬水盛无土，则枝萎根损，窒碍生机，宜土以培之，但宜
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - {title: 冬月之木, description: 冬月之木最需要火来温暖}
+    - {title: 火的需要, description: 火能温暖木，即使火多也不厌其多}
+    - {title: 土的作用, description: 土亦能温暖木，但宜戌未火土，不宜辰丑湿土}
+    - {title: 水的作用, description: 冬水则冻木，水盛忘形}
+    - {title: 金的作用, description: 金虽多，不能克木}
+  result:
+    texts: [冬月之木最需要火来温暖，即使火多也不厌其多；土亦能温暖木，但宜戌未火土，不宜辰丑湿土；冬水则冻木，水盛忘形；金虽多，不能克木]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 28, school: ''}
+- id: auto_穷通宝鉴_023
+  name: 火性
+  description: 火以木为体，无木则火不长焰,火以水为用,无水则火太酷烈，故火鑫则不实，火烈则伤物，木能藏火。到寅卯方而生火，不利於西，遇申酉而必死。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - {title: 火的本质, description: 火以木为体，无木则火不长焰，火以水为用，无水则火太酷烈}
+    - {title: 火的位置, description: 火在寅卯方而生火，不利於西，遇申酉而必死}
+  result:
+    texts: [火以木为体，无木则火不长焰，火以水为用，无水则火太酷烈；火在寅卯方而生火，不利於西，遇申酉而必死]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 28, school: ''}
+- id: auto_穷通宝鉴_024
+  name: 春火用食制煞
+  description: 此言见食伤也，土得水润，则生万物，土见火燥，则亢旱焦坼，故火土伤官，独难言秀气也，土盛火少，则晦火之光，火盛土多，则火炎土燥，生机尽灭，（土伤官也，伤多即土多）
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - {title: 火旺, description: 火旺则不宜过旺，旺则火烈，阳气燥渴}
+  result:
+    texts: [春火用食制煞，非上格, 用木疏土, 用劫用财，皆不可无水为佐]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 30, school: ''}
+- id: auto_穷通宝鉴_025
+  name: 火炎土燥局用金
+  description: 见金可以施功，纵重见用财尤逐
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [用金可以施功，即使财多也能逐利]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 31, school: ''}
+- id: auto_穷通宝鉴_026
+  name: 夏火喜煞忌印
+  description: 此言夏火喜煞忌印也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+  result:
+    texts: [夏火喜煞，忌印]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 31, school: ''}
+- id: auto_穷通宝鉴_027
+  name: 夏火用金土需水配合
+  description: 但不论用财用食伤，皆不可无水为配合
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [用财用食伤，皆不可无水为配合]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 31, school: ''}
+- id: auto_穷通宝鉴_028
+  name: 夏火见土需水配合
+  description: 夏火见土，为火土伤官，但与稼穑用火相同耳），但不论用财用食伤，皆不可无水为配合，土润溽暑，大雨时行，则禾稼畅茂，若无水，火旺土焦，万物枯萎，失稼穑之意矣
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 水
+          count: {gte: 1}
+  result:
+    texts: [火旺土焦，万物枯萎，失稼穑之意矣]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 32, school: ''}
+- id: auto_穷通宝鉴_029
+  name: 秋火得木生
+  description: 得木生，则有复明之庆，遇水克难免殒灭之灾。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+    - ten_shen:
+        name: 木
+        count: {gte: 1}
+  result:
+    texts: [有复明之庆]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 32, school: ''}
+- id: auto_穷通宝鉴_030
+  name: 秋火遇水克
+  description: 得木生，则有复明之庆，遇水克难免殒灭之灾。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [难免损灭之灾]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 32, school: ''}
+- id: auto_穷通宝鉴_031
+  name: 秋火用食伤需比劫
+  description: 此言秋火，用食伤，用财，不能无比劫也，火势衰退，见土重则晦其光，金旺秉令，非误火所能克，故见金多，则损伤其势，土、食伤也，金、财也，见土重金多，惟有得比劫增助其
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+    - ten_shen:
+        name: 金
+        count: {gte: 1}
+  result:
+    texts: [见土重金多，惟有得比劫增助其力，方能用食伤、用财]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 32, school: ''}
+- id: auto_穷通宝鉴_032
+  name: 金多得比劫增助
+  description: 金多，惟有得比劫增助其力，方能用食伤、用财，故纵叠见而必利也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+  result:
+    texts: [金多得比劫增助其力，方能用食伤、用财]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 33, school: ''}
+- id: auto_穷通宝鉴_033
+  name: 冬火见木有救
+  description: 冬见木，绝处逢生，用故云有救，遇水克以为殃。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1}
+  result:
+    texts: [冬见木，绝处逢生，用故云有救]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 33, school: ''}
+- id: auto_穷通宝鉴_034
+  name: 冬火见水受殃
+  description: 冬见木，绝处逢生，用故云有救，遇水克以为殃。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [遇水克以为殃]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 33, school: ''}
+- id: auto_穷通宝鉴_035
+  name: 冬火用印配合
+  description: 欲土制为荣，爱火比为利，见庚辛为难任财，反遭其害，过冬至，一阳来复，理气循环。此言冬月用印，更宜食伤比劫为配合也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [更宜食伤比劫为配合]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 33, school: ''}
+- id: auto_穷通宝鉴_036
+  name: 冬月水旺见火必克
+  description: 三冬水值旺令，见火必克，用木生火，更宜有土制水，单见寒土，力独不足，更宜丙丁、比助、火土相资，方能温木以卫火也，冬金虽衰，决非衰绝之火所能克金财也，身弱反受其困
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+  result:
+    texts: [见火必克]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 33, school: ''}
+- id: auto_穷通宝鉴_037
+  name: 冬月土制水
+  description: 三冬水值旺令，见火必克，用木生火，更宜有土制水，单见寒土，力独不足，更宜丙丁、比助、火土相资，方能温木以卫火也，冬金虽衰，决非衰绝之火所能克金财也，身弱反受其困
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [更宜有土制水]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 33, school: ''}
+- id: auto_穷通宝鉴_038
+  name: 冬月火见比助为旺
+  description: 虽然，大气循环，首分寒暑，水火阴阳之总名也，冬至火届绝灭之际，一阳来复，生机已动，迨气进二阳，（十二月）地气上升，又侮雪欺霜，故十二月丙火而见比助，反作旺论也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+  result:
+    texts: [反作旺论]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 33, school: ''}
+- id: auto_穷通宝鉴_039
+  name: 土爱辰未
+  description: 辰戌丑未，土之正位，四时之土，各有宜忌，其大别有阴阳。辰戌为阳土，丑未为阴土，若细
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 4, step: 1, name: 辰未}
+  result:
+    texts: [是土爱辰未]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 35, school: ''}
+- id: auto_穷通宝鉴_040
+  name: 土聚辰未主富贵
+  description: 土聚辰未，有滋生之力，若更所有之五行有气，必主富贵，土性厚重，又主寿考
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 2, lte: 4, step: 2, name: 辰未}
+  result:
+    texts: [必主富贵, 主寿考]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 36, school: ''}
+- id: auto_穷通宝鉴_041
+  name: 土聚戌丑需调和
+  description: 土聚戌丑，须有水以润之，火以暄之。若太实而无水，则嫌太燥。燥则不和，太实而无木则不灵，水多则溃散无用。无火则土不实，火鑫则亢旱焦坼。盖秋冬之土，无滋生之力，全恃
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 2, lte: 4, step: 2, name: 戌丑}
+  result:
+    texts: [须有水以润之，火以暄之, 若太实而无水，则嫌太燥, 太实而无木则不灵]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 36, school: ''}
+- id: auto_穷通宝鉴_042
+  name: 戌多主好悭昏盹
+  description: 戌多之人，多主好悭，昏盹，以其性质不和润也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 2, lte: 4, step: 2, name: 戌}
+  result:
+    texts: [多主好悭，昏盹, 以其性质不和润也]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 36, school: ''}
+- id: auto_穷通宝鉴_043
+  name: 春土杀印相生格
+  description: 春木秉令,得火则化克为生,为杀印相生格
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - {type: derived_fact, name: 杀印相生可能, value: true}
+  result:
+    texts: [为杀印相生格]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 37, school: ''}
+- id: auto_穷通宝鉴_044
+  name: 春土用金制木
+  description: 然旺木克土之故，得金制木，亦为有益
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - type: ten_shen
+      name: 七杀
+      value: {gte: 1}
+    - type: ten_shen
+      name: 正印
+      value: {gte: 1}
+  result:
+    texts: [得金制木，亦为有益]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 37, school: ''}
+- id: auto_穷通宝鉴_045
+  name: 夏土得水滋润
+  description: 得盛水滋润成功
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - type: ten_shen
+      name: 偏财
+      value: {gte: 1}
+  result:
+    texts: [得盛水滋润成功]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 37, school: ''}
+- id: auto_穷通宝鉴_046
+  name: 夏土忌旺火
+  description: 忌旺火煅炼焦坼
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - type: ten_shen
+      name: 偏财
+      value: {gte: 1}
+  result:
+    texts: [忌旺火煅炼焦坼]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 37, school: ''}
+- id: auto_穷通宝鉴_047
+  name: 土旺反喜用水
+  description: 土旺反喜用水也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 4}
+  result:
+    texts: [土旺反喜用水]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 38, school: ''}
+- id: auto_穷通宝鉴_048
+  name: 秋土得火则实
+  description: 虚寒之土，得火则实
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 4}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 4}
+  result:
+    texts: [秋土得火则实]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 38, school: ''}
+- id: auto_穷通宝鉴_049
+  name: 秋土得比肩增力
+  description: 秋土虚弱，得比肩则增其力
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 4}
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1, lte: 4}
+  result:
+    texts: [秋土得比肩增力]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 38, school: ''}
+- id: auto_穷通宝鉴_050
+  name: 秋土虚弱得比肩增力
+  description: 秋土虚弱，得比肩则增其力：此指立秋之后，霜降之前而言。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1}
+  result:
+    texts: [增其力]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 39, school: ''}
+- id: auto_穷通宝鉴_051
+  name: 冬月火旺有利
+  description: 三冬天寒地冻，万物收束之时，惟喜得火，土脉温暖，万物始有生机，名寒谷回春，此冬土之性也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [大用以生, 温暖之土，见水旺则才丰，见金多则子秀，重见火，土脉温暖，分外繁荣]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 39, school: ''}
+- id: auto_穷通宝鉴_052
+  name: 冬土见火温有利
+  description: 得火之后，大用以生，温暖之土，见水旺则才丰，见金多则子秀，重见火，土脉温暖，分外繁荣。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+  result:
+    texts: [土脉温暖，分外繁荣]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 39, school: ''}
+- id: auto_穷通宝鉴_053
+  name: 未月土旺见火有利
+  description: 若未月土，则带火气，带火以生之，所以为极旺也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+  result:
+    texts: [所以为极旺]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 39, school: ''}
+- id: auto_穷通宝鉴_054
+  name: 未月土逢火旺
+  description: 若未月土，则带火气，带火以生之，所以为极旺也。若土临此旺未月，见四信土重，多作火炎土燥，不可作稼穑看，但临此月之土，见金结局者，不贵即富也。书曰：土逢季月见金多
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 食神
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 官杀
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 印星
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 食伤
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 财星
+        count: {gte: 1, lte: 12, month: 未}
+    - derived_fact: {name: 身旺, expected: true, month: 未}
+  result:
+    texts: [土逢季月见金多，终为贵论，而在未月尤甚。, 稼穑格见金必大富贵]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 40, school: ''}
+- id: auto_穷通宝鉴_055
+  name: 未月杀印相生
+  description: 辰戌丑未四月，同为土专旺之地，辰戌戊土、丑未己土，四隅之中，以未月为极旺，何也，土之体性随四时以流动，辰、东方木气主旺之地。戌、西方金气主旺。丑、北言水气主旺。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, lte: 12, month: 未}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1, lte: 12, month: 未}
+    - derived_fact: {name: 杀印相生可能, expected: true, month: 未}
+  result:
+    texts: [未月之杀印相生]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 40, school: ''}
+- id: auto_穷通宝鉴_056
+  name: 金火相均铸印格
+  description: 金火全，名曰铸印
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 2, lte: 2, description: 金}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 2, lte: 2, description: 火}
+  result:
+    texts: [格名铸印]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 41, school: ''}
+- id: auto_穷通宝鉴_057
+  name: 金火多乘轩格
+  description: 金火多，名为乘轩
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, description: 金}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1, description: 火}
+  result:
+    texts: [名为乘轩]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 41, school: ''}
+- id: auto_穷通宝鉴_058
+  name: 金火失衡损模格
+  description: 犯丑字，即为损模
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 2, lte: 2, description: 金}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 2, lte: 2, description: 火}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, description: 丑}
+  result:
+    texts: [即为损模]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 41, school: ''}
+- id: auto_穷通宝鉴_059
+  name: 金火两旺乘轩格
+  description: 金火两旺，格名乘轩
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 2}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 2}
+    - not:
+        ten_shen:
+          name: 偏印
+          count: {gte: 1}
+  result:
+    texts: [格名乘轩]
+    aspects: [学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 42, school: ''}
+- id: auto_穷通宝鉴_060
+  name: 金火两停最上
+  description: 金火以两停为美，故两金两火最上
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {eq: 2}
+    - ten_shen:
+        name: 七杀
+        count: {eq: 2}
+  result:
+    texts: [最上]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 42, school: ''}
+- id: auto_穷通宝鉴_061
+  name: 金生冬令水旺不以贵取
+  description: 金生冬令，水旺之时而见水多，金水伤官，不以贵取也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+  result:
+    texts: [不以贵取]
+    aspects: [学业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 42, school: ''}
+- id: auto_穷通宝鉴_062
+  name: 春月金贵火气为荣
+  description: 春月之金，余寒未尽，贵乎火气为荣
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 劫财
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [贵乎火气为荣]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 42, school: ''}
+- id: auto_穷通宝鉴_063
+  name: 秋金得火煅炼成钟鼎之材
+  description: 秋金至刚至锐，得火煅炼，乃成钟鼎之材。当仅得令之金，何劳印绶相生，土多培养，反增顽浊之气，故秋金用官杀，喜财相生，不宜以印为辅，以损为益也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 正印
+          count: {gte: 1}
+  result:
+    texts: [秋金用官杀，喜财相生，不宜以印为辅]
+    aspects: [事业, 学业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 45, school: ''}
+- id: auto_穷通宝鉴_064
+  name: 秋金得水挫其锋
+  description: 强金得水，方挫其锋，气旺得泄，金清水秀，愈显其精神，为金水伤官格
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1}
+    - ten_shen:
+        name: 伤官
+        count: {gte: 1}
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [金水伤官格]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 45, school: ''}
+- id: auto_穷通宝鉴_065
+  name: 秋金见木为食神生财格
+  description: 以水培木，而金任之，为食神生财格，皆上格也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1}
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [食神生财格]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 45, school: ''}
+- id: auto_穷通宝鉴_066
+  name: 秋金旺极不宜再得金助
+  description: 秋金旺极，再得金助，则气重而愈旺刚，无火克之，或水泄之，皆有满极招损之危，过刚则折，旺极则摧
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 金
+        count: {gte: 3}
+    - not:
+        ten_shen:
+          name: 火
+          count: {gte: 1}
+    - not:
+        ten_shen:
+          name: 水
+          count: {gte: 1}
+  result:
+    texts: [过刚则折，旺极则摧]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 45, school: ''}
+- id: auto_穷通宝鉴_067
+  name: 冬金喜比肩温养
+  description: 喜比肩，败气相扶欲官印，温养为利
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比肩
+        count: {gte: 1}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+  result:
+    texts: [喜比肩，败气相扶欲官印，温养为利]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 45, school: ''}
+- id: auto_穷通宝鉴_068
+  name: 冬金见水为真伤官
+  description: 水为时令旺气，金见水为真伤官
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [金见水为真伤官]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 45, school: ''}
+- id: auto_穷通宝鉴_069
+  name: 衰金遇旺水不能以伤官为用
+  description: 衰金遇旺水，有沈潜之患，不能以伤官为用也。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - {name: 金, value: 衰}
+    - {name: 水, value: 旺}
+  result:
+    texts: [不能以伤官为用]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 46, school: ''}
+- id: auto_穷通宝鉴_070
+  name: 金衰得比劫聚气相扶有益
+  description: 金衰，得比劫聚气相扶。亦为有益
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - {name: 金, value: 衰}
+    - {name: 比劫, value: 多}
+  result:
+    texts: [亦为有益]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 46, school: ''}
+- id: auto_穷通宝鉴_071
+  name: 水命身弱规则
+  description: 阳水身弱穷，阴水身弱主贵。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [阳水身弱穷，阴水身弱主贵]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_072
+  name: 水生春夏得金生规则
+  description: 水生春夏休囚之地，名为无源，得金生之，则源远流长。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+    - ten_shen:
+        name: 金
+        count: {gte: 1}
+  result:
+    texts: [则源远流长]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_073
+  name: 水生秋冬得土提防规则
+  description: 水生秋冬，旺极泛滥，得土提防，则入於正轨。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+  result:
+    texts: [则入於正轨]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_074
+  name: 水火均成既济之美规则
+  description: 水火均者，丙火也。水辅阳光，有食伤通其气，则成既济之美。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+  result:
+    texts: [则成既济之美]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_075
+  name: 水土混有浊源之凶规则
+  description: 水土混者，己土也，无甲木制之，则有浊源之凶。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+  result:
+    texts: [则有浊源之凶]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_076
+  name: 火旺水熬乾规则
+  description: 火旺则水熬乾，须金生之，水助之，劫印并用以为救。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 火
+        count: {gte: 1}
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [火旺则水熬乾]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_077
+  name: 土重水阴塞规则
+  description: 土重则水阴塞，须有甲木疏之，则水方得流通。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 土
+        count: {gte: 1}
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [土重则水阴塞]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_078
+  name: 金死水困规则
+  description: 忌见金死，金死则水困。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 金
+        count: {gte: 1}
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [金死则水困]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_079
+  name: 木旺水死规则
+  description: 忌见木旺，木旺则水死。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 木
+        count: {gte: 1}
+    - ten_shen:
+        name: 水
+        count: {gte: 1}
+  result:
+    texts: [木旺则水死]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_080
+  name: 癸水生子丑月需丙火辛金规则
+  description: 癸水生子丑月，须丙火暖之，更须辛金生之，方不受困。
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 癸水
+        count: {gte: 1}
+    - ten_shen:
+        name: 丙火
+        count: {gte: 1}
+    - ten_shen:
+        name: 辛金
+        count: {gte: 1}
+  result:
+    texts: [方不受困]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 47, school: ''}
+- id: auto_穷通宝鉴_081
+  name: 春水见劫刃需戊土制
+  description: 春壬支见劫刃，干透比劫者，必须戊土制之，有戊堤防，不虞泛涨
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [必须戊土制之，有戊堤防，不虞泛涨]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 48, school: ''}
+- id: auto_穷通宝鉴_082
+  name: 春水见戊多需甲木制
+  description: 见戊多，更宜甲木制之，方不致塞水之流也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [更宜甲木制之，方不致塞水之流也]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 48, school: ''}
+- id: auto_穷通宝鉴_083
+  name: 春水需金生扶
+  description: 春水不能缺金生扶也
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [得金生扶，则源远流长，且可制木，故春水不能缺金生扶也]
+  confidence: 0.63
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 48, school: ''}
+- id: auto_穷通宝鉴_084
+  name: 春水不宜多金
+  description: 然不宜多金，金多则水浊
+  schools: []
+  priority: 3
+  layer: 1
+  tags: [财运]
+  conditions:
+    ten_shen:
+      name: 正财
+      count: {gte: 1}
+  result:
+    texts: [金多则水浊]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 48, school: ''}
+- id: auto_穷通宝鉴_085
+  name: 春水需火既济
+  description: 水火以既济为义，无火则水性寒，故壬丙不相离，壬得丙照，名春江水暖，气势融和
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [无火则水性寒，故壬丙不相离，壬得丙照，名春江水暖，气势融和]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 48, school: ''}
+- id: auto_穷通宝鉴_086
+  name: 春水旺火多则水涸
+  description: 然不宜旺，旺则水涸，必须比劫为救
+  schools: []
+  priority: 3
+  layer: 1
+  tags: []
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [旺则水涸，必须比劫为救]
+  confidence: 0.56
+  provenance: {book: 八字\穷通宝鉴.md, chunk_id: 48, school: ''}

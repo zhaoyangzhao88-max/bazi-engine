@@ -1,0 +1,680 @@
+- id: auto_造化元钥评注_徐乐吾_001
+  name: 温暖之土见水旺则才丰
+  description: 温暖之土，见水旺则才丰
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [才丰]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 36, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_002
+  name: 温暖之土见金多则子秀
+  description: 见金多则子秀
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - derived_fact: {name: 身中和, expected: true}
+  result:
+    texts: [子秀]
+    aspects: [事业, 财运]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 36, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_003
+  name: 春月之金贵乎火气为荣
+  description: 春月之金，余寒未尽，贵乎火气为荣，性柔质弱，欲得厚土为辅。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [藉火除寒，非取其克，温暖而润，方成有用之金]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 36, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_004
+  name: 春月之金无火则土寒，未能养金
+  description: 无火则土寒，未能养金
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    not:
+      ten_shen:
+        name: 正财
+        count: {gte: 1}
+  result:
+    texts: [土寒，未能养金]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 36, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_005
+  name: 春月之金无土则火烈，反而克金
+  description: 无土则火烈，反而克金
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    not:
+      ten_shen:
+        name: 正印
+        count: {gte: 1}
+  result:
+    texts: [火烈，反而克金]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 36, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_006
+  name: 春金需土辅
+  description: 总之春金不能无土，而土多有埋金之优，不能无火，而火旺有熔之虑，言厚土为辅者，三春木旺之时，土气虚浮，不厚则不能得辅金之用也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, lte: 2, note: 厚土为辅}
+  result:
+    texts: [春金得土辅则可得用]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 37, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_007
+  name: 夏金柔弱
+  description: 夏月之金，尤为柔弱，形质未具，尤嫌死绝。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 偏印
+        count: {gte: 1, note: 四五六月乃金长生沐浴冠带之位}
+  result:
+    texts: [夏金柔弱，形质未具，尤嫌死绝]
+    aspects: [学业]
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 37, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_008
+  name: 秋金当权
+  description: 秋月之金，当权得令。秋气肃杀，正金神当权得令之时，外阴内阳，坚刚之性，独异於众。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, note: 秋月之金，当权得令}
+  result:
+    texts: [秋金当权得令，坚刚之性]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 37, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_009
+  name: 冬金形寒性冷
+  description: 冬月之金，形寒性冷。金至冬令，旺气已过，气泄而弱，金之形质，水是寒肃，至隆冬之时，与严寒之气候相井，性更冷酷。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, note: 冬月之金，形寒性冷}
+  result:
+    texts: [冬金形寒性冷，旺气已过，气泄而弱]
+    aspects: [财运]
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 37, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_010
+  name: 冬令戊己土用丙火
+  description: 如戊己土生于冬令，则要丙火解除寒气土方有生机
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [丙火解除寒气土方有生机]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 42, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_011
+  name: 夏令戊己土用癸水
+  description: 如戊己土生于夏令，火炎土燥万物干涸，急要癸水甘霖来济火炎热，万物方得舒畅之美
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1}
+    - ten_shen:
+        name: 偏财
+        count: {gte: 1}
+    - derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [急要癸水甘霖来济火炎热，万物方得舒畅之美]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 42, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_012
+  name: 春水用庚辛申酉发源
+  description: 春水衰弱要有发源处，又忌太过散漫流天下
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [春水衰弱要有发源处，又喜戊土堤坊]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 42, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_013
+  name: 夏水用庚辛金作源头
+  description: 夏水之价值首在于生存，最要有庚辛金作源头，则水有生机矣
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [夏水之价值首在于生存，最要有庚辛金作源头，则水有生机矣]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 42, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_014
+  name: 秋水用戊土堤坊
+  description: 秋水旺相浩荡流天下成涝灾，必要戊土堤坊
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    derived_fact: {name: 身旺, expected: true}
+  result:
+    texts: [秋水旺相浩荡流天下成涝灾，必要戊土堤坊]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 42, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_015
+  name: 冬水用丙火照暖
+  description: 冬水严寒融结，只要有丙火照暖则冬水汹涌尤见力量矣
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [只要有丙火照暖则冬水汹涌尤见力量矣]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 42, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_016
+  name: 三夏甲木用神规则
+  description: 三夏甲木，用神先丁次庚，无丁不得通明，无庚劈甲，丁火不燃。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - time: {name: 三夏}
+    - ten_shen:
+        name: 丁火
+        count: {gte: 1}
+  result:
+    texts: [三夏甲木，用神先丁次庚，无丁不得通明，无庚劈甲，丁火不燃。]
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 45, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_017
+  name: 三秋甲木用神规则
+  description: 三秋甲木,木性将枯,金土乘旺,先丁次庚,丁庚两全，将甲造为书戟。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - time: {name: 三秋}
+    - ten_shen:
+        name: 丁火
+        count: {gte: 1}
+  result:
+    texts: ['三秋甲木,木性将枯,金土乘旺,先丁次庚,丁庚两全，将甲造为书戟。']
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 45, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_018
+  name: 三冬甲木用神规则
+  description: 三冬甲木，庚金为要，丙火次之，戊土酌用，若辛金壬水，不宜取用。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - time: {name: 三冬}
+    - ten_shen:
+        name: 庚金
+        count: {gte: 1}
+  result:
+    texts: [三冬甲木，庚金为要，丙火次之，戊土酌用，若辛金壬水，不宜取用。]
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 45, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_019
+  name: 三春乙木用神规则
+  description: 三春乙木，为芝兰柳残之木，丙癸不可离也，春乙有丙，卉木向阳，丙癸两见，有癸滋养根基，枝叶自然发生茂盛，丙癸齐透，不逢化合克困，科甲寅贵非轻。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - time: {name: 三春}
+    - ten_shen:
+        name: 丙火
+        count: {gte: 1}
+  result:
+    texts: [三春乙木，为芝兰柳残之木，丙癸不可离也，春乙有丙，卉木向阳，丙癸两见，有癸滋养根基，枝叶自然发生茂盛，丙癸齐透，不逢化合克困，科甲寅贵非轻。]
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 45, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_020
+  name: 乙木不离丙癸
+  description: 总之乙木不离丙癸生扶，阳壮木渴，则用癸水，阴湿露凝，则用丙火。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 丙火
+        count: {gte: 1}
+    - ten_shen:
+        name: 癸水
+        count: {gte: 1}
+  result:
+    texts: [无有不贵]
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 46, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_021
+  name: 丙多用癸
+  description: 若干透二丙一癸，不过一贡，寿高。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 丙火
+        count: {gte: 2}
+    - ten_shen:
+        name: 癸水
+        count: {gte: 1}
+  result:
+    texts: [不过一贡，寿高]
+  confidence: 0.49
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 46, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_022
+  name: 丙火得癸水制则贵
+  description: 此言丙多用癸也，丙火干透支藏，得一癸透，制火润木，得力极矣。必贵之格，干透二丙，单见一癸，力有不足，丙为太阳，癸为雨露，丙火见癸，本为不晴不雨之天，夏木之取丙癸
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1}
+    - ten_shen:
+        name: 七杀
+        count: {lte: 2}
+  result:
+    texts: [必贵之格]
+    aspects: [事业]
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 47, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_023
+  name: 癸水多无丙火则平常
+  description: 或癸水多，有丁无丙，平常之人。癸水多宜用丙火，有丁无丙，丁火反为癸水所困，故为平常之人。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 2}
+    - not:
+        ten_shen:
+          name: 正官
+          count: {gte: 1}
+  result:
+    texts: [平常之人]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 47, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_024
+  name: 一癸透则官职荣显
+  description: 或一癸透，官职荣显，但难由科甲出身，癸居子辰，异路小职，或丙藏支下，癸出时干，己出月干，虽非科甲，异途显达。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    ten_shen:
+      name: 正印
+      count: {gte: 1}
+  result:
+    texts: [官职荣显，但难由科甲出身]
+    aspects: [学业]
+  confidence: 0.49
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 47, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_025
+  name: 三夏火旺木枯见癸水主贵
+  description: 三夏火旺木枯，以癸水为真神，见癸水，不论干透支藏，皆主贵。但无丙火相济为用，难由正途耳，己癸并透，虽癸水为己土所制，而湿土培木，不失润泽之用，亦主异途显达，若见
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {gte: 1}
+    - ten_shen:
+        name: 正官
+        count: {lte: 0}
+  result:
+    texts: [皆主贵]
+    aspects: [事业, 学业]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 47, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_026
+  name: 三秋乙木专用癸水
+  description: 三秋乙木，金神司令，先丙后癸，惟九月专用癸水，用丙恐暖戊土为病也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    derived_fact: {name: 身弱, expected: true}
+  result:
+    texts: [专用癸水]
+  confidence: 0.63
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 47, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_027
+  name: 无癸破格规则
+  description: 无癸出破格，不特科甲，定主名臣显宦。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正印
+        count: {eq: 0, name: 癸}
+  result:
+    texts: [定主名臣显宦]
+    aspects: [学业]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_028
+  name: 丙火藏支规则
+  description: 丙火藏支，食饩而已。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 食神
+        count: {gte: 1, name: 丙}
+  result:
+    texts: [食饩而已]
+  confidence: 0.49
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_029
+  name: 无丙规则
+  description: 干支无丙，一介寒儒。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {eq: 0, name: 丙}
+  result:
+    texts: [一介寒儒]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_030
+  name: 多己无比劫规则
+  description: 或四柱多己，不逢比劫，乃为从才，富比王侯，若
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, name: 己}
+    - ten_shen:
+        name: 比劫
+        count: {eq: 0, name: 丙}
+  result:
+    texts: [乃为从才，富比王侯]
+    aspects: [财运]
+  confidence: 0.49
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_031
+  name: 见比劫规则
+  description: 见比劫，贫无立锥。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾]
+  conditions:
+    all:
+    - ten_shen:
+        name: 比劫
+        count: {gte: 1, name: 丙}
+  result:
+    texts: [贫无立锥]
+  confidence: 0.49
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_032
+  name: 一派戊己见甲规则
+  description: 或一派戊己，见甲颇有衣禄。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 学业, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, name: 戊}
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, name: 己}
+    - ten_shen:
+        name: 正印
+        count: {gte: 1, name: 甲}
+  result:
+    texts: [颇有衣禄]
+    aspects: [学业, 财运]
+  confidence: 0.49
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_033
+  name: 三春丙火专用壬水规则
+  description: 三春丙火，秉象至威，阳回大地，侮雪欺霜，专用壬水，为水辅阳光，非克丙也，名曰天和地润，既济功成
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, name: 壬}
+  result:
+    texts: [为水辅阳光，非克丙也，名曰天和地润，既济功成]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_034
+  name: 三春丙火土多规则
+  description: 或土多，为土众成慈，非泄丙乃假丙也。
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 财运]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正财
+        count: {gte: 1, name: 土}
+  result:
+    texts: [为土众成慈，非泄丙乃假丙也]
+    aspects: [财运]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_035
+  name: 三夏丙火专用壬水规则
+  description: 三夏丙火，阳气燥烈，专用壬水
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, name: 壬}
+  result:
+    texts: [阳气燥烈，专用壬水]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_036
+  name: 三夏丙火用申中长生水规则
+  description: 但宜用申中长生有源之水为妙
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, name: 壬}
+  result:
+    texts: [但宜用申中长生有源之水为妙]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_037
+  name: 三夏丙火用壬水解炎规则
+  description: 三夏丙火，必须壬水解炎
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, name: 壬}
+  result:
+    texts: [必须壬水解炎]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_038
+  name: 四五月专用壬水规则
+  description: 四五月专用壬水
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, name: 壬}
+  result:
+    texts: [四五月专用壬水]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
+- id: auto_造化元钥评注_徐乐吾_039
+  name: 六月用壬水规则
+  description: 六月用壬，但借庚金为佐
+  schools: [徐乐吾]
+  priority: 3
+  layer: 1
+  tags: [徐乐吾, 事业]
+  conditions:
+    all:
+    - ten_shen:
+        name: 正官
+        count: {gte: 1, name: 壬}
+  result:
+    texts: [六月用壬，但借庚金为佐]
+    aspects: [事业]
+  confidence: 0.56
+  provenance: {book: 八字\造化元钥评注-徐乐吾.md, chunk_id: 49, school: 徐乐吾}
