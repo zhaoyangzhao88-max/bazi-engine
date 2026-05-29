@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cinnabar: #9c2d24;
+  --color-parchment: #fdfbf7;
+  --color-ink: #1a1a2e;
+  --color-gold: #d4a574;
+  --color-jade: #2d6a4f;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+@utility animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out;
+}
+
+@utility animate-pulse-slow {
+  animation: pulse-slow 3s ease-in-out infinite;
+}
+
+@utility bg-parchment {
+  background-color: var(--color-parchment);
+}
+
+@utility text-cinnabar {
+  color: var(--color-cinnabar);
+}
+
+@utility bg-cinnabar {
+  background-color: var(--color-cinnabar);
+}
+
+@utility border-cinnabar {
+  border-color: var(--color-cinnabar);
+}
+
+body {
+  font-family: 'Noto Serif SC', 'Source Han Serif CN', 'Songti SC', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
